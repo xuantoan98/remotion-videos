@@ -1,0 +1,17 @@
+{
+  "provider": "vieneu-local-app",
+  "baseUrl": "http://127.0.0.1:8787",
+  "mode": "standard",
+  "emotion": "storytelling",
+  "voiceId": "Thiện Minh",
+  "emotionTag": "",
+  "repetitionPenalty": null,
+  "apiBase": "http://localhost:23333/v1",
+  "modelName": "pnnbao-ump/VieNeu-TTS-v2",
+  "outputExtension": ".wav",
+  "timeoutMs": 900000,
+  "clone": {
+    "referenceAudio": "",
+    "referenceText": ""
+  }
+}

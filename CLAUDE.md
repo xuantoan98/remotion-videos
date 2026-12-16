@@ -16,7 +16,7 @@ Nếu không chỉ định phong cách, dùng giá trị mặc định từ `con
 - `src/` là bản mirror runtime. Không được chỉnh sửa độc lập.
 - `config/channel-profile.json` và `config/template-registry.json` định nghĩa hệ thống hình ảnh cố định.
 - `jobs/<slug>/` chứa phần nghiên cứu, kịch bản, storyboard, asset và output riêng cho từng chủ đề.
-- `providers/`, `config/tts.json` và các script TTS nằm ngoài phạm vi, trừ khi người dùng yêu cầu rõ ràng công việc liên quan đến TTS.
+- `providers/`, `config/tts.json` và các script TTS không được sửa, trừ khi người dùng yêu cầu rõ ràng công việc liên quan đến TTS. Chạy `scripts/generate-voiceover.mjs` khi làm video thì được phép (xem mục TTS bên dưới).
 
 ## Quy trình sản xuất một lượt
 
@@ -27,8 +27,8 @@ Khi người dùng yêu cầu làm video, hãy thực hiện tất cả các bư
 3. Tạo storyboard nhiều layer sử dụng các content template, visual recipe và action đã đăng ký.
 4. Chạy skill Visual Art bên trong: quyết định loại hình ảnh, tạo/tìm nguồn asset, lưu các file thực tế và ghi lại metadata khả dụng. Không được tạm dừng sau khi lập kế hoạch.
 5. Kiểm tra (validate) storyboard và asset. Tự động sửa lỗi khi có thể.
-6. Render một bản preview MP4 không tiếng nếu không có file voiceover. Nếu đã có file voiceover, hãy dùng nó. Không được tự động cài đặt, khởi động hoặc sửa đổi TTS.
-7. Báo cáo đường dẫn MP4 và chỉ những vấn đề thực sự ngăn cản việc render.
+6. Tạo giọng đọc rồi render: nếu dịch vụ VieNeu cục bộ đang chạy (`/api/health` trả về ok), chạy `node scripts/generate-voiceover.mjs <slug>` rồi `node scripts/render-video.mjs <slug>`. Nếu VieNeu không chạy, render bản không tiếng. Không được tự động cài đặt, khởi động hoặc sửa đổi app VieNeu.
+7. Báo cáo đường dẫn MP4, video có tiếng hay không (nếu không có tiếng thì nói rõ ngay đầu báo cáo và đưa lệnh khởi động VieNeu), và chỉ những vấn đề thực sự ngăn cản việc render.
 
 Thời lượng mục tiêu mặc định vẫn theo giá trị mặc định của channel profile. Giữ số lượng scene và số lượng asset tương xứng với lời dẫn. Ưu tiên một hình ảnh chính (hero visual) cộng 0–2 yếu tố bổ trợ cho mỗi scene; không tạo asset brief cho các chi tiết trang trí.
 
@@ -56,7 +56,7 @@ Dùng `templates/storyboard.schema.json` và `config/template-registry.json` hi�
 
 ## TTS và đồng bộ audio
 
-Không được cài đặt, khởi động hoặc sửa đổi ứng dụng VieNeu. Việc tạo TTS là một bước riêng biệt và phải được yêu cầu rõ ràng. Để có video hoàn chỉnh đồng bộ giọng nói, khi lời dẫn trong storyboard đã chốt và người dùng đã khởi động dịch vụ VieNeu cục bộ, hãy chạy `node scripts/generate-voiceover.mjs <slug>`. Lệnh này tạo một đoạn WAV cho mỗi scene từ `scene.narration`, đo thời lượng thực tế của từng đoạn và lưu `audioPath` / `audioDurationSec` vào storyboard. Sau đó chạy `node scripts/render-video.mjs <slug>`. Không được dùng một file `voiceover.wav` duy nhất cho các job đồng bộ mới; nó chỉ được hỗ trợ như phương án dự phòng cũ (legacy) và có thể bị lệch. Nếu không có audio theo từng scene, hãy render bản preview không tiếng, trừ khi đã có file full-track kiểu cũ.
+Không được cài đặt, khởi động hoặc sửa đổi ứng dụng VieNeu. Tạo giọng đọc là bước mặc định của quy trình làm video, không cần người dùng yêu cầu riêng, miễn là dịch vụ VieNeu cục bộ đã đang chạy. Khi lời dẫn trong storyboard đã chốt, hãy chạy `node scripts/generate-voiceover.mjs <slug>`. Lệnh này tạo một đoạn WAV cho mỗi scene từ `scene.narration`, đo thời lượng thực tế của từng đoạn và lưu `audioPath` / `audioDurationSec` vào storyboard. Sau đó chạy `node scripts/render-video.mjs <slug>`. Không được dùng một file `voiceover.wav` duy nhất cho các job đồng bộ mới; nó chỉ được hỗ trợ như phương án dự phòng cũ (legacy) và có thể bị lệch. Nếu không có audio theo từng scene, hãy render bản preview không tiếng, trừ khi đã có file full-track kiểu cũ.
 
 ## Sản xuất thumbnail
 
