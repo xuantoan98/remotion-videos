@@ -1,0 +1,6192 @@
+{
+  "project": {
+    "title": "Cái chết không ai đoán trước của Đế chế Nokia",
+    "language": "vi-VN",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "brandLabel": "GIẢI THÍCH",
+    "targetDurationSec": 413.19
+  },
+  "scenes": [
+    {
+      "id": "SC01",
+      "template": "hook",
+      "visualRecipe": "animated-stat",
+      "durationSec": 6.46,
+      "narration": "Năm 2007, cứ mười chiếc điện thoại bán ra trên thế giới thì gần bốn chiếc mang thương hiệu Nokia.",
+      "sourceIds": [
+        "N06"
+      ],
+      "chapter": "MỞ ĐẦU",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "phone",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "alt": "candybar phone",
+          "x": 1180,
+          "y": 150,
+          "width": 420,
+          "height": 760,
+          "startSec": 0.13,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "zIndex": 2
+        },
+        {
+          "id": "year",
+          "kind": "text",
+          "text": "Năm 2007",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 160,
+          "y": 200,
+          "width": 600,
+          "height": 80,
+          "startSec": 0.52,
+          "durationSec": 0.86,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "40%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 150,
+          "y": 320,
+          "width": 700,
+          "height": 190,
+          "startSec": 2.26,
+          "durationSec": 1.2,
+          "action": "counter",
+          "zIndex": 5
+        },
+        {
+          "id": "lbl",
+          "kind": "text",
+          "text": "điện thoại bán ra là Nokia",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 160,
+          "y": 540,
+          "width": 820,
+          "height": 70,
+          "startSec": 3.55,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "left",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 135,
+          "y": 592,
+          "width": 620,
+          "height": 73,
+          "startSec": 4.85,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 226,
+              "y": 30
+            },
+            {
+              "x": 422,
+              "y": 43
+            },
+            {
+              "x": 590,
+              "y": 32
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC01.wav",
+      "audioDurationSec": 5.68
+    },
+    {
+      "id": "SC02",
+      "template": "hook",
+      "visualRecipe": "collage-build",
+      "durationSec": 7.57,
+      "narration": "Chỉ năm năm sau, Nokia mất ngôi vương. Sáu năm sau, mảng điện thoại bị bán lại cho Microsoft với giá 5,44 tỉ euro.",
+      "sourceIds": [
+        "N12",
+        "N14"
+      ],
+      "chapter": "MỞ ĐẦU",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "crown",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown.svg",
+          "alt": "crown",
+          "x": 200,
+          "y": 160,
+          "width": 520,
+          "height": 390,
+          "startSec": 0.23,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "fall",
+          "kind": "path",
+          "x": 430,
+          "y": 530,
+          "width": 120,
+          "height": 320,
+          "startSec": 1.51,
+          "durationSec": 0.9,
+          "points": [
+            {
+              "x": 30,
+              "y": 30
+            },
+            {
+              "x": 90,
+              "y": 170
+            },
+            {
+              "x": 40,
+              "y": 290
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "y1",
+          "kind": "text",
+          "text": "2012: mất ngôi vương",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 140,
+          "y": 860,
+          "width": 760,
+          "height": 80,
+          "startSec": 2.27,
+          "durationSec": 1.4,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "tag",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/price-tag.svg",
+          "alt": "price tag",
+          "x": 1080,
+          "y": 220,
+          "width": 640,
+          "height": 480,
+          "startSec": 3.79,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "zIndex": 2
+        },
+        {
+          "id": "price",
+          "kind": "text",
+          "text": "5,44 tỉ €",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "center",
+          "x": 1220,
+          "y": 415,
+          "width": 380,
+          "height": 90,
+          "startSec": 4.69,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 6
+        },
+        {
+          "id": "y2",
+          "kind": "text",
+          "text": "2013: bán cho Microsoft",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 1100,
+          "y": 760,
+          "width": 760,
+          "height": 80,
+          "startSec": 5.68,
+          "durationSec": 1.54,
+          "action": "handwrite",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC02.wav",
+      "audioDurationSec": 6.96
+    },
+    {
+      "id": "SC03",
+      "template": "hook",
+      "visualRecipe": "whiteboard-draw",
+      "durationSec": 7.57,
+      "narration": "Nhiều người nghĩ câu trả lời rất đơn giản: iPhone đã giết Nokia. Nhưng câu chuyện thật phức tạp và đáng sợ hơn nhiều.",
+      "sourceIds": [
+        "N08"
+      ],
+      "chapter": "MỞ ĐẦU",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "nokia",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "alt": "candybar phone",
+          "x": 330,
+          "y": 200,
+          "width": 360,
+          "height": 650,
+          "startSec": 0.15,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "left",
+          "zIndex": 2
+        },
+        {
+          "id": "touch",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "alt": "touch phone",
+          "x": 1230,
+          "y": 200,
+          "width": 360,
+          "height": 650,
+          "startSec": 0.91,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "zIndex": 2
+        },
+        {
+          "id": "kill",
+          "kind": "path",
+          "x": 730,
+          "y": 460,
+          "width": 480,
+          "height": 90,
+          "startSec": 1.89,
+          "durationSec": 0.9,
+          "points": [
+            {
+              "x": 450,
+              "y": 60
+            },
+            {
+              "x": 240,
+              "y": 30
+            },
+            {
+              "x": 30,
+              "y": 60
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "q",
+          "kind": "text",
+          "text": "“iPhone giết Nokia?”",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "center",
+          "x": 560,
+          "y": 80,
+          "width": 820,
+          "height": 90,
+          "startSec": 2.27,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "x",
+          "kind": "shape",
+          "shape": "circle",
+          "x": 860,
+          "y": 180,
+          "width": 220,
+          "height": 220,
+          "startSec": 4.54,
+          "durationSec": 0.8,
+          "strokeColor": "red",
+          "strokeWidth": 10,
+          "action": "draw-on",
+          "zIndex": 3
+        },
+        {
+          "id": "no",
+          "kind": "text",
+          "text": "chưa đủ",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "center",
+          "x": 820,
+          "y": 400,
+          "width": 300,
+          "height": 80,
+          "startSec": 5.3,
+          "durationSec": 0.82,
+          "action": "handwrite",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC03.wav",
+      "audioDurationSec": 6.16
+    },
+    {
+      "id": "SC04",
+      "template": "hook",
+      "visualRecipe": "collage-build",
+      "durationSec": 7.84,
+      "narration": "Vì Nokia không thiếu tiền, không thiếu kỹ sư, cũng không thiếu công nghệ. Vậy điều gì đã xảy ra bên trong đế chế này?",
+      "sourceIds": [],
+      "chapter": "MỞ ĐẦU",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "berg",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/iceberg.svg",
+          "alt": "iceberg",
+          "x": 960,
+          "y": 120,
+          "width": 860,
+          "height": 760,
+          "startSec": 0.16,
+          "durationSec": 0.8,
+          "action": "fade-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "✓ tiền",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 160,
+          "y": 220,
+          "width": 500,
+          "height": 70,
+          "startSec": 0.78,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "✓ kỹ sư",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 160,
+          "y": 320,
+          "width": 500,
+          "height": 70,
+          "startSec": 1.72,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "c",
+          "kind": "text",
+          "text": "✓ công nghệ",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 160,
+          "y": 420,
+          "width": 500,
+          "height": 70,
+          "startSec": 2.67,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "down",
+          "kind": "path",
+          "x": 730,
+          "y": 570,
+          "width": 480,
+          "height": 220,
+          "startSec": 4.31,
+          "durationSec": 0.9,
+          "points": [
+            {
+              "x": 30,
+              "y": 30
+            },
+            {
+              "x": 254.24,
+              "y": 72.62
+            },
+            {
+              "x": 450,
+              "y": 190
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "q",
+          "kind": "text",
+          "text": "Bên dưới mặt nước là gì?",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 140,
+          "y": 620,
+          "width": 640,
+          "height": 140,
+          "startSec": 4.7,
+          "durationSec": 1.58,
+          "action": "handwrite",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC04.wav",
+      "audioDurationSec": 6.16
+    },
+    {
+      "id": "SC05",
+      "template": "chapter",
+      "visualRecipe": "handwrite",
+      "durationSec": 7.29,
+      "narration": "Để hiểu cú sụp đổ, phải quay về điểm khởi đầu. Và khởi đầu của Nokia không hề liên quan đến điện thoại.",
+      "sourceIds": [],
+      "chapter": "TỪ GIẤY ĐẾN ĐIỆN THOẠI",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "ch",
+          "kind": "text",
+          "text": "Chương 1",
+          "styleToken": "label",
+          "textColor": "red",
+          "align": "left",
+          "x": 160,
+          "y": 300,
+          "width": 400,
+          "height": 40,
+          "startSec": 0.15,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "Từ giấy đến điện thoại",
+          "styleToken": "display",
+          "textColor": "ink",
+          "align": "left",
+          "x": 150,
+          "y": 360,
+          "width": 1300,
+          "height": 300,
+          "startSec": 0.73,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 130,
+          "y": 662,
+          "width": 960,
+          "height": 73,
+          "startSec": 3.28,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 345,
+              "y": 30
+            },
+            {
+              "x": 660,
+              "y": 43
+            },
+            {
+              "x": 930,
+              "y": 32
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "roll",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-roll.svg",
+          "alt": "paper roll",
+          "x": 1300,
+          "y": 560,
+          "width": 480,
+          "height": 360,
+          "startSec": 4.37,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC05.wav",
+      "audioDurationSec": 4.96
+    },
+    {
+      "id": "SC06",
+      "template": "photo-callout",
+      "visualRecipe": "cutout-reveal",
+      "durationSec": 6.46,
+      "narration": "Năm 1865, kỹ sư Fredrik Idestam mở một xưởng bột giấy bên ghềnh nước gần thành phố Tampere, Phần Lan.",
+      "sourceIds": [
+        "N01"
+      ],
+      "chapter": "TỪ GIẤY ĐẾN ĐIỆN THOẠI",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "mill",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-mill.svg",
+          "alt": "Minh họa xưởng bột giấy thế kỷ 19",
+          "x": 820,
+          "y": 160,
+          "width": 960,
+          "height": 720,
+          "startSec": 0.13,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "zIndex": 2
+        },
+        {
+          "id": "y",
+          "kind": "text",
+          "text": "1865",
+          "styleToken": "number",
+          "textColor": "navy",
+          "align": "left",
+          "x": 140,
+          "y": 220,
+          "width": 520,
+          "height": 170,
+          "startSec": 0.97,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "who",
+          "kind": "text",
+          "text": "Fredrik Idestam",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 150,
+          "y": 430,
+          "width": 600,
+          "height": 60,
+          "startSec": 2.58,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "left",
+          "zIndex": 5
+        },
+        {
+          "id": "what",
+          "kind": "text",
+          "text": "xưởng bột giấy · Tampere",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 150,
+          "y": 510,
+          "width": 700,
+          "height": 80,
+          "startSec": 3.55,
+          "durationSec": 1.58,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "flag",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/finland-flag.svg",
+          "alt": "Cờ Phần Lan",
+          "x": 160,
+          "y": 650,
+          "width": 300,
+          "height": 185,
+          "startSec": 4.85,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC06.wav",
+      "audioDurationSec": 6.96
+    },
+    {
+      "id": "SC07",
+      "template": "photo-callout",
+      "visualRecipe": "map-draw",
+      "durationSec": 7.84,
+      "narration": "Ba năm sau, ông dựng xưởng thứ hai bên dòng sông Nokianvirta, nơi có sức nước mạnh hơn. Cái tên Nokia bắt nguồn từ đó.",
+      "sourceIds": [
+        "N01"
+      ],
+      "chapter": "TỪ GIẤY ĐẾN ĐIỆN THOẠI",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "river",
+          "kind": "path",
+          "x": 50,
+          "y": 610,
+          "width": 1820,
+          "height": 140,
+          "startSec": 0.16,
+          "durationSec": 1.4,
+          "points": [
+            {
+              "x": 30,
+              "y": 90
+            },
+            {
+              "x": 350,
+              "y": 30
+            },
+            {
+              "x": 670,
+              "y": 110
+            },
+            {
+              "x": 1000,
+              "y": 40
+            },
+            {
+              "x": 1350,
+              "y": 110
+            },
+            {
+              "x": 1790,
+              "y": 50
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 18,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "mill",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-mill.svg",
+          "alt": "paper mill",
+          "x": 620,
+          "y": 250,
+          "width": 560,
+          "height": 420,
+          "startSec": 1.96,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "river-name",
+          "kind": "text",
+          "text": "sông Nokianvirta",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1250,
+          "y": 760,
+          "width": 560,
+          "height": 80,
+          "startSec": 3.14,
+          "durationSec": 1.22,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "a",
+          "kind": "path",
+          "x": 870,
+          "y": 200,
+          "width": 260,
+          "height": 130,
+          "startSec": 4.7,
+          "durationSec": 0.9,
+          "points": [
+            {
+              "x": 230,
+              "y": 30
+            },
+            {
+              "x": 120.09,
+              "y": 36.68
+            },
+            {
+              "x": 30,
+              "y": 100
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "name",
+          "kind": "text",
+          "text": "NOKIA",
+          "styleToken": "display",
+          "textColor": "red",
+          "align": "left",
+          "x": 1150,
+          "y": 80,
+          "width": 620,
+          "height": 160,
+          "startSec": 5.49,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC07.wav",
+      "audioDurationSec": 6.72
+    },
+    {
+      "id": "SC08",
+      "template": "timeline",
+      "visualRecipe": "collage-build",
+      "durationSec": 9.51,
+      "narration": "Năm 1967, Nokia sáp nhập với một công ty cao su và một công ty cáp. Tập đoàn mới làm đủ thứ: giấy, lốp xe, ủng cao su và dây cáp.",
+      "sourceIds": [
+        "N02"
+      ],
+      "chapter": "TỪ GIẤY ĐẾN ĐIỆN THOẠI",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "y",
+          "kind": "text",
+          "text": "1967",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 150,
+          "y": 110,
+          "width": 400,
+          "height": 90,
+          "startSec": 0.19,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "ba công ty thành một",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 150,
+          "y": 210,
+          "width": 700,
+          "height": 80,
+          "startSec": 0.95,
+          "durationSec": 1.4,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "roll",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-roll.svg",
+          "alt": "paper roll",
+          "x": 120,
+          "y": 420,
+          "width": 420,
+          "height": 315,
+          "startSec": 3.33,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "tire",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/tire.svg",
+          "alt": "tire",
+          "x": 560,
+          "y": 400,
+          "width": 420,
+          "height": 315,
+          "startSec": 4.76,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "boot",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/rubber-boot.svg",
+          "alt": "rubber boot",
+          "x": 1000,
+          "y": 400,
+          "width": 420,
+          "height": 315,
+          "startSec": 5.9,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "cable",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cable-reel.svg",
+          "alt": "cable reel",
+          "x": 1440,
+          "y": 400,
+          "width": 420,
+          "height": 315,
+          "startSec": 7.04,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 130,
+          "y": 762,
+          "width": 1660,
+          "height": 73,
+          "startSec": 8.08,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 590,
+              "y": 30
+            },
+            {
+              "x": 1150,
+              "y": 43
+            },
+            {
+              "x": 1630,
+              "y": 32
+            }
+          ],
+          "strokeColor": "yellow",
+          "strokeWidth": 12,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC08.wav",
+      "audioDurationSec": 8.48
+    },
+    {
+      "id": "SC09",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 8.68,
+      "narration": "Điều đáng nhớ nhất ở giai đoạn này không phải sản phẩm, mà là một thói quen: Nokia sẵn sàng bỏ ngành cũ để lao vào ngành mới.",
+      "sourceIds": [
+        "N02"
+      ],
+      "chapter": "TỪ GIẤY ĐẾN ĐIỆN THOẠI",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "boot",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/rubber-boot.svg",
+          "alt": "rubber boot",
+          "x": 140,
+          "y": 330,
+          "width": 480,
+          "height": 360,
+          "startSec": 0.43,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "a",
+          "kind": "path",
+          "x": 630,
+          "y": 440,
+          "width": 580,
+          "height": 110,
+          "startSec": 2.6,
+          "durationSec": 1.1,
+          "points": [
+            {
+              "x": 30,
+              "y": 80
+            },
+            {
+              "x": 290,
+              "y": 30
+            },
+            {
+              "x": 550,
+              "y": 80
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "tower",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower.svg",
+          "alt": "cell tower",
+          "x": 1240,
+          "y": 150,
+          "width": 520,
+          "height": 600,
+          "startSec": 3.91,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "zIndex": 2
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "thói quen “lột xác”",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "center",
+          "x": 560,
+          "y": 760,
+          "width": 900,
+          "height": 90,
+          "startSec": 5.21,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC09.wav",
+      "audioDurationSec": 6.48
+    },
+    {
+      "id": "SC10",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 9.51,
+      "narration": "Đầu thập niên 1990, Nokia làm điều táo bạo nhất: bán dần các mảng truyền thống và dồn toàn lực vào viễn thông, đúng lúc mạng di động GSM bùng nổ.",
+      "sourceIds": [
+        "N01"
+      ],
+      "chapter": "TỪ GIẤY ĐẾN ĐIỆN THOẠI",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "gears",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/factory-gears.svg",
+          "alt": "factory gears",
+          "x": 120,
+          "y": 380,
+          "width": 520,
+          "height": 390,
+          "startSec": 0.29,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "cross",
+          "kind": "shape",
+          "shape": "line",
+          "x": 140,
+          "y": 560,
+          "width": 480,
+          "height": 40,
+          "startSec": 1.9,
+          "durationSec": 0.8,
+          "strokeColor": "red",
+          "strokeWidth": 12,
+          "action": "draw-on",
+          "showHand": false,
+          "zIndex": 3
+        },
+        {
+          "id": "brick",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/brick-phone.svg",
+          "alt": "brick phone",
+          "x": 860,
+          "y": 230,
+          "width": 330,
+          "height": 580,
+          "startSec": 3.33,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "bottom",
+          "zIndex": 2
+        },
+        {
+          "id": "tower",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower.svg",
+          "alt": "cell tower",
+          "x": 1300,
+          "y": 180,
+          "width": 520,
+          "height": 620,
+          "startSec": 4.76,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "g",
+          "kind": "text",
+          "text": "GSM",
+          "styleToken": "display",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1330,
+          "y": 800,
+          "width": 500,
+          "height": 160,
+          "startSec": 6.47,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "y",
+          "kind": "text",
+          "text": "đầu thập niên 1990",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 140,
+          "y": 160,
+          "width": 700,
+          "height": 80,
+          "startSec": 1.14,
+          "durationSec": 1.31,
+          "action": "handwrite",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC10.wav",
+      "audioDurationSec": 8.88
+    },
+    {
+      "id": "SC11",
+      "template": "stat",
+      "visualRecipe": "animated-stat",
+      "durationSec": 7.57,
+      "narration": "Năm 1998, Nokia vượt Motorola để trở thành hãng điện thoại lớn nhất thế giới, và giữ ngôi vị đó suốt mười bốn năm.",
+      "sourceIds": [
+        "N03"
+      ],
+      "chapter": "ĐẾ CHẾ ĐỈNH CAO",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "crown",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown.svg",
+          "alt": "crown",
+          "x": 1080,
+          "y": 160,
+          "width": 680,
+          "height": 510,
+          "startSec": 0.23,
+          "durationSec": 0.5,
+          "action": "scale-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "y",
+          "kind": "text",
+          "text": "1998",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 150,
+          "y": 160,
+          "width": 500,
+          "height": 90,
+          "startSec": 0.61,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "số 1 thế giới",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "left",
+          "x": 150,
+          "y": 260,
+          "width": 700,
+          "height": 80,
+          "startSec": 1.51,
+          "durationSec": 1.09,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "14",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 140,
+          "y": 420,
+          "width": 360,
+          "height": 190,
+          "startSec": 3.79,
+          "durationSec": 1.2,
+          "action": "counter",
+          "zIndex": 5
+        },
+        {
+          "id": "nl",
+          "kind": "text",
+          "text": "năm liên tiếp",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 460,
+          "y": 500,
+          "width": 520,
+          "height": 70,
+          "startSec": 4.69,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "left",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 120,
+          "y": 602,
+          "width": 760,
+          "height": 73,
+          "startSec": 6.06,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 275,
+              "y": 30
+            },
+            {
+              "x": 520,
+              "y": 43
+            },
+            {
+              "x": 730,
+              "y": 32
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC11.wav",
+      "audioDurationSec": 7.2
+    },
+    {
+      "id": "SC12",
+      "template": "stat",
+      "visualRecipe": "animated-stat",
+      "durationSec": 7.01,
+      "narration": "Những chiếc máy như Nokia 1100 bán ra khoảng 250 triệu chiếc, trở thành điện thoại bán chạy nhất mọi thời đại.",
+      "sourceIds": [
+        "N05"
+      ],
+      "chapter": "ĐẾ CHẾ ĐỈNH CAO",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "phone",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "alt": "candybar phone",
+          "x": 260,
+          "y": 160,
+          "width": 420,
+          "height": 760,
+          "startSec": 0.14,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "bottom",
+          "zIndex": 2
+        },
+        {
+          "id": "m",
+          "kind": "text",
+          "text": "Nokia 1100",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 880,
+          "y": 200,
+          "width": 600,
+          "height": 60,
+          "startSec": 0.84,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "right",
+          "zIndex": 5
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "250",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 870,
+          "y": 300,
+          "width": 460,
+          "height": 190,
+          "startSec": 2.1,
+          "durationSec": 1.2,
+          "action": "counter",
+          "zIndex": 5
+        },
+        {
+          "id": "u2",
+          "kind": "text",
+          "text": "triệu chiếc",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "left",
+          "x": 1300,
+          "y": 370,
+          "width": 520,
+          "height": 90,
+          "startSec": 3.36,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "bán chạy nhất mọi thời đại",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 880,
+          "y": 560,
+          "width": 900,
+          "height": 80,
+          "startSec": 4.56,
+          "durationSec": 1.67,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 855,
+          "y": 622,
+          "width": 880,
+          "height": 73,
+          "startSec": 5.96,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 317,
+              "y": 30
+            },
+            {
+              "x": 604,
+              "y": 43
+            },
+            {
+              "x": 850,
+              "y": 32
+            }
+          ],
+          "strokeColor": "yellow",
+          "strokeWidth": 12,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC12.wav",
+      "audioDurationSec": 6.32
+    },
+    {
+      "id": "SC13",
+      "template": "photo-callout",
+      "visualRecipe": "character-action",
+      "durationSec": 9.51,
+      "narration": "Ở Việt Nam, rất nhiều người có chiếc điện thoại đầu tiên là một chiếc Nokia: pin trâu, bền bỉ, rơi không vỡ, và trò chơi rắn săn mồi quen thuộc.",
+      "sourceIds": [],
+      "chapter": "ĐẾ CHẾ ĐỈNH CAO",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "phone",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "alt": "candybar phone",
+          "x": 760,
+          "y": 120,
+          "width": 440,
+          "height": 800,
+          "startSec": 0.19,
+          "durationSec": 0.6,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "pin trâu",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 180,
+          "y": 230,
+          "width": 460,
+          "height": 80,
+          "startSec": 1.9,
+          "durationSec": 0.86,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "aa",
+          "kind": "path",
+          "x": 530,
+          "y": 250,
+          "width": 270,
+          "height": 140,
+          "startSec": 2.47,
+          "durationSec": 0.6,
+          "points": [
+            {
+              "x": 30,
+              "y": 30
+            },
+            {
+              "x": 124.32,
+              "y": 98.03
+            },
+            {
+              "x": 240,
+              "y": 110
+            }
+          ],
+          "strokeColor": "navy",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "c",
+          "kind": "text",
+          "text": "rắn săn mồi",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "left",
+          "x": 1310,
+          "y": 180,
+          "width": 520,
+          "height": 80,
+          "startSec": 3.8,
+          "durationSec": 1,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "cc",
+          "kind": "path",
+          "x": 1110,
+          "y": 210,
+          "width": 230,
+          "height": 140,
+          "startSec": 4.37,
+          "durationSec": 0.6,
+          "points": [
+            {
+              "x": 200,
+              "y": 30
+            },
+            {
+              "x": 123.52,
+              "y": 88.1
+            },
+            {
+              "x": 30,
+              "y": 110
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "rơi không vỡ",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 1310,
+          "y": 700,
+          "width": 520,
+          "height": 80,
+          "startSec": 5.9,
+          "durationSec": 1.04,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "bb",
+          "kind": "path",
+          "x": 1150,
+          "y": 710,
+          "width": 190,
+          "height": 120,
+          "startSec": 6.47,
+          "durationSec": 0.6,
+          "points": [
+            {
+              "x": 160,
+              "y": 30
+            },
+            {
+              "x": 86.62,
+              "y": 41.84
+            },
+            {
+              "x": 30,
+              "y": 90
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC13.wav",
+      "audioDurationSec": 7.68
+    },
+    {
+      "id": "SC14",
+      "template": "stat",
+      "visualRecipe": "animated-stat",
+      "durationSec": 7.57,
+      "narration": "Năm 2000, giá trị vốn hóa của Nokia có lúc vượt 300 tỉ euro, biến nó thành công ty giá trị nhất châu Âu.",
+      "sourceIds": [
+        "N04"
+      ],
+      "chapter": "ĐẾ CHẾ ĐỈNH CAO",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "money",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/money-stack.svg",
+          "alt": "money stack",
+          "x": 1080,
+          "y": 240,
+          "width": 700,
+          "height": 525,
+          "startSec": 0.23,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "y",
+          "kind": "text",
+          "text": "Năm 2000",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 150,
+          "y": 190,
+          "width": 500,
+          "height": 80,
+          "startSec": 0.61,
+          "durationSec": 0.86,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "300",
+          "styleToken": "number",
+          "textColor": "navy",
+          "align": "left",
+          "x": 140,
+          "y": 300,
+          "width": 460,
+          "height": 190,
+          "startSec": 1.89,
+          "durationSec": 1.2,
+          "action": "counter",
+          "zIndex": 5
+        },
+        {
+          "id": "u2",
+          "kind": "text",
+          "text": "tỉ €",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 560,
+          "y": 380,
+          "width": 300,
+          "height": 90,
+          "startSec": 3.03,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "công ty giá trị nhất châu Âu",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 150,
+          "y": 540,
+          "width": 900,
+          "height": 70,
+          "startSec": 4.54,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "left",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 125,
+          "y": 592,
+          "width": 840,
+          "height": 73,
+          "startSec": 6.06,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 303,
+              "y": 30
+            },
+            {
+              "x": 576,
+              "y": 43
+            },
+            {
+              "x": 810,
+              "y": 32
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC14.wav",
+      "audioDurationSec": 5.92
+    },
+    {
+      "id": "SC15",
+      "template": "stat",
+      "visualRecipe": "collage-build",
+      "durationSec": 9.51,
+      "narration": "Với Phần Lan, Nokia gần như là một trụ cột kinh tế. Riêng năm 2000, công ty đóng góp khoảng 1,6 điểm phần trăm vào tăng trưởng GDP của cả nước.",
+      "sourceIds": [
+        "N16"
+      ],
+      "chapter": "ĐẾ CHẾ ĐỈNH CAO",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "flag",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/finland-flag.svg",
+          "alt": "finland flag",
+          "x": 140,
+          "y": 180,
+          "width": 620,
+          "height": 380,
+          "startSec": 0.19,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "left",
+          "zIndex": 2
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "tăng trưởng GDP Phần Lan, 2000",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 920,
+          "y": 160,
+          "width": 900,
+          "height": 80,
+          "startSec": 1.43,
+          "durationSec": 1.85,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "bar",
+          "kind": "shape",
+          "shape": "rectangle",
+          "x": 960,
+          "y": 300,
+          "width": 820,
+          "height": 120,
+          "startSec": 2.85,
+          "durationSec": 0.9,
+          "strokeColor": "ink",
+          "strokeWidth": 6,
+          "action": "draw-on",
+          "zIndex": 3
+        },
+        {
+          "id": "nok",
+          "kind": "shape",
+          "shape": "rectangle",
+          "x": 960,
+          "y": 300,
+          "width": 240,
+          "height": 120,
+          "startSec": 4.76,
+          "durationSec": 0.5,
+          "strokeColor": "navy",
+          "strokeWidth": 8,
+          "fillColor": "blue",
+          "action": "pop-in",
+          "zIndex": 3
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "≈ 1,6 điểm %",
+          "styleToken": "headline",
+          "textColor": "blue",
+          "align": "left",
+          "x": 960,
+          "y": 450,
+          "width": 700,
+          "height": 90,
+          "startSec": 5.9,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "đến từ riêng Nokia",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 960,
+          "y": 560,
+          "width": 700,
+          "height": 70,
+          "startSec": 7.13,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "right",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC15.wav",
+      "audioDurationSec": 7.68
+    },
+    {
+      "id": "SC16",
+      "template": "photo-callout",
+      "visualRecipe": "cutout-reveal",
+      "durationSec": 8.12,
+      "narration": "Và Nokia không hề lạc hậu. Họ làm điện thoại thông minh từ rất sớm, với hệ điều hành Symbian chạy trên hàng chục triệu máy.",
+      "sourceIds": [
+        "N07"
+      ],
+      "chapter": "ĐẾ CHẾ ĐỈNH CAO",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "sym",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/symbian-phone.svg",
+          "alt": "symbian phone",
+          "x": 1150,
+          "y": 130,
+          "width": 460,
+          "height": 800,
+          "startSec": 0.24,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "zIndex": 2
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "Smartphone từ rất sớm",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "left",
+          "x": 150,
+          "y": 250,
+          "width": 900,
+          "height": 90,
+          "startSec": 1.22,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "s",
+          "kind": "text",
+          "text": "Symbian",
+          "styleToken": "display",
+          "textColor": "blue",
+          "align": "left",
+          "x": 140,
+          "y": 400,
+          "width": 800,
+          "height": 160,
+          "startSec": 3.25,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 120,
+          "y": 552,
+          "width": 680,
+          "height": 73,
+          "startSec": 4.87,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 247,
+              "y": 30
+            },
+            {
+              "x": 464,
+              "y": 43
+            },
+            {
+              "x": 650,
+              "y": 32
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "a",
+          "kind": "path",
+          "x": 750,
+          "y": 380.57510980746935,
+          "width": 410,
+          "height": 129.42489019253065,
+          "startSec": 6.09,
+          "durationSec": 0.9,
+          "points": [
+            {
+              "x": 30,
+              "y": 99.42
+            },
+            {
+              "x": 198.24,
+              "y": 30
+            },
+            {
+              "x": 380,
+              "y": 39.42
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC16.wav",
+      "audioDurationSec": 5.84
+    },
+    {
+      "id": "SC17",
+      "template": "stat",
+      "visualRecipe": "animated-stat",
+      "durationSec": 7.57,
+      "narration": "Quý 3 năm 2007, gần một nửa số smartphone bán ra trên thế giới là của Nokia. Đó là đỉnh cao của đế chế.",
+      "sourceIds": [
+        "N07"
+      ],
+      "chapter": "ĐẾ CHẾ ĐỈNH CAO",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "pie",
+          "kind": "shape",
+          "shape": "circle",
+          "x": 1100,
+          "y": 200,
+          "width": 560,
+          "height": 560,
+          "startSec": 0.23,
+          "durationSec": 1,
+          "strokeColor": "ink",
+          "strokeWidth": 8,
+          "action": "draw-on",
+          "zIndex": 3
+        },
+        {
+          "id": "half",
+          "kind": "shape",
+          "shape": "circle",
+          "x": 1150,
+          "y": 250,
+          "width": 460,
+          "height": 460,
+          "startSec": 1.51,
+          "durationSec": 0.6,
+          "strokeColor": "navy",
+          "strokeWidth": 8,
+          "fillColor": "navy",
+          "action": "scale-in",
+          "zIndex": 3
+        },
+        {
+          "id": "y",
+          "kind": "text",
+          "text": "Quý 3/2007 · smartphone",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 150,
+          "y": 220,
+          "width": 800,
+          "height": 80,
+          "startSec": 0.76,
+          "durationSec": 1.54,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "49%",
+          "styleToken": "number",
+          "textColor": "navy",
+          "align": "left",
+          "x": 140,
+          "y": 330,
+          "width": 600,
+          "height": 190,
+          "startSec": 2.65,
+          "durationSec": 1.2,
+          "action": "counter",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "đỉnh cao của đế chế",
+          "styleToken": "subhead",
+          "textColor": "red",
+          "align": "left",
+          "x": 150,
+          "y": 560,
+          "width": 700,
+          "height": 70,
+          "startSec": 4.92,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "left",
+          "zIndex": 5
+        },
+        {
+          "id": "crown",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown.svg",
+          "alt": "crown",
+          "x": 1250,
+          "y": 60,
+          "width": 260,
+          "height": 195,
+          "startSec": 6.06,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC17.wav",
+      "audioDurationSec": 6.8
+    },
+    {
+      "id": "SC18",
+      "template": "photo-callout",
+      "visualRecipe": "cutout-reveal",
+      "durationSec": 7.29,
+      "narration": "Ngày 9 tháng 1 năm 2007, Apple giới thiệu iPhone: gần như không có phím bấm, chỉ một màn hình cảm ứng lớn.",
+      "sourceIds": [
+        "N08"
+      ],
+      "chapter": "CÚ SỐC NĂM 2007",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "touch",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "alt": "touch phone",
+          "x": 1100,
+          "y": 120,
+          "width": 460,
+          "height": 820,
+          "startSec": 0.22,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "bottom",
+          "zIndex": 2
+        },
+        {
+          "id": "d",
+          "kind": "text",
+          "text": "9/1/2007",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 150,
+          "y": 220,
+          "width": 600,
+          "height": 90,
+          "startSec": 0.87,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "iPhone ra mắt",
+          "styleToken": "display",
+          "textColor": "ink",
+          "align": "left",
+          "x": 140,
+          "y": 330,
+          "width": 900,
+          "height": 160,
+          "startSec": 2.19,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "màn hình cảm ứng thay cho bàn phím",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 150,
+          "y": 540,
+          "width": 900,
+          "height": 80,
+          "startSec": 4.37,
+          "durationSec": 2.03,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "a",
+          "kind": "path",
+          "x": 870,
+          "y": 490,
+          "width": 280,
+          "height": 140,
+          "startSec": 5.83,
+          "durationSec": 0.9,
+          "points": [
+            {
+              "x": 30,
+              "y": 110
+            },
+            {
+              "x": 129.75,
+              "y": 41.81
+            },
+            {
+              "x": 250,
+              "y": 30
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC18.wav",
+      "audioDurationSec": 6.08
+    },
+    {
+      "id": "SC19",
+      "template": "comparison",
+      "visualRecipe": "comparison-build",
+      "durationSec": 7.29,
+      "narration": "Nhiều hãng điện thoại khi đó nhìn chiếc máy này với sự hoài nghi: đắt, pin yếu, chưa có 3G, gõ chữ khó.",
+      "sourceIds": [
+        "N08"
+      ],
+      "chapter": "CÚ SỐC NĂM 2007",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "touch",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "alt": "touch phone",
+          "x": 160,
+          "y": 150,
+          "width": 420,
+          "height": 760,
+          "startSec": 0.15,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "đắt",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 760,
+          "y": 200,
+          "width": 400,
+          "height": 80,
+          "startSec": 1.09,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "pin yếu",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 1150,
+          "y": 300,
+          "width": 400,
+          "height": 80,
+          "startSec": 2.33,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "c",
+          "kind": "text",
+          "text": "chưa có 3G",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 780,
+          "y": 470,
+          "width": 500,
+          "height": 80,
+          "startSec": 3.65,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "d",
+          "kind": "text",
+          "text": "gõ chữ khó",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 1180,
+          "y": 620,
+          "width": 500,
+          "height": 80,
+          "startSec": 4.96,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "q",
+          "kind": "path",
+          "x": 670,
+          "y": 740,
+          "width": 1010,
+          "height": 100,
+          "startSec": 5.83,
+          "durationSec": 0.9,
+          "points": [
+            {
+              "x": 30,
+              "y": 60
+            },
+            {
+              "x": 330,
+              "y": 30
+            },
+            {
+              "x": 630,
+              "y": 70
+            },
+            {
+              "x": 980,
+              "y": 40
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 6,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC19.wav",
+      "audioDurationSec": 5.12
+    },
+    {
+      "id": "SC20",
+      "template": "stat",
+      "visualRecipe": "animated-stat",
+      "durationSec": 8.4,
+      "narration": "Và về số liệu, họ không sai ngay lập tức. Trong quý cuối năm 2007, Nokia còn lần đầu vượt 40% thị phần điện thoại toàn cầu.",
+      "sourceIds": [
+        "N06"
+      ],
+      "chapter": "CÚ SỐC NĂM 2007",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "crown",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown.svg",
+          "alt": "crown",
+          "x": 1180,
+          "y": 120,
+          "width": 520,
+          "height": 390,
+          "startSec": 0.25,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "phone",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "alt": "candybar phone",
+          "x": 1310,
+          "y": 470,
+          "width": 260,
+          "height": 470,
+          "startSec": 1.26,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "bottom",
+          "zIndex": 2
+        },
+        {
+          "id": "y",
+          "kind": "text",
+          "text": "Quý 4/2007",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 150,
+          "y": 200,
+          "width": 600,
+          "height": 80,
+          "startSec": 1.68,
+          "durationSec": 0.95,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "40%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 140,
+          "y": 310,
+          "width": 600,
+          "height": 190,
+          "startSec": 3.36,
+          "durationSec": 1.2,
+          "action": "counter",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "lần đầu vượt mốc này",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 150,
+          "y": 540,
+          "width": 800,
+          "height": 70,
+          "startSec": 5.71,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "left",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC20.wav",
+      "audioDurationSec": 8
+    },
+    {
+      "id": "SC21",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 9.23,
+      "narration": "Nhưng iPhone không chỉ là một chiếc điện thoại mới. Nó đổi luật chơi: giá trị không còn nằm ở phần cứng, mà ở phần mềm và kho ứng dụng.",
+      "sourceIds": [
+        "N08"
+      ],
+      "chapter": "CÚ SỐC NĂM 2007",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "phone",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "alt": "candybar phone",
+          "x": 160,
+          "y": 230,
+          "width": 330,
+          "height": 600,
+          "startSec": 0.18,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "hw",
+          "kind": "text",
+          "text": "phần cứng",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 150,
+          "y": 850,
+          "width": 400,
+          "height": 80,
+          "startSec": 1.11,
+          "durationSec": 0.91,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "a",
+          "kind": "path",
+          "x": 530,
+          "y": 440,
+          "width": 500,
+          "height": 110,
+          "startSec": 2.77,
+          "durationSec": 1,
+          "points": [
+            {
+              "x": 30,
+              "y": 80
+            },
+            {
+              "x": 250,
+              "y": 30
+            },
+            {
+              "x": 470,
+              "y": 80
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "touch",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "alt": "touch phone",
+          "x": 1060,
+          "y": 180,
+          "width": 380,
+          "height": 680,
+          "startSec": 4.15,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "sw",
+          "kind": "text",
+          "text": "phần mềm",
+          "styleToken": "subhead",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1480,
+          "y": 300,
+          "width": 400,
+          "height": 70,
+          "startSec": 5.54,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "right",
+          "zIndex": 5
+        },
+        {
+          "id": "app",
+          "kind": "text",
+          "text": "kho ứng dụng",
+          "styleToken": "subhead",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1480,
+          "y": 420,
+          "width": 400,
+          "height": 70,
+          "startSec": 6.65,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "right",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 1450,
+          "y": 472,
+          "width": 440,
+          "height": 73,
+          "startSec": 7.85,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 163,
+              "y": 30
+            },
+            {
+              "x": 296,
+              "y": 43
+            },
+            {
+              "x": 410,
+              "y": 32
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC21.wav",
+      "audioDurationSec": 6.64
+    },
+    {
+      "id": "SC22",
+      "template": "comparison",
+      "visualRecipe": "comparison-build",
+      "durationSec": 8.12,
+      "narration": "Một năm sau, Google tung ra Android và cho các hãng dùng miễn phí. Samsung, HTC và nhiều hãng khác lập tức có vũ khí mới.",
+      "sourceIds": [
+        "N12"
+      ],
+      "chapter": "CÚ SỐC NĂM 2007",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "Android · miễn phí",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 150,
+          "y": 120,
+          "width": 900,
+          "height": 90,
+          "startSec": 0.24,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "p1",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "alt": "touch phone",
+          "x": 250,
+          "y": 330,
+          "width": 300,
+          "height": 540,
+          "startSec": 2.03,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "bottom",
+          "zIndex": 2
+        },
+        {
+          "id": "p2",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "alt": "touch phone",
+          "x": 650,
+          "y": 300,
+          "width": 300,
+          "height": 540,
+          "startSec": 3.09,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "bottom",
+          "zIndex": 2
+        },
+        {
+          "id": "p3",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "alt": "touch phone",
+          "x": 1050,
+          "y": 330,
+          "width": 300,
+          "height": 540,
+          "startSec": 4.06,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "bottom",
+          "zIndex": 2
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "vũ khí mới cho mọi hãng",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 1240,
+          "y": 220,
+          "width": 620,
+          "height": 80,
+          "startSec": 5.68,
+          "durationSec": 1.54,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 130,
+          "y": 192,
+          "width": 760,
+          "height": 73,
+          "startSec": 1.22,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 275,
+              "y": 30
+            },
+            {
+              "x": 520,
+              "y": 43
+            },
+            {
+              "x": 730,
+              "y": 32
+            }
+          ],
+          "strokeColor": "navy",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC22.wav",
+      "audioDurationSec": 6.96
+    },
+    {
+      "id": "SC23",
+      "template": "cause-effect",
+      "visualRecipe": "whiteboard-draw",
+      "durationSec": 8.68,
+      "narration": "Cuộc đua chuyển từ ai làm điện thoại tốt nhất, sang ai xây được hệ sinh thái mạnh nhất. Và đó lại chính là điểm yếu của Nokia.",
+      "sourceIds": [
+        "N07"
+      ],
+      "chapter": "CÚ SỐC NĂM 2007",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "old",
+          "kind": "text",
+          "text": "điện thoại tốt nhất",
+          "styleToken": "subhead",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 150,
+          "y": 220,
+          "width": 700,
+          "height": 70,
+          "startSec": 0.26,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "strike",
+          "kind": "path",
+          "x": 110,
+          "y": 220,
+          "width": 740,
+          "height": 70,
+          "startSec": 1.56,
+          "durationSec": 0.5,
+          "points": [
+            {
+              "x": 30,
+              "y": 40
+            },
+            {
+              "x": 710,
+              "y": 30
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "a",
+          "kind": "path",
+          "x": 470,
+          "y": 300,
+          "width": 260,
+          "height": 250,
+          "startSec": 2.43,
+          "durationSec": 0.9,
+          "points": [
+            {
+              "x": 30,
+              "y": 30
+            },
+            {
+              "x": 150.66,
+              "y": 103.25
+            },
+            {
+              "x": 230,
+              "y": 220
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "new",
+          "kind": "text",
+          "text": "hệ sinh thái mạnh nhất",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 600,
+          "y": 540,
+          "width": 1100,
+          "height": 90,
+          "startSec": 3.3,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "touch",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "alt": "touch phone",
+          "x": 1450,
+          "y": 100,
+          "width": 260,
+          "height": 460,
+          "startSec": 4.34,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "orbit",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 1340,
+          "y": 60,
+          "width": 480,
+          "height": 540,
+          "startSec": 5.38,
+          "durationSec": 0.8,
+          "strokeColor": "blue",
+          "strokeWidth": 6,
+          "action": "draw-on",
+          "zIndex": 3
+        },
+        {
+          "id": "weak",
+          "kind": "text",
+          "text": "điểm yếu của Nokia",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 620,
+          "y": 700,
+          "width": 700,
+          "height": 80,
+          "startSec": 6.94,
+          "durationSec": 1.31,
+          "action": "handwrite",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC23.wav",
+      "audioDurationSec": 6.08
+    },
+    {
+      "id": "SC24",
+      "template": "chapter",
+      "visualRecipe": "handwrite",
+      "durationSec": 7.01,
+      "narration": "Nếu chỉ vì iPhone, Nokia vẫn còn nhiều năm để phản công. Vấn đề là căn bệnh đã nằm sẵn bên trong.",
+      "sourceIds": [],
+      "chapter": "CĂN BỆNH BÊN TRONG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "ch",
+          "kind": "text",
+          "text": "Chương 4",
+          "styleToken": "label",
+          "textColor": "red",
+          "align": "left",
+          "x": 160,
+          "y": 300,
+          "width": 400,
+          "height": 40,
+          "startSec": 0.14,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "Căn bệnh bên trong",
+          "styleToken": "display",
+          "textColor": "ink",
+          "align": "left",
+          "x": 150,
+          "y": 360,
+          "width": 1300,
+          "height": 300,
+          "startSec": 0.7,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 130,
+          "y": 662,
+          "width": 960,
+          "height": 73,
+          "startSec": 3.15,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 345,
+              "y": 30
+            },
+            {
+              "x": 660,
+              "y": 43
+            },
+            {
+              "x": 930,
+              "y": 32
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "berg",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/iceberg.svg",
+          "alt": "iceberg",
+          "x": 1380,
+          "y": 520,
+          "width": 420,
+          "height": 370,
+          "startSec": 4.21,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC24.wav",
+      "audioDurationSec": 5.28
+    },
+    {
+      "id": "SC25",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 8.4,
+      "narration": "Symbian được thiết kế cho thời của bàn phím và màn hình nhỏ. Để theo kịp màn hình cảm ứng, nó phải được vá đi vá lại.",
+      "sourceIds": [
+        "N07"
+      ],
+      "chapter": "CĂN BỆNH BÊN TRONG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "sym",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/symbian-phone.svg",
+          "alt": "symbian phone",
+          "x": 200,
+          "y": 140,
+          "width": 440,
+          "height": 780,
+          "startSec": 0.17,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "thiết kế cho bàn phím",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 760,
+          "y": 200,
+          "width": 800,
+          "height": 80,
+          "startSec": 1.26,
+          "durationSec": 1.44,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "p1",
+          "kind": "shape",
+          "shape": "rectangle",
+          "x": 820,
+          "y": 360,
+          "width": 200,
+          "height": 110,
+          "startSec": 2.94,
+          "durationSec": 0.8,
+          "strokeColor": "yellow",
+          "strokeWidth": 10,
+          "rotation": -8,
+          "action": "draw-on",
+          "zIndex": 3
+        },
+        {
+          "id": "p2",
+          "kind": "shape",
+          "shape": "rectangle",
+          "x": 1080,
+          "y": 420,
+          "width": 200,
+          "height": 110,
+          "startSec": 4.03,
+          "durationSec": 0.8,
+          "strokeColor": "yellow",
+          "strokeWidth": 10,
+          "rotation": 10,
+          "action": "draw-on",
+          "zIndex": 3
+        },
+        {
+          "id": "p3",
+          "kind": "shape",
+          "shape": "rectangle",
+          "x": 900,
+          "y": 540,
+          "width": 200,
+          "height": 110,
+          "startSec": 5.04,
+          "durationSec": 0.8,
+          "strokeColor": "yellow",
+          "strokeWidth": 10,
+          "rotation": 4,
+          "action": "draw-on",
+          "zIndex": 3
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "vá đi vá lại",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 780,
+          "y": 720,
+          "width": 800,
+          "height": 90,
+          "startSec": 6.05,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC25.wav",
+      "audioDurationSec": 6.08
+    },
+    {
+      "id": "SC26",
+      "template": "comparison",
+      "visualRecipe": "comparison-build",
+      "durationSec": 8.96,
+      "narration": "Lập trình viên than phiền rằng viết ứng dụng cho Symbian vừa chậm vừa rắc rối. Trong khi đó, iOS và Android ngày càng hút họ về phía mình.",
+      "sourceIds": [
+        "N07"
+      ],
+      "chapter": "CĂN BỆNH BÊN TRONG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "sym",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/symbian-phone.svg",
+          "alt": "symbian phone",
+          "x": 200,
+          "y": 200,
+          "width": 340,
+          "height": 600,
+          "startSec": 0.18,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "s",
+          "kind": "text",
+          "text": "chậm · rắc rối",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 140,
+          "y": 830,
+          "width": 600,
+          "height": 80,
+          "startSec": 1.34,
+          "durationSec": 1.13,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "t1",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "alt": "touch phone",
+          "x": 1250,
+          "y": 180,
+          "width": 330,
+          "height": 600,
+          "startSec": 3.14,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "zIndex": 2
+        },
+        {
+          "id": "ios",
+          "kind": "text",
+          "text": "iOS · Android",
+          "styleToken": "subhead",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1200,
+          "y": 820,
+          "width": 600,
+          "height": 70,
+          "startSec": 4.3,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "a1",
+          "kind": "path",
+          "x": 570,
+          "y": 280.0356400387848,
+          "width": 640,
+          "height": 129.96435996121522,
+          "startSec": 5.38,
+          "durationSec": 1,
+          "points": [
+            {
+              "x": 30,
+              "y": 99.96
+            },
+            {
+              "x": 317.93,
+              "y": 30
+            },
+            {
+              "x": 610,
+              "y": 79.96
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "a2",
+          "kind": "path",
+          "x": 570,
+          "y": 530,
+          "width": 640,
+          "height": 110,
+          "startSec": 6.72,
+          "durationSec": 0.9,
+          "points": [
+            {
+              "x": 30,
+              "y": 30
+            },
+            {
+              "x": 320,
+              "y": 80
+            },
+            {
+              "x": 610,
+              "y": 30
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "dev",
+          "kind": "text",
+          "text": "lập trình viên",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "left",
+          "x": 720,
+          "y": 220,
+          "width": 500,
+          "height": 80,
+          "startSec": 5.38,
+          "durationSec": 1.13,
+          "action": "handwrite",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC26.wav",
+      "audioDurationSec": 7.36
+    },
+    {
+      "id": "SC27",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 7.84,
+      "narration": "Nokia cũng có những dự án khác như MeeGo, nhưng các nhóm nội bộ tranh giành nguồn lực, và sản phẩm liên tục bị chậm.",
+      "sourceIds": [
+        "N09"
+      ],
+      "chapter": "CĂN BỆNH BÊN TRONG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "g",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/factory-gears.svg",
+          "alt": "factory gears",
+          "x": 650,
+          "y": 220,
+          "width": 620,
+          "height": 465,
+          "startSec": 0.16,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "m",
+          "kind": "text",
+          "text": "MeeGo",
+          "styleToken": "headline",
+          "textColor": "blue",
+          "align": "left",
+          "x": 150,
+          "y": 180,
+          "width": 500,
+          "height": 90,
+          "startSec": 1.18,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "s",
+          "kind": "text",
+          "text": "Symbian",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 1420,
+          "y": 180,
+          "width": 450,
+          "height": 90,
+          "startSec": 1.96,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "a1",
+          "kind": "path",
+          "x": 350,
+          "y": 270,
+          "width": 400,
+          "height": 180,
+          "startSec": 3.14,
+          "durationSec": 0.9,
+          "points": [
+            {
+              "x": 30,
+              "y": 30
+            },
+            {
+              "x": 190.02,
+              "y": 118.29
+            },
+            {
+              "x": 370,
+              "y": 150
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "a2",
+          "kind": "path",
+          "x": 1190,
+          "y": 270,
+          "width": 440,
+          "height": 180,
+          "startSec": 3.92,
+          "durationSec": 0.9,
+          "points": [
+            {
+              "x": 410,
+              "y": 30
+            },
+            {
+              "x": 229.03,
+              "y": 118.61
+            },
+            {
+              "x": 30,
+              "y": 150
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "tranh giành nguồn lực · trễ hẹn",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "center",
+          "x": 460,
+          "y": 760,
+          "width": 1000,
+          "height": 80,
+          "startSec": 5.49,
+          "durationSec": 1.9,
+          "action": "handwrite",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC27.wav",
+      "audioDurationSec": 6
+    },
+    {
+      "id": "SC28",
+      "template": "photo-callout",
+      "visualRecipe": "collage-build",
+      "durationSec": 9.51,
+      "narration": "Nhưng nguyên nhân sâu xa nằm ở con người. Hai nhà nghiên cứu Timo Vuori và Quy Huy đã phỏng vấn 76 lãnh đạo, quản lý và kỹ sư của Nokia.",
+      "sourceIds": [
+        "N09"
+      ],
+      "chapter": "CĂN BỆNH BÊN TRONG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "e",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/executive.svg",
+          "alt": "executive",
+          "x": 1000,
+          "y": 200,
+          "width": 380,
+          "height": 580,
+          "startSec": 0.48,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "bottom",
+          "zIndex": 2
+        },
+        {
+          "id": "m",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager.svg",
+          "alt": "manager",
+          "x": 1380,
+          "y": 230,
+          "width": 380,
+          "height": 580,
+          "startSec": 1.43,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "bottom",
+          "zIndex": 2
+        },
+        {
+          "id": "who",
+          "kind": "text",
+          "text": "Timo Vuori · Quy Huy",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 150,
+          "y": 200,
+          "width": 800,
+          "height": 70,
+          "startSec": 2.85,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "left",
+          "zIndex": 5
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "76",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 140,
+          "y": 320,
+          "width": 360,
+          "height": 190,
+          "startSec": 4.76,
+          "durationSec": 1.2,
+          "action": "counter",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "cuộc phỏng vấn trong nội bộ Nokia",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 150,
+          "y": 540,
+          "width": 820,
+          "height": 80,
+          "startSec": 6.66,
+          "durationSec": 1.99,
+          "action": "handwrite",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC28.wav",
+      "audioDurationSec": 7.44
+    },
+    {
+      "id": "SC29",
+      "template": "photo-callout",
+      "visualRecipe": "character-action",
+      "durationSec": 7.57,
+      "narration": "Họ phát hiện một văn hóa sợ hãi. Lãnh đạo cấp cao sợ đối thủ bên ngoài, và sợ áp lực từ cổ đông.",
+      "sourceIds": [
+        "N09"
+      ],
+      "chapter": "CĂN BỆNH BÊN TRONG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "e",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/executive.svg",
+          "alt": "executive",
+          "x": 220,
+          "y": 180,
+          "width": 460,
+          "height": 700,
+          "startSec": 0.23,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "Lãnh đạo cấp cao sợ…",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 820,
+          "y": 160,
+          "width": 1000,
+          "height": 90,
+          "startSec": 1.14,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "đối thủ bên ngoài",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 900,
+          "y": 360,
+          "width": 700,
+          "height": 80,
+          "startSec": 3.03,
+          "durationSec": 1.27,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "cổ đông",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 900,
+          "y": 500,
+          "width": 700,
+          "height": 80,
+          "startSec": 4.54,
+          "durationSec": 0.82,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "aa",
+          "kind": "path",
+          "x": 610,
+          "y": 320.4081822850357,
+          "width": 300,
+          "height": 109.5918177149643,
+          "startSec": 3.63,
+          "durationSec": 0.6,
+          "points": [
+            {
+              "x": 270,
+              "y": 79.59
+            },
+            {
+              "x": 154.93,
+              "y": 30
+            },
+            {
+              "x": 30,
+              "y": 39.59
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "bb",
+          "kind": "path",
+          "x": 610,
+          "y": 450,
+          "width": 300,
+          "height": 120,
+          "startSec": 5.3,
+          "durationSec": 0.6,
+          "points": [
+            {
+              "x": 270,
+              "y": 90
+            },
+            {
+              "x": 142.72,
+              "y": 89.1
+            },
+            {
+              "x": 30,
+              "y": 30
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC29.wav",
+      "audioDurationSec": 5.36
+    },
+    {
+      "id": "SC30",
+      "template": "photo-callout",
+      "visualRecipe": "character-action",
+      "durationSec": 6.46,
+      "narration": "Còn quản lý cấp trung lại sợ chính cấp trên và đồng nghiệp. Họ ngại mang tin xấu lên trên.",
+      "sourceIds": [
+        "N09"
+      ],
+      "chapter": "CĂN BỆNH BÊN TRONG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "m",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager.svg",
+          "alt": "manager",
+          "x": 1240,
+          "y": 180,
+          "width": 460,
+          "height": 700,
+          "startSec": 0.19,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "Quản lý cấp trung sợ…",
+          "styleToken": "headline",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 150,
+          "y": 160,
+          "width": 1000,
+          "height": 90,
+          "startSec": 0.97,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "cấp trên",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 200,
+          "y": 360,
+          "width": 500,
+          "height": 80,
+          "startSec": 2.26,
+          "durationSec": 0.86,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "đồng nghiệp",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 200,
+          "y": 480,
+          "width": 500,
+          "height": 80,
+          "startSec": 3.23,
+          "durationSec": 1,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "c",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 150,
+          "y": 620,
+          "width": 800,
+          "height": 140,
+          "startSec": 4.39,
+          "durationSec": 0.8,
+          "strokeColor": "red",
+          "strokeWidth": 7,
+          "action": "draw-on",
+          "zIndex": 3
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "ngại báo tin xấu",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 230,
+          "y": 655,
+          "width": 660,
+          "height": 70,
+          "startSec": 4.65,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC30.wav",
+      "audioDurationSec": 4.72
+    },
+    {
+      "id": "SC31",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 8.4,
+      "narration": "Kết quả là tin xấu bị lọc dần trên đường đi lên. Lãnh đạo nhận được một bức tranh lạc quan hơn nhiều so với thực tế.",
+      "sourceIds": [
+        "N09"
+      ],
+      "chapter": "CĂN BỆNH BÊN TRONG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "m",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager.svg",
+          "alt": "manager",
+          "x": 160,
+          "y": 470,
+          "width": 300,
+          "height": 460,
+          "startSec": 0.17,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "e",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/executive.svg",
+          "alt": "executive",
+          "x": 1440,
+          "y": 80,
+          "width": 300,
+          "height": 460,
+          "startSec": 0.84,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "up",
+          "kind": "path",
+          "x": 450,
+          "y": 270,
+          "width": 1000,
+          "height": 460,
+          "startSec": 2.1,
+          "durationSec": 1.2,
+          "points": [
+            {
+              "x": 30,
+              "y": 430
+            },
+            {
+              "x": 350,
+              "y": 350
+            },
+            {
+              "x": 650,
+              "y": 150
+            },
+            {
+              "x": 970,
+              "y": 30
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 10,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "bad",
+          "kind": "text",
+          "text": "tin xấu",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 520,
+          "y": 560,
+          "width": 300,
+          "height": 80,
+          "startSec": 2.52,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "f1",
+          "kind": "shape",
+          "shape": "line",
+          "x": 860,
+          "y": 520,
+          "width": 120,
+          "height": 40,
+          "startSec": 4.03,
+          "durationSec": 0.8,
+          "strokeColor": "red",
+          "strokeWidth": 10,
+          "rotation": 45,
+          "action": "draw-on",
+          "showHand": false,
+          "zIndex": 3
+        },
+        {
+          "id": "good",
+          "kind": "text",
+          "text": "“mọi thứ ổn”",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1060,
+          "y": 180,
+          "width": 420,
+          "height": 80,
+          "startSec": 5.21,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "bị lọc trên đường đi lên",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 600,
+          "y": 860,
+          "width": 800,
+          "height": 70,
+          "startSec": 6.55,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "bottom",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC31.wav",
+      "audioDurationSec": 5.44
+    },
+    {
+      "id": "SC32",
+      "template": "quote",
+      "visualRecipe": "handwrite",
+      "durationSec": 9.23,
+      "narration": "Các nhà nghiên cứu gọi đó là cận thị thời gian: công ty dồn sức cho những sản phẩm ra mắt ngay, thay vì cho nền tảng của tương lai.",
+      "sourceIds": [
+        "N09"
+      ],
+      "chapter": "CĂN BỆNH BÊN TRONG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "g",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/glasses.svg",
+          "alt": "glasses",
+          "x": 1060,
+          "y": 200,
+          "width": 720,
+          "height": 360,
+          "startSec": 0.28,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "q",
+          "kind": "text",
+          "text": "“Cận thị thời gian”",
+          "styleToken": "display",
+          "textColor": "navy",
+          "align": "left",
+          "x": 140,
+          "y": 180,
+          "width": 1000,
+          "height": 300,
+          "startSec": 1.38,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "ra mắt ngay",
+          "styleToken": "subhead",
+          "textColor": "red",
+          "align": "left",
+          "x": 160,
+          "y": 600,
+          "width": 500,
+          "height": 70,
+          "startSec": 4.62,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "nền tảng tương lai",
+          "styleToken": "subhead",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 1020,
+          "y": 650,
+          "width": 700,
+          "height": 70,
+          "startSec": 5.72,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "h",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/hourglass.svg",
+          "alt": "hourglass",
+          "x": 700,
+          "y": 560,
+          "width": 260,
+          "height": 340,
+          "startSec": 6.65,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC32.wav",
+      "audioDurationSec": 6.56
+    },
+    {
+      "id": "SC33",
+      "template": "quote",
+      "visualRecipe": "whiteboard-draw",
+      "durationSec": 8.4,
+      "narration": "Nói cách khác, Nokia không chết vì không nhìn thấy iPhone. Họ gục ngã vì những người nhìn thấy rõ nhất lại không dám nói đủ to.",
+      "sourceIds": [
+        "N09"
+      ],
+      "chapter": "CĂN BỆNH BÊN TRONG",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "m",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager.svg",
+          "alt": "manager",
+          "x": 1260,
+          "y": 200,
+          "width": 440,
+          "height": 680,
+          "startSec": 0.25,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "Không phải vì không nhìn thấy…",
+          "styleToken": "headline",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 140,
+          "y": 200,
+          "width": 1100,
+          "height": 180,
+          "startSec": 1.01,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "…mà vì không dám nói",
+          "styleToken": "display",
+          "textColor": "red",
+          "align": "left",
+          "x": 140,
+          "y": 470,
+          "width": 1100,
+          "height": 300,
+          "startSec": 4.03,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 120,
+          "y": 762,
+          "width": 960,
+          "height": 73,
+          "startSec": 6.72,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 345,
+              "y": 30
+            },
+            {
+              "x": 660,
+              "y": 43
+            },
+            {
+              "x": 930,
+              "y": 32
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC33.wav",
+      "audioDurationSec": 6.56
+    },
+    {
+      "id": "SC34",
+      "template": "photo-callout",
+      "visualRecipe": "cutout-reveal",
+      "durationSec": 6.73,
+      "narration": "Tháng 9 năm 2010, Nokia bổ nhiệm CEO người nước ngoài đầu tiên: Stephen Elop, một cựu lãnh đạo của Microsoft.",
+      "sourceIds": [
+        "N10"
+      ],
+      "chapter": "NỀN TẢNG ĐANG CHÁY",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "e",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/executive.svg",
+          "alt": "Minh họa một lãnh đạo, không phải chân dung thật",
+          "x": 1180,
+          "y": 170,
+          "width": 480,
+          "height": 740,
+          "startSec": 0.2,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "zIndex": 2
+        },
+        {
+          "id": "d",
+          "kind": "text",
+          "text": "9/2010",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 150,
+          "y": 200,
+          "width": 500,
+          "height": 90,
+          "startSec": 1.01,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "Stephen Elop",
+          "styleToken": "display",
+          "textColor": "ink",
+          "align": "left",
+          "x": 140,
+          "y": 320,
+          "width": 1000,
+          "height": 160,
+          "startSec": 2.02,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "CEO · từng là lãnh đạo Microsoft",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 150,
+          "y": 530,
+          "width": 900,
+          "height": 80,
+          "startSec": 4.04,
+          "durationSec": 1.94,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 125,
+          "y": 592,
+          "width": 820,
+          "height": 73,
+          "startSec": 5.52,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 296,
+              "y": 30
+            },
+            {
+              "x": 562,
+              "y": 43
+            },
+            {
+              "x": 790,
+              "y": 32
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC34.wav",
+      "audioDurationSec": 7.12
+    },
+    {
+      "id": "SC35",
+      "template": "quote",
+      "visualRecipe": "cutout-reveal",
+      "durationSec": 8.68,
+      "narration": "Tháng 2 năm 2011, ông gửi toàn công ty một bản ghi nhớ nổi tiếng, ví Nokia như một người đứng trên giàn khoan dầu đang bốc cháy.",
+      "sourceIds": [
+        "N10"
+      ],
+      "chapter": "NỀN TẢNG ĐANG CHÁY",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "rig",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/oil-platform.svg",
+          "alt": "oil platform",
+          "x": 900,
+          "y": 120,
+          "width": 900,
+          "height": 790,
+          "startSec": 0.26,
+          "durationSec": 0.7,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "d",
+          "kind": "text",
+          "text": "2/2011",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 150,
+          "y": 180,
+          "width": 400,
+          "height": 90,
+          "startSec": 1.04,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "q",
+          "kind": "text",
+          "text": "“Nền tảng đang cháy”",
+          "styleToken": "display",
+          "textColor": "ink",
+          "align": "left",
+          "x": 140,
+          "y": 300,
+          "width": 820,
+          "height": 300,
+          "startSec": 2.6,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "bản ghi nhớ gửi toàn công ty",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 150,
+          "y": 650,
+          "width": 800,
+          "height": 80,
+          "startSec": 5.9,
+          "durationSec": 1.76,
+          "action": "handwrite",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC35.wav",
+      "audioDurationSec": 6.88
+    },
+    {
+      "id": "SC36",
+      "template": "cause-effect",
+      "visualRecipe": "character-action",
+      "durationSec": 6.18,
+      "narration": "Thông điệp rất rõ: đứng yên là chết. Nokia phải nhảy xuống làn nước lạnh để tìm lối thoát.",
+      "sourceIds": [
+        "N10"
+      ],
+      "chapter": "NỀN TẢNG ĐANG CHÁY",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "rig",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/oil-platform.svg",
+          "alt": "oil platform",
+          "x": 960,
+          "y": 140,
+          "width": 860,
+          "height": 750,
+          "startSec": 0.12,
+          "durationSec": 0.5,
+          "action": "float",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "đứng yên = chết",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 150,
+          "y": 220,
+          "width": 800,
+          "height": 90,
+          "startSec": 0.93,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "jump",
+          "kind": "path",
+          "x": 892.3303189170896,
+          "y": 270,
+          "width": 237.66968108291042,
+          "height": 660,
+          "startSec": 2.78,
+          "durationSec": 1,
+          "points": [
+            {
+              "x": 207.67,
+              "y": 30
+            },
+            {
+              "x": 30,
+              "y": 306.47
+            },
+            {
+              "x": 87.67,
+              "y": 630
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "nhảy xuống nước lạnh",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 150,
+          "y": 600,
+          "width": 760,
+          "height": 80,
+          "startSec": 4.02,
+          "durationSec": 1.4,
+          "action": "handwrite",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC36.wav",
+      "audioDurationSec": 4.08
+    },
+    {
+      "id": "SC37",
+      "template": "photo-callout",
+      "visualRecipe": "collage-build",
+      "durationSec": 6.18,
+      "narration": "Ngày 11 tháng 2 năm 2011, Nokia công bố chọn Windows Phone của Microsoft làm nền tảng smartphone chính.",
+      "sourceIds": [
+        "N11"
+      ],
+      "chapter": "NỀN TẢNG ĐANG CHÁY",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "hs",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/handshake.svg",
+          "alt": "handshake",
+          "x": 520,
+          "y": 300,
+          "width": 880,
+          "height": 565,
+          "startSec": 0.19,
+          "durationSec": 0.5,
+          "action": "scale-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "d",
+          "kind": "text",
+          "text": "11/2/2011",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 150,
+          "y": 120,
+          "width": 600,
+          "height": 90,
+          "startSec": 0.93,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "Nokia",
+          "styleToken": "subhead",
+          "textColor": "navy",
+          "align": "left",
+          "x": 300,
+          "y": 820,
+          "width": 400,
+          "height": 70,
+          "startSec": 2.16,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "left",
+          "zIndex": 5
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "Microsoft",
+          "styleToken": "subhead",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 1300,
+          "y": 820,
+          "width": 400,
+          "height": 70,
+          "startSec": 2.78,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "right",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "Windows Phone",
+          "styleToken": "display",
+          "textColor": "blue",
+          "align": "left",
+          "x": 760,
+          "y": 100,
+          "width": 1100,
+          "height": 160,
+          "startSec": 3.83,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC37.wav",
+      "audioDurationSec": 6.48
+    },
+    {
+      "id": "SC38",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 8.12,
+      "narration": "Quyết định này gây tranh cãi lớn. Symbian bị coi là quá khứ trước khi có sản phẩm thay thế, khiến doanh số rơi nhanh hơn.",
+      "sourceIds": [
+        "N07",
+        "N11"
+      ],
+      "chapter": "NỀN TẢNG ĐANG CHÁY",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "sym",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/symbian-phone.svg",
+          "alt": "symbian phone",
+          "x": 200,
+          "y": 180,
+          "width": 400,
+          "height": 700,
+          "startSec": 0.16,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "x1",
+          "kind": "shape",
+          "shape": "line",
+          "x": 160,
+          "y": 520,
+          "width": 480,
+          "height": 40,
+          "startSec": 1.46,
+          "durationSec": 0.8,
+          "strokeColor": "red",
+          "strokeWidth": 14,
+          "rotation": 40,
+          "action": "draw-on",
+          "showHand": false,
+          "zIndex": 3
+        },
+        {
+          "id": "x2",
+          "kind": "shape",
+          "shape": "line",
+          "x": 160,
+          "y": 520,
+          "width": 480,
+          "height": 40,
+          "startSec": 1.95,
+          "durationSec": 0.8,
+          "strokeColor": "red",
+          "strokeWidth": 14,
+          "rotation": -40,
+          "action": "draw-on",
+          "showHand": false,
+          "zIndex": 3
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "bị khai tử quá sớm",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "left",
+          "x": 760,
+          "y": 200,
+          "width": 1000,
+          "height": 90,
+          "startSec": 2.84,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "drop",
+          "kind": "path",
+          "x": 770,
+          "y": 390,
+          "width": 660,
+          "height": 460,
+          "startSec": 4.47,
+          "durationSec": 1,
+          "points": [
+            {
+              "x": 30,
+              "y": 30
+            },
+            {
+              "x": 280,
+              "y": 70
+            },
+            {
+              "x": 480,
+              "y": 210
+            },
+            {
+              "x": 630,
+              "y": 430
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 10,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "doanh số rơi nhanh hơn",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 1080,
+          "y": 860,
+          "width": 760,
+          "height": 80,
+          "startSec": 6.33,
+          "durationSec": 1.49,
+          "action": "handwrite",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC38.wav",
+      "audioDurationSec": 6.16
+    },
+    {
+      "id": "SC39",
+      "template": "comparison",
+      "visualRecipe": "comparison-build",
+      "durationSec": 5.9,
+      "narration": "Còn Windows Phone đến muộn, ít ứng dụng, và không đủ sức chen vào giữa iOS và Android.",
+      "sourceIds": [
+        "N11"
+      ],
+      "chapter": "NỀN TẢNG ĐANG CHÁY",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "t1",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "alt": "touch phone",
+          "x": 160,
+          "y": 260,
+          "width": 320,
+          "height": 580,
+          "startSec": 0.12,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "t2",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "alt": "touch phone",
+          "x": 1440,
+          "y": 260,
+          "width": 320,
+          "height": 580,
+          "startSec": 0.59,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "l",
+          "kind": "text",
+          "text": "iOS",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 240,
+          "y": 860,
+          "width": 200,
+          "height": 70,
+          "startSec": 0.89,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "r",
+          "kind": "text",
+          "text": "Android",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 1480,
+          "y": 860,
+          "width": 300,
+          "height": 70,
+          "startSec": 1.18,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "wp",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "alt": "touch phone",
+          "x": 830,
+          "y": 400,
+          "width": 260,
+          "height": 470,
+          "startSec": 2.07,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "top",
+          "zIndex": 2
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "đến muộn · ít ứng dụng",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "center",
+          "x": 520,
+          "y": 160,
+          "width": 900,
+          "height": 90,
+          "startSec": 3.54,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC39.wav",
+      "audioDurationSec": 4.8
+    },
+    {
+      "id": "SC40",
+      "template": "timeline",
+      "visualRecipe": "timeline-draw",
+      "durationSec": 7.29,
+      "narration": "Quý đầu năm 2012, Samsung vượt Nokia trở thành hãng điện thoại lớn nhất thế giới. Mười bốn năm ngôi vương khép lại.",
+      "sourceIds": [
+        "N12"
+      ],
+      "chapter": "NỀN TẢNG ĐANG CHÁY",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "line",
+          "kind": "path",
+          "x": 110,
+          "y": 520,
+          "width": 1700,
+          "height": 75,
+          "startSec": 0.15,
+          "durationSec": 1.2,
+          "points": [
+            {
+              "x": 30,
+              "y": 40
+            },
+            {
+              "x": 590,
+              "y": 30
+            },
+            {
+              "x": 1140,
+              "y": 45
+            },
+            {
+              "x": 1670,
+              "y": 35
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "1998",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 150,
+          "y": 420,
+          "width": 300,
+          "height": 90,
+          "startSec": 1.31,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "crown",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown.svg",
+          "alt": "crown",
+          "x": 170,
+          "y": 230,
+          "width": 240,
+          "height": 180,
+          "startSec": 1.82,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "Q1/2012",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 1380,
+          "y": 420,
+          "width": 400,
+          "height": 90,
+          "startSec": 3.28,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "c",
+          "kind": "text",
+          "text": "Samsung vượt lên",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 1240,
+          "y": 620,
+          "width": 620,
+          "height": 80,
+          "startSec": 4.37,
+          "durationSec": 1.22,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "14 năm",
+          "styleToken": "subhead",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 720,
+          "y": 600,
+          "width": 400,
+          "height": 70,
+          "startSec": 5.47,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC40.wav",
+      "audioDurationSec": 6.72
+    },
+    {
+      "id": "SC41",
+      "template": "stat",
+      "visualRecipe": "animated-stat",
+      "durationSec": 6.73,
+      "narration": "Thị phần smartphone của Nokia từ gần 49% năm 2007 rơi xuống chỉ còn khoảng 3,5% vào quý 3 năm 2012.",
+      "sourceIds": [
+        "N07"
+      ],
+      "chapter": "NỀN TẢNG ĐANG CHÁY",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "49%",
+          "styleToken": "number",
+          "textColor": "navy",
+          "align": "left",
+          "x": 140,
+          "y": 180,
+          "width": 600,
+          "height": 190,
+          "startSec": 0.2,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "ay",
+          "kind": "text",
+          "text": "Q3/2007",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 160,
+          "y": 390,
+          "width": 400,
+          "height": 80,
+          "startSec": 0.81,
+          "durationSec": 0.82,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "drop",
+          "kind": "path",
+          "x": 670,
+          "y": 230,
+          "width": 660,
+          "height": 500,
+          "startSec": 2.02,
+          "durationSec": 1.1,
+          "points": [
+            {
+              "x": 30,
+              "y": 30
+            },
+            {
+              "x": 280,
+              "y": 100
+            },
+            {
+              "x": 480,
+              "y": 330
+            },
+            {
+              "x": 630,
+              "y": 470
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 12,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "3,5%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 1260,
+          "y": 700,
+          "width": 620,
+          "height": 190,
+          "startSec": 3.7,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "by",
+          "kind": "text",
+          "text": "Q3/2012",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 1300,
+          "y": 900,
+          "width": 400,
+          "height": 80,
+          "startSec": 4.58,
+          "durationSec": 0.82,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "thị phần smartphone",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 160,
+          "y": 560,
+          "width": 700,
+          "height": 70,
+          "startSec": 5.38,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "left",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC41.wav",
+      "audioDurationSec": 8.64
+    },
+    {
+      "id": "SC42",
+      "template": "stat",
+      "visualRecipe": "animated-stat",
+      "durationSec": 7.29,
+      "narration": "Giá cổ phiếu Nokia lao dốc khoảng 94% so với đỉnh năm 2000. Vốn hóa có lúc chỉ còn khoảng 5,7 tỉ euro.",
+      "sourceIds": [
+        "N13"
+      ],
+      "chapter": "NỀN TẢNG ĐANG CHÁY",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "chart",
+          "kind": "path",
+          "x": 110,
+          "y": 190,
+          "width": 1340,
+          "height": 700,
+          "startSec": 0.15,
+          "durationSec": 1.4,
+          "points": [
+            {
+              "x": 30,
+              "y": 110
+            },
+            {
+              "x": 270,
+              "y": 30
+            },
+            {
+              "x": 450,
+              "y": 230
+            },
+            {
+              "x": 650,
+              "y": 170
+            },
+            {
+              "x": 870,
+              "y": 430
+            },
+            {
+              "x": 1070,
+              "y": 370
+            },
+            {
+              "x": 1310,
+              "y": 670
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 10,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "-94%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 1100,
+          "y": 140,
+          "width": 700,
+          "height": 190,
+          "startSec": 2.19,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "so với đỉnh năm 2000",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 1120,
+          "y": 350,
+          "width": 700,
+          "height": 80,
+          "startSec": 3.5,
+          "durationSec": 1.4,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "v",
+          "kind": "text",
+          "text": "còn ≈ 5,7 tỉ €",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 1120,
+          "y": 480,
+          "width": 700,
+          "height": 90,
+          "startSec": 4.81,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "broken",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/broken-phone.svg",
+          "alt": "broken phone",
+          "x": 1600,
+          "y": 620,
+          "width": 220,
+          "height": 380,
+          "startSec": 5.83,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC42.wav",
+      "audioDurationSec": 6.56
+    },
+    {
+      "id": "SC43",
+      "template": "photo-callout",
+      "visualRecipe": "collage-build",
+      "durationSec": 8.68,
+      "narration": "Ngày 3 tháng 9 năm 2013, Microsoft công bố mua mảng điện thoại của Nokia với tổng giá 5,44 tỉ euro, bao gồm cả bản quyền sáng chế.",
+      "sourceIds": [
+        "N14"
+      ],
+      "chapter": "CÁI KẾT VÀ SỰ TÁI SINH",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "tag",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/price-tag.svg",
+          "alt": "price tag",
+          "x": 1000,
+          "y": 200,
+          "width": 760,
+          "height": 570,
+          "startSec": 0.26,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "zIndex": 2
+        },
+        {
+          "id": "p",
+          "kind": "text",
+          "text": "5,44 tỉ €",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "center",
+          "x": 1170,
+          "y": 440,
+          "width": 450,
+          "height": 90,
+          "startSec": 1.74,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 6
+        },
+        {
+          "id": "d",
+          "kind": "text",
+          "text": "3/9/2013",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 150,
+          "y": 200,
+          "width": 500,
+          "height": 90,
+          "startSec": 2.6,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "3,79 tỉ: mảng thiết bị",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 150,
+          "y": 360,
+          "width": 800,
+          "height": 70,
+          "startSec": 4.34,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "left",
+          "zIndex": 5
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "1,65 tỉ: bản quyền sáng chế",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 150,
+          "y": 460,
+          "width": 820,
+          "height": 70,
+          "startSec": 5.64,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "left",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 125,
+          "y": 522,
+          "width": 820,
+          "height": 73,
+          "startSec": 7.12,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 296,
+              "y": 30
+            },
+            {
+              "x": 562,
+              "y": 43
+            },
+            {
+              "x": 790,
+              "y": 32
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC43.wav",
+      "audioDurationSec": 8.4
+    },
+    {
+      "id": "SC44",
+      "template": "comparison",
+      "visualRecipe": "comparison-build",
+      "durationSec": 10.9,
+      "narration": "Mảng kinh doanh từng làm nên tên tuổi Nokia, khi ấy vẫn mang về gần một nửa doanh thu, được bán với giá chưa bằng hai phần trăm giá trị vốn hóa đỉnh cao năm 2000.",
+      "sourceIds": [
+        "N04",
+        "N14"
+      ],
+      "chapter": "CÁI KẾT VÀ SỰ TÁI SINH",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "big",
+          "kind": "shape",
+          "shape": "circle",
+          "x": 140,
+          "y": 160,
+          "width": 700,
+          "height": 700,
+          "startSec": 0.33,
+          "durationSec": 1,
+          "strokeColor": "navy",
+          "strokeWidth": 8,
+          "action": "draw-on",
+          "zIndex": 3
+        },
+        {
+          "id": "bt",
+          "kind": "text",
+          "text": "> 300 tỉ €",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 250,
+          "y": 450,
+          "width": 480,
+          "height": 90,
+          "startSec": 2.18,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "by",
+          "kind": "text",
+          "text": "đỉnh 2000",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 330,
+          "y": 560,
+          "width": 340,
+          "height": 80,
+          "startSec": 3.27,
+          "durationSec": 0.91,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "small",
+          "kind": "shape",
+          "shape": "circle",
+          "x": 1180,
+          "y": 470,
+          "width": 60,
+          "height": 60,
+          "startSec": 5.45,
+          "durationSec": 0.4,
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "fillColor": "red",
+          "action": "pop-in",
+          "zIndex": 3
+        },
+        {
+          "id": "st",
+          "kind": "text",
+          "text": "5,44 tỉ €",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 1280,
+          "y": 450,
+          "width": 500,
+          "height": 90,
+          "startSec": 6.32,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "< 2%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 1180,
+          "y": 600,
+          "width": 600,
+          "height": 190,
+          "startSec": 8.18,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC44.wav",
+      "audioDurationSec": 8.32
+    },
+    {
+      "id": "SC45",
+      "template": "chapter",
+      "visualRecipe": "handwrite",
+      "durationSec": 8.4,
+      "narration": "Nhưng Nokia không biến mất. Công ty quay về làm thứ họ vẫn giỏi từ trước khi có điện thoại thông minh: hạ tầng mạng viễn thông.",
+      "sourceIds": [
+        "N15"
+      ],
+      "chapter": "CÁI KẾT VÀ SỰ TÁI SINH",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "tower",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower.svg",
+          "alt": "cell tower",
+          "x": 1240,
+          "y": 120,
+          "width": 600,
+          "height": 800,
+          "startSec": 0.25,
+          "durationSec": 0.6,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "bottom",
+          "zIndex": 2
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "Nokia không biến mất",
+          "styleToken": "display",
+          "textColor": "ink",
+          "align": "left",
+          "x": 140,
+          "y": 200,
+          "width": 1050,
+          "height": 300,
+          "startSec": 1.26,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "hạ tầng mạng viễn thông",
+          "styleToken": "headline",
+          "textColor": "blue",
+          "align": "left",
+          "x": 150,
+          "y": 600,
+          "width": 1000,
+          "height": 90,
+          "startSec": 4.2,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 125,
+          "y": 672,
+          "width": 960,
+          "height": 73,
+          "startSec": 6.3,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 345,
+              "y": 30
+            },
+            {
+              "x": 660,
+              "y": 43
+            },
+            {
+              "x": 930,
+              "y": 32
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC45.wav",
+      "audioDurationSec": 6
+    },
+    {
+      "id": "SC46",
+      "template": "timeline",
+      "visualRecipe": "timeline-draw",
+      "durationSec": 6.73,
+      "narration": "Năm 2016, Nokia hoàn tất thương vụ mua Alcatel-Lucent, đồng thời cấp phép thương hiệu điện thoại Nokia cho HMD Global.",
+      "sourceIds": [
+        "N15"
+      ],
+      "chapter": "CÁI KẾT VÀ SỰ TÁI SINH",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "line",
+          "kind": "path",
+          "x": 110,
+          "y": 500,
+          "width": 1700,
+          "height": 75,
+          "startSec": 0.13,
+          "durationSec": 1,
+          "points": [
+            {
+              "x": 30,
+              "y": 40
+            },
+            {
+              "x": 850,
+              "y": 30
+            },
+            {
+              "x": 1670,
+              "y": 45
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "y",
+          "kind": "text",
+          "text": "2016",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 820,
+          "y": 400,
+          "width": 300,
+          "height": 90,
+          "startSec": 1.01,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "tower",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower.svg",
+          "alt": "cell tower",
+          "x": 230,
+          "y": 600,
+          "width": 300,
+          "height": 400,
+          "startSec": 2.02,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "mua Alcatel-Lucent",
+          "styleToken": "subhead",
+          "textColor": "navy",
+          "align": "left",
+          "x": 150,
+          "y": 270,
+          "width": 700,
+          "height": 70,
+          "startSec": 2.56,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "left",
+          "zIndex": 5
+        },
+        {
+          "id": "phone",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "alt": "candybar phone",
+          "x": 1450,
+          "y": 600,
+          "width": 220,
+          "height": 400,
+          "startSec": 4.04,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "thương hiệu điện thoại → HMD",
+          "styleToken": "subhead",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 1060,
+          "y": 270,
+          "width": 800,
+          "height": 70,
+          "startSec": 4.58,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "right",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC46.wav",
+      "audioDurationSec": 7.84
+    },
+    {
+      "id": "SC47",
+      "template": "photo-callout",
+      "visualRecipe": "cutout-reveal",
+      "durationSec": 9.23,
+      "narration": "Ngày nay, thiết bị mạng của Nokia vẫn âm thầm truyền dữ liệu cho rất nhiều người. Chỉ là chúng ta không còn cầm logo ấy trên tay mỗi ngày.",
+      "sourceIds": [
+        "N15"
+      ],
+      "chapter": "CÁI KẾT VÀ SỰ TÁI SINH",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "tower",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower.svg",
+          "alt": "cell tower",
+          "x": 700,
+          "y": 100,
+          "width": 520,
+          "height": 700,
+          "startSec": 0.28,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "w1",
+          "kind": "shape",
+          "shape": "circle",
+          "x": 810,
+          "y": 40,
+          "width": 300,
+          "height": 300,
+          "startSec": 2.31,
+          "durationSec": 0.8,
+          "strokeColor": "blue",
+          "strokeWidth": 6,
+          "action": "draw-on",
+          "zIndex": 3
+        },
+        {
+          "id": "w2",
+          "kind": "shape",
+          "shape": "circle",
+          "x": 760,
+          "y": 0,
+          "width": 400,
+          "height": 400,
+          "startSec": 3.69,
+          "durationSec": 0.8,
+          "strokeColor": "blue",
+          "strokeWidth": 5,
+          "action": "draw-on",
+          "zIndex": 3
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "vẫn đang chạy phía sau",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 150,
+          "y": 300,
+          "width": 600,
+          "height": 140,
+          "startSec": 4.62,
+          "durationSec": 1.49,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "không còn trên tay",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 1300,
+          "y": 620,
+          "width": 560,
+          "height": 80,
+          "startSec": 6.65,
+          "durationSec": 1.31,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "phone",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "alt": "candybar phone",
+          "x": 1420,
+          "y": 220,
+          "width": 220,
+          "height": 400,
+          "startSec": 6,
+          "durationSec": 0.8,
+          "action": "fade-in",
+          "fit": "contain",
+          "zIndex": 2
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC47.wav",
+      "audioDurationSec": 6.56
+    },
+    {
+      "id": "SC48",
+      "template": "chapter",
+      "visualRecipe": "handwrite",
+      "durationSec": 5,
+      "narration": "Vậy cái chết của Nokia dạy chúng ta điều gì?",
+      "sourceIds": [],
+      "chapter": "BÀI HỌC",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "Nokia dạy chúng ta điều gì?",
+          "styleToken": "display",
+          "textColor": "ink",
+          "align": "left",
+          "x": 140,
+          "y": 300,
+          "width": 1500,
+          "height": 300,
+          "startSec": 0.25,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 120,
+          "y": 612,
+          "width": 1160,
+          "height": 73,
+          "startSec": 2.5,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 415,
+              "y": 30
+            },
+            {
+              "x": 800,
+              "y": 43
+            },
+            {
+              "x": 1130,
+              "y": 32
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "berg",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/iceberg.svg",
+          "alt": "iceberg",
+          "x": 1440,
+          "y": 640,
+          "width": 380,
+          "height": 330,
+          "startSec": 3,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC48.wav",
+      "audioDurationSec": 2.4
+    },
+    {
+      "id": "SC49",
+      "template": "recap",
+      "visualRecipe": "process-build",
+      "durationSec": 7.29,
+      "narration": "Thứ nhất: dẫn đầu thị trường hôm nay không bảo đảm điều gì cho ngày mai, một khi luật chơi đã thay đổi.",
+      "sourceIds": [
+        "N06",
+        "N12"
+      ],
+      "chapter": "BÀI HỌC",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "1",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 140,
+          "y": 200,
+          "width": 200,
+          "height": 190,
+          "startSec": 0.15,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "Dẫn đầu hôm nay",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "left",
+          "x": 360,
+          "y": 230,
+          "width": 900,
+          "height": 90,
+          "startSec": 0.87,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "t2",
+          "kind": "text",
+          "text": "≠ an toàn ngày mai",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 360,
+          "y": 340,
+          "width": 900,
+          "height": 90,
+          "startSec": 2.55,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "crown",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown.svg",
+          "alt": "crown",
+          "x": 1240,
+          "y": 300,
+          "width": 560,
+          "height": 420,
+          "startSec": 4.01,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "rotation": -12,
+          "zIndex": 2
+        },
+        {
+          "id": "fall",
+          "kind": "path",
+          "x": 1420.4839026970028,
+          "y": 710,
+          "width": 109.5160973029972,
+          "height": 280,
+          "startSec": 5.47,
+          "durationSec": 0.9,
+          "points": [
+            {
+              "x": 79.52,
+              "y": 30
+            },
+            {
+              "x": 30,
+              "y": 134.63
+            },
+            {
+              "x": 39.52,
+              "y": 250
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC49.wav",
+      "audioDurationSec": 5.12
+    },
+    {
+      "id": "SC50",
+      "template": "recap",
+      "visualRecipe": "process-build",
+      "durationSec": 6.73,
+      "narration": "Thứ hai: một sản phẩm tốt là chưa đủ. Thắng hay thua nằm ở cả hệ sinh thái xung quanh nó.",
+      "sourceIds": [
+        "N07"
+      ],
+      "chapter": "BÀI HỌC",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "2",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 140,
+          "y": 200,
+          "width": 200,
+          "height": 190,
+          "startSec": 0.13,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "Sản phẩm tốt chưa đủ",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "left",
+          "x": 360,
+          "y": 230,
+          "width": 900,
+          "height": 90,
+          "startSec": 0.81,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "t2",
+          "kind": "text",
+          "text": "hệ sinh thái quyết định",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 360,
+          "y": 350,
+          "width": 900,
+          "height": 80,
+          "startSec": 2.36,
+          "durationSec": 1.54,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "touch",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "alt": "touch phone",
+          "x": 1370,
+          "y": 260,
+          "width": 300,
+          "height": 540,
+          "startSec": 3.37,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "o",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 1240,
+          "y": 200,
+          "width": 560,
+          "height": 660,
+          "startSec": 4.58,
+          "durationSec": 0.8,
+          "strokeColor": "blue",
+          "strokeWidth": 6,
+          "action": "draw-on",
+          "zIndex": 3
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC50.wav",
+      "audioDurationSec": 4.96
+    },
+    {
+      "id": "SC51",
+      "template": "recap",
+      "visualRecipe": "process-build",
+      "durationSec": 8.4,
+      "narration": "Thứ ba, và có lẽ quan trọng nhất: một tổ chức mà tin xấu không đến được tai lãnh đạo thì đang mù dần mà không biết.",
+      "sourceIds": [
+        "N09"
+      ],
+      "chapter": "BÀI HỌC",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "3",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 140,
+          "y": 200,
+          "width": 200,
+          "height": 190,
+          "startSec": 0.17,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "Tin xấu phải lên được cấp trên",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "left",
+          "x": 360,
+          "y": 230,
+          "width": 1000,
+          "height": 180,
+          "startSec": 1.01,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "g",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/glasses.svg",
+          "alt": "glasses",
+          "x": 1150,
+          "y": 560,
+          "width": 620,
+          "height": 310,
+          "startSec": 3.78,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "x",
+          "kind": "shape",
+          "shape": "line",
+          "x": 1180,
+          "y": 700,
+          "width": 560,
+          "height": 40,
+          "startSec": 5.46,
+          "durationSec": 0.8,
+          "strokeColor": "red",
+          "strokeWidth": 12,
+          "rotation": -20,
+          "action": "draw-on",
+          "showHand": false,
+          "zIndex": 3
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "nếu không, tổ chức sẽ mù dần",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 360,
+          "y": 520,
+          "width": 760,
+          "height": 140,
+          "startSec": 5.88,
+          "durationSec": 1.76,
+          "action": "handwrite",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC51.wav",
+      "audioDurationSec": 5.76
+    },
+    {
+      "id": "SC52",
+      "template": "outro",
+      "visualRecipe": "process-build",
+      "durationSec": 7.01,
+      "narration": "Nokia từng lột xác từ giấy sang cao su, từ cao su sang điện thoại. Lần này, họ chỉ chậm vài năm.",
+      "sourceIds": [
+        "N02",
+        "N01"
+      ],
+      "chapter": "BÀI HỌC",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "roll",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-roll.svg",
+          "alt": "paper roll",
+          "x": 120,
+          "y": 300,
+          "width": 400,
+          "height": 300,
+          "startSec": 0.14,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "a1",
+          "kind": "path",
+          "x": 510,
+          "y": 400,
+          "width": 220,
+          "height": 80,
+          "startSec": 1.05,
+          "durationSec": 0.5,
+          "points": [
+            {
+              "x": 30,
+              "y": 50
+            },
+            {
+              "x": 110,
+              "y": 30
+            },
+            {
+              "x": 190,
+              "y": 50
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "boot",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/rubber-boot.svg",
+          "alt": "rubber boot",
+          "x": 720,
+          "y": 300,
+          "width": 400,
+          "height": 300,
+          "startSec": 1.4,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "a2",
+          "kind": "path",
+          "x": 1110,
+          "y": 400,
+          "width": 220,
+          "height": 80,
+          "startSec": 2.45,
+          "durationSec": 0.5,
+          "points": [
+            {
+              "x": 30,
+              "y": 50
+            },
+            {
+              "x": 110,
+              "y": 30
+            },
+            {
+              "x": 190,
+              "y": 50
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "action": "draw-on",
+          "zIndex": 4
+        },
+        {
+          "id": "phone",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "alt": "candybar phone",
+          "x": 1380,
+          "y": 180,
+          "width": 300,
+          "height": 540,
+          "startSec": 2.8,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "lần này: chậm vài năm",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "center",
+          "x": 420,
+          "y": 800,
+          "width": 1100,
+          "height": 90,
+          "startSec": 4.56,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC52.wav",
+      "audioDurationSec": 5.44
+    },
+    {
+      "id": "SC53",
+      "template": "outro",
+      "visualRecipe": "whiteboard-draw",
+      "durationSec": 5.34,
+      "narration": "Và trong thế giới công nghệ, vài năm là đủ để một đế chế sụp đổ.",
+      "sourceIds": [],
+      "chapter": "BÀI HỌC",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "berg",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/iceberg.svg",
+          "alt": "iceberg",
+          "x": 1100,
+          "y": 160,
+          "width": 720,
+          "height": 630,
+          "startSec": 0.11,
+          "durationSec": 0.8,
+          "action": "fade-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "Vài năm là đủ",
+          "styleToken": "display",
+          "textColor": "ink",
+          "align": "left",
+          "x": 140,
+          "y": 280,
+          "width": 1000,
+          "height": 160,
+          "startSec": 0.64,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "t2",
+          "kind": "text",
+          "text": "để một đế chế sụp đổ",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 150,
+          "y": 470,
+          "width": 1000,
+          "height": 90,
+          "startSec": 2.14,
+          "durationSec": 0.5,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 125,
+          "y": 552,
+          "width": 920,
+          "height": 73,
+          "startSec": 3.31,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 331,
+              "y": 30
+            },
+            {
+              "x": 632,
+              "y": 43
+            },
+            {
+              "x": 890,
+              "y": 32
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC53.wav",
+      "audioDurationSec": 3.52
+    }
+  ]
+}

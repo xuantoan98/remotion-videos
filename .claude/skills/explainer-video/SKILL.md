@@ -26,8 +26,11 @@ Biến chủ đề thành một file MP4 đã render. Không được dừng l�
 6. Thực thi `.claude/skills/explainer-visual-art/SKILL.md` nội bộ trong một lượt liên tục: lên kế hoạch asset ngắn gọn, tạo/tìm nguồn các file thật, kiểm tra chúng bằng mắt và cập nhật manifest. Không được dừng lại chờ phê duyệt, trừ khi một thao tác trả phí, một provider bị thiếu hoặc một hình ảnh thực tế thật sự mơ hồ đòi hỏi ý kiến của người dùng.
 7. **Tuyệt đối không đưa đường dẫn ảnh vào storyboard cho đến khi file cục bộ tương ứng đã tồn tại.** Nếu việc tạo/tìm nguồn thất bại, dùng một SVG/path/shape đã đăng ký phù hợp, hoặc bỏ layer ảnh đó và thiết kế lại cảnh.
 8. Chạy `node scripts/validate-storyboard.mjs jobs/<slug>/storyboard/video.json` và `node scripts/validate-assets.mjs <slug>`. Sửa lỗi. Có thể báo cáo các cảnh báo nhưng chúng không nên chặn bản preview.
-9. Với bản preview không tiếng, render bằng `node scripts/render-video.mjs <slug>`. Với bản cuối có giọng đồng bộ, chỉ khi người dùng yêu cầu rõ ràng voiceover và dịch vụ VieNeu đã đang chạy, hãy thực thi `node scripts/generate-voiceover.mjs <slug>` trước. Lệnh này tạo một đoạn audio cho mỗi cảnh; sau đó render. Tuyệt đối không tổng hợp một track dài trọn video cho job đồng bộ mới.
-10. Xác minh rằng file MP4 tồn tại. Báo cáo đường dẫn, thời lượng nếu có, và cho biết video dùng audio đồng bộ theo từng cảnh hay một track dài trọn video kiểu cũ (legacy).
+9. Giọng đọc là mặc định, không cần người dùng yêu cầu riêng. Kiểm tra VieNeu bằng `http://127.0.0.1:8787/api/health` (theo `config/tts.json`):
+   - **Đang chạy:** thực thi `node scripts/generate-voiceover.mjs <slug>` (một đoạn WAV cho mỗi cảnh, ghi `audioPath`/`audioDurationSec` vào storyboard), rồi render bằng `node scripts/render-video.mjs <slug>`.
+   - **Không chạy:** render bản không tiếng bằng `node scripts/render-video.mjs <slug>`. Không được cài đặt, khởi động hay sửa app VieNeu.
+   - Tuyệt đối không tổng hợp một track dài trọn video cho job đồng bộ mới.
+10. Xác minh rằng file MP4 tồn tại và kiểm tra bằng `npx remotion ffprobe` xem có stream audio hay không. Báo cáo đường dẫn, thời lượng, và cho biết video dùng audio đồng bộ theo từng cảnh hay một track dài trọn video kiểu cũ (legacy). **Nếu video không có tiếng, phải nói rõ điều đó ngay câu đầu của báo cáo**, kèm lệnh để người dùng tự khởi động VieNeu (`providers\vieneu\app\.venv\Scripts\python.exe providers\vieneu\app\server.py --host 127.0.0.1 --port 8787`) và hai lệnh chạy lại: `node scripts/generate-voiceover.mjs <slug>` rồi `node scripts/render-video.mjs <slug>`.
 
 ## Định hướng hình ảnh
 
