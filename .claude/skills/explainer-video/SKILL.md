@@ -1,49 +1,49 @@
 ---
 name: explainer-video
-description: Create and render a Vietnamese explainer video from one topic and an optional visual style. Run the full workflow in one pass.
+description: Tạo và render một video explainer tiếng Việt từ một chủ đề và một visual style tùy chọn. Chạy toàn bộ quy trình trong một lượt.
 argument-hint: "<topic> [style]"
 ---
 
-# Explainer Video — One-Pass Mode
+# Explainer Video — Chế độ một lượt
 
-Input: `$ARGUMENTS` (topic plus optional style). If no style is supplied, use `premium-editorial-cutout-handdrawn`.
+Đầu vào: `$ARGUMENTS` (chủ đề kèm style tùy chọn). Nếu không có style, dùng `premium-editorial-cutout-handdrawn`.
 
-## Your job
+## Nhiệm vụ của bạn
 
-Turn the topic into a rendered MP4. Do not stop after the brief, storyboard or visual plan. Do not ask the user to run plan/produce/review separately. Those are internal stages that you execute in this same task.
+Biến chủ đề thành một file MP4 đã render. Không được dừng lại sau bước brief, storyboard hay kế hoạch hình ảnh. Không được yêu cầu người dùng chạy riêng các bước plan/produce/review. Đó là các giai đoạn nội bộ mà bạn thực hiện ngay trong cùng tác vụ này.
 
-## Read only what is needed
+## Chỉ đọc những gì cần thiết
 
-Read `CLAUDE.md`, `config/channel-profile.json`, `config/template-registry.json`, `docs/style-bible.md`, `assets/reference-board/README.md`, `assets/reference-board/reference-manifest.json` and `.claude/skills/explainer-visual-art/SKILL.md`. Read other documents only when a specific issue requires them. Do not dump the whole project documentation into context.
+Đọc `CLAUDE.md`, `config/channel-profile.json`, `config/template-registry.json`, `docs/style-bible.md`, `assets/reference-board/README.md`, `assets/reference-board/reference-manifest.json` và `.claude/skills/explainer-visual-art/SKILL.md`. Chỉ đọc các tài liệu khác khi một vấn đề cụ thể đòi hỏi. Không được nạp toàn bộ tài liệu của dự án vào context.
 
-## Workflow
+## Quy trình
 
-1. Parse topic and optional style. Use channel defaults for language, audience, aspect ratio and duration.
-2. Create a job using `node scripts/create-job.mjs "<topic>" --style "<style>"`. Use the slug printed by the command.
-3. Research only the claims needed for the story. Prefer primary/authoritative sources. Save important sources in `research/source-ledger.csv`; do not write a research essay.
-4. Write a clear voiceover in natural Vietnamese. Use a strong hook, 3–5 main beats and a concise conclusion.
-5. Create the storyboard JSON using existing templates, visual recipes and actions. Keep scenes visually active, but avoid excessive layers.
-6. Execute `.claude/skills/explainer-visual-art/SKILL.md` internally in one continuous pass: plan assets briefly, create/source the actual files, check them visually, and update the manifest. Do not pause for approval unless a paid action, missing provider or genuinely ambiguous factual image would require user input.
-7. **Never put an image path in the storyboard until the corresponding local file exists.** If generation/source fails, use an appropriate registered SVG/path/shape or omit the image layer and redesign that scene.
-8. Run `node scripts/validate-storyboard.mjs jobs/<slug>/storyboard/video.json` and `node scripts/validate-assets.mjs <slug>`. Fix errors. Warnings can be reported but should not block a preview.
-9. For a silent preview, render with `node scripts/render-video.mjs <slug>`. For a voice-synced final, only when the user explicitly asks for voiceover and the VieNeu service is already running, execute `node scripts/generate-voiceover.mjs <slug>` first. This creates one audio segment per scene; then render. Never synthesize one full-length track for a new synchronized job.
-10. Verify that the MP4 exists. Report its path, duration if available, and whether it uses per-scene synchronized audio or a legacy full-length track.
+1. Phân tích chủ đề và style tùy chọn. Dùng giá trị mặc định của kênh cho ngôn ngữ, khán giả, tỉ lệ khung hình và thời lượng.
+2. Tạo job bằng `node scripts/create-job.mjs "<topic>" --style "<style>"`. Dùng slug mà lệnh in ra.
+3. Chỉ nghiên cứu những nhận định cần thiết cho câu chuyện. Ưu tiên nguồn gốc/nguồn có thẩm quyền. Lưu các nguồn quan trọng vào `research/source-ledger.csv`; không viết bài luận nghiên cứu.
+4. Viết voiceover rõ ràng bằng tiếng Việt tự nhiên. Dùng một hook mạnh, 3–5 ý chính và một kết luận ngắn gọn.
+5. Tạo storyboard JSON bằng các template, visual recipe và action có sẵn. Giữ các cảnh sinh động về mặt hình ảnh, nhưng tránh dùng quá nhiều layer.
+6. Thực thi `.claude/skills/explainer-visual-art/SKILL.md` nội bộ trong một lượt liên tục: lên kế hoạch asset ngắn gọn, tạo/tìm nguồn các file thật, kiểm tra chúng bằng mắt và cập nhật manifest. Không được dừng lại chờ phê duyệt, trừ khi một thao tác trả phí, một provider bị thiếu hoặc một hình ảnh thực tế thật sự mơ hồ đòi hỏi ý kiến của người dùng.
+7. **Tuyệt đối không đưa đường dẫn ảnh vào storyboard cho đến khi file cục bộ tương ứng đã tồn tại.** Nếu việc tạo/tìm nguồn thất bại, dùng một SVG/path/shape đã đăng ký phù hợp, hoặc bỏ layer ảnh đó và thiết kế lại cảnh.
+8. Chạy `node scripts/validate-storyboard.mjs jobs/<slug>/storyboard/video.json` và `node scripts/validate-assets.mjs <slug>`. Sửa lỗi. Có thể báo cáo các cảnh báo nhưng chúng không nên chặn bản preview.
+9. Với bản preview không tiếng, render bằng `node scripts/render-video.mjs <slug>`. Với bản cuối có giọng đồng bộ, chỉ khi người dùng yêu cầu rõ ràng voiceover và dịch vụ VieNeu đã đang chạy, hãy thực thi `node scripts/generate-voiceover.mjs <slug>` trước. Lệnh này tạo một đoạn audio cho mỗi cảnh; sau đó render. Tuyệt đối không tổng hợp một track dài trọn video cho job đồng bộ mới.
+10. Xác minh rằng file MP4 tồn tại. Báo cáo đường dẫn, thời lượng nếu có, và cho biết video dùng audio đồng bộ theo từng cảnh hay một track dài trọn video kiểu cũ (legacy).
 
-## Visual direction
+## Định hướng hình ảnh
 
-Default: Premium Editorial Cutout + Hand-drawn. Use real documentary cutouts for factual people/places/events, 2D editorial illustration for concepts, and SVG for diagram/annotation. Use the Reference Board for style guidance only. Keep the hero visual dominant, with a small number of supporting elements. Avoid generic icons, decorative asset overload, card grids and static slides.
+Mặc định: Premium Editorial Cutout + Hand-drawn. Dùng cutout tư liệu thật cho người/địa điểm/sự kiện có thật, minh họa editorial 2D cho khái niệm, và SVG cho sơ đồ/chú thích. Chỉ dùng Reference Board để định hướng style. Giữ hero visual nổi bật, với một số ít yếu tố phụ trợ. Tránh icon chung chung, quá tải asset trang trí, lưới card và slide tĩnh.
 
-## Speed and simplicity rules
+## Quy tắc về tốc độ và sự đơn giản
 
-- Do not create separate lengthy plans unless the user asks.
-- Do not create an asset brief for every tiny decoration.
-- Reuse approved assets when relevant.
-- Do not call the Visual Art skill as three separate user-facing turns.
-- Do not request a 90/100 self-score before preview rendering.
-- Prefer completing a usable first render over producing extensive planning documents.
-- Keep each scene narration as one short semantic beat (normally one or two sentences, roughly 5–15 seconds). `scene.narration` is the exact text that will be synthesized for that scene. Do not let the full voiceover drift away from the narration stored in the scenes.
-- Only stop for a real blocker: missing project dependency, unavailable required tool, missing physical asset file that cannot be replaced, or invalid storyboard.
+- Không được tạo các kế hoạch dài riêng biệt trừ khi người dùng yêu cầu.
+- Không được tạo asset brief cho từng chi tiết trang trí nhỏ.
+- Tái sử dụng các asset đã được phê duyệt khi phù hợp.
+- Không được gọi skill Visual Art thành ba lượt riêng hiển thị cho người dùng.
+- Không được yêu cầu tự chấm điểm 90/100 trước khi render preview.
+- Ưu tiên hoàn thành một bản render đầu tiên dùng được hơn là tạo ra các tài liệu kế hoạch dài dòng.
+- Giữ narration của mỗi cảnh là một ý ngắn về mặt ngữ nghĩa (thường một hoặc hai câu, khoảng 5–15 giây). `scene.narration` là chính xác văn bản sẽ được tổng hợp giọng cho cảnh đó. Không được để toàn bộ voiceover lệch khỏi narration lưu trong các cảnh.
+- Chỉ dừng lại khi gặp trở ngại thật sự: thiếu dependency của dự án, công cụ bắt buộc không khả dụng, thiếu file asset thực tế không thể thay thế, hoặc storyboard không hợp lệ.
 
-## Optional thumbnail
+## Thumbnail tùy chọn
 
-After a successful video render, tell the user they can create a publishing thumbnail with `/explainer-thumbnail <job-slug> [youtube|shorts]`. Do not run it automatically unless requested.
+Sau khi render video thành công, hãy cho người dùng biết họ có thể tạo thumbnail để đăng tải bằng `/explainer-thumbnail <job-slug> [youtube|shorts]`. Không được tự động chạy nó trừ khi được yêu cầu.

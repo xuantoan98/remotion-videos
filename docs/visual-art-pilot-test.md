@@ -1,15 +1,15 @@
-# Quick Visual Pilot — 3 Scenes
+# Pilot hình ảnh nhanh — 3 scene
 
-Use this only when testing a new visual style or asset provider. It is not required for every video.
+Chỉ dùng khi thử nghiệm một visual style hoặc nhà cung cấp asset mới. Không bắt buộc cho mọi video.
 
-Create three short scenes under one topic:
-1. **Documentary Cutout:** one rights-traceable real photograph/cutout.
-2. **Editorial Illustration:** one generated or designed 2D conceptual illustration.
-3. **Mixed-media Collage:** one photo + one illustration + one SVG annotation.
+Tạo ba scene ngắn trong cùng một chủ đề:
+1. **Documentary Cutout:** một ảnh chụp/cutout thật có thể truy xuất bản quyền.
+2. **Editorial Illustration:** một minh họa khái niệm 2D được tạo bằng AI hoặc tự thiết kế.
+3. **Mixed-media Collage:** một ảnh + một minh họa + một chú thích SVG.
 
-Keep the pilot to about 45–60 seconds. Save actual asset files before adding them to storyboard `src` paths. Update the manifest with available source information.
+Giữ pilot trong khoảng 45–60 giây. Lưu file asset thực tế trước khi thêm chúng vào các đường dẫn `src` của storyboard. Cập nhật manifest với thông tin nguồn hiện có.
 
-Run only:
+Chỉ chạy:
 
 ```bash
 node scripts/validate-storyboard.mjs jobs/<slug>/storyboard/video.json
@@ -17,4 +17,4 @@ node scripts/validate-assets.mjs <slug>
 node scripts/render-video.mjs <slug>
 ```
 
-The normal asset check allows pending review metadata for a local preview. Missing image files, unsafe paths and explicitly rejected/prohibited assets remain blockers. A strict audit is optional and is not required for this pilot.
+Bước kiểm tra asset thông thường cho phép metadata review ở trạng thái chờ (pending) đối với bản preview cục bộ. File ảnh bị thiếu, đường dẫn không an toàn và asset bị đánh dấu rõ ràng là bị từ chối/bị cấm vẫn là yếu tố chặn. Kiểm tra nghiêm ngặt (strict audit) là tùy chọn và không bắt buộc cho pilot này.

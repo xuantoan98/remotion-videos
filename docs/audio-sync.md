@@ -1,14 +1,14 @@
-# Audio / visual synchronization
+# Đồng bộ âm thanh / hình ảnh
 
-## Why this exists
+## Vì sao cần cơ chế này
 
-A single full-length `voiceover.wav` starts at frame zero while every scene uses a duration estimated by Claude. If those estimates do not match the spoken time of each section, the difference accumulates and later scenes drift away from the narration.
+Một file `voiceover.wav` duy nhất cho toàn bộ video bắt đầu từ frame 0, trong khi mỗi scene dùng thời lượng do Claude ước tính. Nếu các ước tính này không khớp với thời gian đọc thực tế của từng đoạn, độ lệch sẽ cộng dồn và các scene về sau bị trôi (drift) khỏi lời thuyết minh.
 
-## New default for voiced videos
+## Mặc định mới cho video có giọng đọc
 
-After updating this kit, run `node scripts/sync-engine.mjs --apply` once so the Remotion project's `src/` receives the updated timing engine.
+Sau khi cập nhật bộ kit này, chạy `node scripts/sync-engine.mjs --apply` một lần để `src/` của dự án Remotion nhận engine xử lý thời gian (timing engine) đã cập nhật.
 
-Use one narration segment per scene. `scenes[].narration` is the exact text sent to VieNeu for that scene.
+Dùng một đoạn thuyết minh cho mỗi scene. `scenes[].narration` chính là văn bản được gửi nguyên văn tới VieNeu cho scene đó.
 
 ```bash
 # 1. Start the existing VieNeu local service yourself.
@@ -20,7 +20,7 @@ node scripts/render-video.mjs <slug> --prepare-only
 node scripts/render-video.mjs <slug>
 ```
 
-Output:
+Kết quả:
 
 ```text
 jobs/<slug>/audio/
@@ -31,28 +31,28 @@ jobs/<slug>/audio/
 └── scene-audio-manifest.json
 ```
 
-The generator measures the actual WAV duration and writes `audioPath` and `audioDurationSec` to each scene in `storyboard/video.json`. It exports the exact segmented narration to `script/voiceover-segmented.txt` and leaves the original `script/voiceover.txt` untouched.
+Trình tạo (generator) đo thời lượng thực tế của WAV và ghi `audioPath` và `audioDurationSec` vào từng scene trong `storyboard/video.json`. Nó xuất phần thuyết minh đã chia đoạn chính xác ra `script/voiceover-segmented.txt` và giữ nguyên file gốc `script/voiceover.txt`.
 
-## How Remotion stays in sync
+## Cách Remotion giữ đồng bộ
 
-- Each scene sequence uses its measured `audioDurationSec`, not the planned `durationSec`.
-- The scene's audio segment starts at the beginning of that scene's sequence.
-- The next scene begins only after that segment ends, plus a 0.1-second natural pause.
-- Layer `startSec` and `durationSec` values are scaled by `audioDurationSec / durationSec`, preserving the planned order and relative pacing while matching the actual spoken length.
-- Composition metadata uses the same frame calculation as the rendered sequences.
+- Mỗi sequence của scene dùng `audioDurationSec` đã đo, không dùng `durationSec` dự kiến.
+- Đoạn audio của scene bắt đầu ngay tại đầu sequence của scene đó.
+- Scene tiếp theo chỉ bắt đầu sau khi đoạn audio đó kết thúc, cộng thêm một khoảng nghỉ tự nhiên 0.1 giây.
+- Giá trị `startSec` và `durationSec` của layer được co giãn theo tỉ lệ `audioDurationSec / durationSec`, giữ nguyên thứ tự và nhịp độ tương đối đã lên kế hoạch trong khi khớp với độ dài đọc thực tế.
+- Metadata của composition dùng cùng cách tính frame như các sequence được render.
 
-Keep each scene as one short semantic beat, preferably one or two sentences / about 5–15 seconds. If a scene contains several unrelated ideas, split it into multiple scenes so each visual beat has its own narration segment.
+Giữ mỗi scene là một nhịp ý nghĩa ngắn, tốt nhất là một hoặc hai câu / khoảng 5–15 giây. Nếu một scene chứa nhiều ý không liên quan, hãy tách thành nhiều scene để mỗi nhịp hình ảnh có đoạn thuyết minh riêng.
 
-## Resuming and regenerating
+## Tiếp tục và tạo lại
 
-The generator stores a text hash and TTS settings hash for every segment. Rerunning the command reuses valid segments and generates only missing or changed ones. Use `--force` to regenerate all segments.
+Trình tạo lưu một mã hash của văn bản và một mã hash của cấu hình TTS cho mỗi đoạn. Chạy lại lệnh sẽ tái sử dụng các đoạn hợp lệ và chỉ tạo các đoạn bị thiếu hoặc đã thay đổi. Dùng `--force` để tạo lại tất cả các đoạn.
 
-If narration or TTS settings change, rerun the generator before rendering. The render script checks that the audio manifest matches the current narration and refuses to render stale segments.
+Nếu lời thuyết minh hoặc cấu hình TTS thay đổi, phải chạy lại trình tạo trước khi render. Script render kiểm tra xem audio manifest có khớp với lời thuyết minh hiện tại không và từ chối render các đoạn đã lỗi thời.
 
-## Legacy compatibility
+## Tương thích với phiên bản cũ (legacy)
 
-A previous job with one `audio/voiceover.wav` or `.mp3` still renders. The renderer prints a warning because the full track does not contain reliable scene boundary timestamps. Regenerate it as per-scene audio for accurate synchronization.
+Job cũ có một file `audio/voiceover.wav` hoặc `.mp3` vẫn render được. Renderer sẽ in cảnh báo vì track đầy đủ không chứa mốc thời gian ranh giới scene đáng tin cậy. Hãy tạo lại thành audio theo từng scene để đồng bộ chính xác.
 
-## Scope
+## Phạm vi
 
-The Python VieNeu app, model, voice presets and local HTTP API are not modified. Only the Node.js orchestration and Remotion timeline are changed.
+Ứng dụng VieNeu viết bằng Python, model, các preset giọng và HTTP API cục bộ không bị sửa đổi. Chỉ phần điều phối Node.js và timeline Remotion được thay đổi.

@@ -1,36 +1,36 @@
-# Asset Production — Short Workflow
+# Sản xuất Asset — Quy trình ngắn
 
-Run this internally as part of `explainer-video`. Do not ask the user for separate plan/produce/review prompts.
+Chạy phần này nội bộ như một phần của `explainer-video`. Không được yêu cầu người dùng đưa các prompt plan/produce/review riêng biệt.
 
-## For each scene
+## Với mỗi cảnh
 
-1. Identify the hero visual and at most 0–2 supporting elements.
-2. Choose the medium:
-   - Real person/place/event/product: authentic documentary photo with traceable source.
-   - Abstract concept or metaphor: premium 2D editorial illustration.
-   - Map, route, arrow, process or annotation: SVG/vector.
-3. Reuse an existing approved asset when it fits.
-4. Create/download the actual file using an available tool/provider.
-5. Verify the file exists and can be opened. Only then add its path to the storyboard and manifest.
-6. Record source/provider and rights information when known. Never invent these details.
-7. Inspect the actual image at intended size and fix obvious artifacts. Pending human review is acceptable for a local preview.
+1. Xác định hero visual và tối đa 0–2 yếu tố phụ trợ.
+2. Chọn chất liệu:
+   - Người/địa điểm/sự kiện/sản phẩm có thật: ảnh tư liệu xác thực, có nguồn truy vết được.
+   - Khái niệm trừu tượng hoặc ẩn dụ: minh họa editorial 2D cao cấp (premium).
+   - Bản đồ, tuyến đường, mũi tên, quy trình hoặc chú thích: SVG/vector.
+3. Tái sử dụng một asset đã được phê duyệt sẵn có khi phù hợp.
+4. Tạo/tải xuống file thật bằng một công cụ/provider khả dụng.
+5. Xác minh file tồn tại và mở được. Chỉ khi đó mới thêm đường dẫn của nó vào storyboard và manifest.
+6. Ghi lại nguồn/provider và thông tin quyền sử dụng khi đã biết. Tuyệt đối không bịa ra các chi tiết này.
+7. Xem xét ảnh thật ở kích thước dự định và sửa các lỗi hiển nhiên. Trạng thái chờ con người review là chấp nhận được đối với bản preview cục bộ.
 
-## If no image-generation provider is available
+## Nếu không có provider tạo ảnh nào khả dụng
 
-Do not stop after writing prompts. Use a suitable registered SVG/path/shape for a simple concept. For documentary subjects, use a source image only when its origin and usage context are reasonably clear. If a required image cannot be obtained, redesign that visual beat without a broken image path and report the limitation.
+Không được dừng lại sau khi viết prompt. Dùng một SVG/path/shape đã đăng ký phù hợp cho khái niệm đơn giản. Với đối tượng tư liệu, chỉ dùng ảnh nguồn khi xuất xứ và bối cảnh sử dụng của nó tương đối rõ ràng. Nếu không thể có được một ảnh bắt buộc, hãy thiết kế lại ý hình ảnh đó mà không có đường dẫn ảnh hỏng và báo cáo hạn chế này.
 
-## Rules
+## Quy tắc
 
-- Never create a complete scene image with baked-in text.
-- Never present AI-generated images as documentary photos.
-- Never use Reference Board images as production assets.
-- Do not create decorative assets that do not help explain the narration.
-- Keep asset production proportional: one hero visual plus 0–2 supports per scene by default.
+- Tuyệt đối không tạo ảnh cảnh hoàn chỉnh có chữ in sẵn trong ảnh.
+- Tuyệt đối không trình bày ảnh do AI tạo như ảnh tư liệu.
+- Tuyệt đối không dùng ảnh Reference Board làm asset sản xuất.
+- Không được tạo asset trang trí không giúp giải thích narration.
+- Giữ lượng asset sản xuất tương xứng: mặc định một hero visual cộng 0–2 yếu tố phụ trợ mỗi cảnh.
 
 ## Manifest
 
-Record the fields that are known in `assets/asset-manifest.csv`: ID, filename, public path, scene/layer, asset family, source type, source URL/provider and rights note. Leave unknown facts blank or pending; do not fabricate license terms, attribution, dimensions or scores.
+Ghi các trường đã biết vào `assets/asset-manifest.csv`: ID, tên file, đường dẫn public, cảnh/layer, nhóm asset (asset family), loại nguồn, URL nguồn/provider và ghi chú về quyền sử dụng. Để trống hoặc ghi pending cho các thông tin chưa biết; không được bịa ra điều khoản giấy phép, ghi công tác giả (attribution), kích thước hay điểm số.
 
-## Preview validation
+## Kiểm tra hợp lệ cho preview
 
-The normal validator blocks only unsafe paths, missing/empty files and explicit rejected/prohibited assets. Missing manifest details are warnings. Use `node scripts/validate-assets.mjs <slug> --strict` only for an optional publication audit.
+Trình kiểm tra thông thường chỉ chặn đường dẫn không an toàn, file bị thiếu/rỗng và asset bị từ chối/cấm một cách rõ ràng. Thiếu chi tiết trong manifest chỉ là cảnh báo. Chỉ dùng `node scripts/validate-assets.mjs <slug> --strict` cho một đợt audit phát hành tùy chọn.

@@ -1,23 +1,23 @@
 # Claude Explainer Video Kit v0.5.3
 
-A simple, template-first system for creating Vietnamese explainer videos from **one topic + an optional visual style**. Default Art Direction: Premium Editorial Cutout + Hand-drawn, produced with a hybrid of documentary cutouts, 2D editorial illustration and SVG annotation.
+Một hệ thống đơn giản, ưu tiên template, để tạo video explainer tiếng Việt từ **một chủ đề + một phong cách hình ảnh tùy chọn**. Art Direction mặc định: Premium Editorial Cutout + Hand-drawn (cắt ghép biên tập cao cấp + nét vẽ tay), được sản xuất bằng cách kết hợp cutout tư liệu, minh họa editorial 2D và chú thích SVG.
 
-## Use it
+## Cách dùng
 
-1. Open Claude Code in the project folder.
-2. Send one request:
+1. Mở Claude Code trong thư mục dự án.
+2. Gửi một yêu cầu duy nhất:
 
 ```text
 /explainer-video Thuế Mỹ ảnh hưởng đến Việt Nam như thế nào? | Premium Editorial Cutout + Hand-drawn
 ```
 
-3. Claude creates the job, researches, writes narration, creates the layered storyboard, produces available visual assets, validates and renders `jobs/<slug>/delivery/final.mp4`.
+3. Claude tạo job, nghiên cứu, viết lời dẫn (narration), tạo storyboard nhiều layer, sản xuất các asset hình ảnh khả dụng, kiểm tra (validate) và render `jobs/<slug>/delivery/final.mp4`.
 
-You do not need to run separate plan/produce/review prompts. Claude runs those stages internally.
+Bạn không cần chạy các prompt plan/produce/review riêng biệt. Claude tự chạy các giai đoạn đó bên trong.
 
-## Simple commands
+## Các lệnh đơn giản
 
-Claude normally runs these itself.
+Thông thường Claude tự chạy các lệnh này.
 
 ```bash
 node scripts/create-job.mjs "<topic>" --style "<style>"
@@ -26,32 +26,32 @@ node scripts/validate-assets.mjs <slug>
 node scripts/render-video.mjs <slug>
 ```
 
-## Optional visual pilot
+## Thử nghiệm hình ảnh (tùy chọn)
 
-`docs/visual-art-pilot-test.md` is only for testing a new image style/provider. It is not required for every topic.
+`docs/visual-art-pilot-test.md` chỉ dùng để thử nghiệm một phong cách hình ảnh/provider mới. Không bắt buộc cho mọi chủ đề.
 
-## Asset validation
+## Kiểm tra asset
 
-The default preview gate checks only actual render blockers: safe local paths, referenced files exist and are non-empty, and assets are not explicitly rejected/prohibited. Incomplete manifest metadata or pending visual review is a warning, not a blocker. Use `--strict` only for a separate production audit.
+Cổng kiểm tra preview mặc định chỉ kiểm tra những gì thực sự chặn render: đường dẫn cục bộ an toàn, các file được tham chiếu tồn tại và không rỗng, và asset không bị đánh dấu rõ ràng là rejected/prohibited. Metadata manifest chưa đầy đủ hoặc review hình ảnh đang chờ chỉ là cảnh báo, không phải yếu tố chặn. Chỉ dùng `--strict` cho một đợt kiểm định production riêng.
 
 ```bash
 node scripts/validate-assets.mjs <slug> --strict
 ```
 
-## Upgrade the engine mirror
+## Nâng cấp bản mirror của engine
 
-This version updates `engine/src/`. After merging the ZIP into your existing project, sync the canonical engine into the Remotion runtime once:
+Phiên bản này cập nhật `engine/src/`. Sau khi gộp file ZIP vào dự án hiện có, hãy đồng bộ engine chuẩn (canonical) vào runtime Remotion một lần:
 
 ```bash
 node scripts/sync-engine.mjs
 node scripts/sync-engine.mjs --apply
 ```
 
-The sync script backs up replaced `src/` files before copying.
+Script đồng bộ sẽ sao lưu các file `src/` bị thay thế trước khi sao chép.
 
-## Voiceover and synchronization
+## Voiceover và đồng bộ
 
-The VieNeu Python app and model remain unchanged. For a final video with synchronized voiceover, start the existing local VieNeu service, then run:
+Ứng dụng Python VieNeu và model được giữ nguyên. Để có video hoàn chỉnh với voiceover đồng bộ, hãy khởi động dịch vụ VieNeu cục bộ hiện có, rồi chạy:
 
 ```bash
 node scripts/generate-voiceover.mjs <slug>
@@ -59,32 +59,32 @@ node scripts/render-video.mjs <slug> --prepare-only
 node scripts/render-video.mjs <slug>
 ```
 
-The generator creates one WAV per scene from `scenes[].narration`, measures each actual duration and records it in the storyboard. Remotion uses those measured durations for scene boundaries and scales the layer timing inside each scene. This prevents timing errors from accumulating toward the end of the video.
+Trình tạo sẽ tạo một file WAV cho mỗi scene từ `scenes[].narration`, đo thời lượng thực tế của từng file và ghi vào storyboard. Remotion dùng các thời lượng đo được này làm ranh giới scene và co giãn thời gian của các layer bên trong từng scene. Điều này ngăn sai lệch thời gian tích lũy dần về cuối video.
 
-Keep each scene narration to one short semantic beat (preferably one or two sentences, about 5–15 seconds). The script can resume already-generated segments; use `--force` to regenerate all. Old single-track `voiceover.wav`/`.mp3` jobs remain supported with a warning, but may drift because scene boundaries are estimated. If no audio exists, render a silent preview.
+Giữ lời dẫn của mỗi scene ở một nhịp ý nghĩa ngắn (tốt nhất một hoặc hai câu, khoảng 5–15 giây). Script có thể tiếp tục từ các đoạn đã tạo; dùng `--force` để tạo lại toàn bộ. Các job cũ dùng một track duy nhất `voiceover.wav`/`.mp3` vẫn được hỗ trợ kèm cảnh báo, nhưng có thể bị lệch vì ranh giới scene chỉ là ước lượng. Nếu không có audio, hãy render một bản preview không tiếng.
 
-## Fixed architecture
+## Kiến trúc cố định
 
-- `engine/src/`: protected reusable Remotion engine.
-- `config/`: channel profile and registered templates/actions.
-- `.claude/skills/explainer-video/`: one-pass production orchestrator.
-- `.claude/skills/explainer-visual-art/`: internal image/asset workflow.
-- `.claude/skills/explainer-thumbnail/`: optional thumbnail creation for publishing.
-- `jobs/<slug>/`: content and actual media files for one video.
-- `assets/reference-board/`: style references only; not production assets.
+- `engine/src/`: Remotion engine tái sử dụng, được bảo vệ.
+- `config/`: channel profile và các template/action đã đăng ký.
+- `.claude/skills/explainer-video/`: bộ điều phối sản xuất một lượt (one-pass).
+- `.claude/skills/explainer-visual-art/`: quy trình hình ảnh/asset nội bộ.
+- `.claude/skills/explainer-thumbnail/`: tạo thumbnail (tùy chọn) để xuất bản.
+- `jobs/<slug>/`: nội dung và các file media thực tế cho một video.
+- `assets/reference-board/`: chỉ là tham chiếu phong cách; không phải asset production.
 
-Do not modify the Core Engine for a topic-specific visual.
+Không được sửa Core Engine cho một hình ảnh riêng của chủ đề.
 
-## Create a social publishing thumbnail
+## Tạo thumbnail để xuất bản lên mạng xã hội
 
-After a video job is complete, use:
+Sau khi một job video hoàn tất, dùng:
 
 ```text
 /explainer-thumbnail <job-slug> youtube
 ```
 
-For a vertical Shorts cover, use `shorts`. The skill studies the finished job, produces three distinct thumbnail concepts and exports the available variants. Actual image files require an image-generation or design provider available to Claude Code; without one, the skill outputs the design briefs/prompts and reports the limitation honestly.
+Với ảnh bìa Shorts dọc, dùng `shorts`. Skill sẽ nghiên cứu job đã hoàn tất, tạo ba concept thumbnail khác biệt và xuất các biến thể khả dụng. Các file ảnh thực tế cần có một provider tạo ảnh hoặc thiết kế khả dụng với Claude Code; nếu không có, skill sẽ xuất các design brief/prompt và báo cáo trung thực về giới hạn này.
 
-## Audio sync (v0.5.3)
+## Đồng bộ audio (v0.5.3)
 
-Generate one WAV per scene with `node scripts/generate-voiceover.mjs <slug>`, then render with `node scripts/render-video.mjs <slug>`. The measured segment durations, not Claude's estimated scene durations, now determine the final timeline.
+Tạo một file WAV cho mỗi scene bằng `node scripts/generate-voiceover.mjs <slug>`, sau đó render bằng `node scripts/render-video.mjs <slug>`. Giờ đây, thời lượng đo được của các đoạn, chứ không phải thời lượng scene do Claude ước tính, quyết định timeline cuối cùng.

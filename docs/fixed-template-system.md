@@ -1,8 +1,8 @@
-# Fixed Editorial Explainer System — Core Engine + Topic Jobs
+# Hệ thống Explainer Editorial cố định — Core Engine + Job theo chủ đề
 
-## 1. Operating model
+## 1. Mô hình vận hành
 
-This is a reusable explainer-video production system, not a collection of one-off slide decks. Each subject supplies new facts, assets and timed visual layers; every video uses the same Premium Editorial Cutout + Hand-drawn art direction and renderer.
+Đây là một hệ thống sản xuất video explainer có thể tái sử dụng, không phải một tập hợp các bộ slide làm một lần. Mỗi chủ đề cung cấp dữ kiện, asset và các layer hình ảnh có định thời mới; mọi video đều dùng chung định hướng nghệ thuật Premium Editorial Cutout + Hand-drawn và cùng một renderer.
 
 ```text
 ONE-TIME BUILD                          REPEAT FOR EVERY TOPIC
@@ -21,84 +21,84 @@ ONE-TIME BUILD                          REPEAT FOR EVERY TOPIC
                                         └──────────────────────────────┘
 ```
 
-**Invariant:** new topics change story data, asset files, layer positions and timing. They do not change the channel's visual identity, component code, action implementation or composition ID.
+**Bất biến:** chủ đề mới chỉ thay đổi dữ liệu câu chuyện, file asset, vị trí layer và thời gian. Chúng không thay đổi nhận diện hình ảnh của kênh, code component, phần triển khai action hay composition ID.
 
-## 2. Two layers of the storyboard
+## 2. Hai lớp của storyboard
 
-### Content template — what is being explained
+### Content template — nội dung đang được giải thích
 
-The registry retains ten editorial intents: `hook`, `chapter`, `photo-callout`, `timeline`, `stat`, `comparison`, `cause-effect`, `quote`, `recap`, `outro`.
+Registry giữ mười mục đích biên tập (editorial intent): `hook`, `chapter`, `photo-callout`, `timeline`, `stat`, `comparison`, `cause-effect`, `quote`, `recap`, `outro`.
 
-These IDs are metadata. They do not create static fixed slide layouts.
+Các ID này là metadata. Chúng không tạo ra bố cục slide tĩnh cố định.
 
-### Visual recipe — how the idea is shown
+### Visual recipe — cách thể hiện ý tưởng
 
-The registered recipes are `whiteboard-draw`, `handwrite`, `cutout-reveal`, `collage-build`, `timeline-draw`, `map-draw`, `process-build`, `comparison-build`, `animated-stat`, and `character-action`.
+Các recipe đã đăng ký là `whiteboard-draw`, `handwrite`, `cutout-reveal`, `collage-build`, `timeline-draw`, `map-draw`, `process-build`, `comparison-build`, `animated-stat` và `character-action`.
 
-A recipe guides the use of approved layer kinds/actions. It does not allow custom JSX or styles.
+Recipe định hướng việc sử dụng các loại layer/action đã được phê duyệt. Nó không cho phép JSX hay style tùy chỉnh.
 
 ## 3. Core Engine
 
-`engine/src/` contains the canonical Remotion implementation. It includes the layer renderer, drawing hand, progressive SVG path drawing, progressive handwritten text reveal, cutout entrances, shape/text/image components and subtle camera presets.
+`engine/src/` chứa bản triển khai Remotion chuẩn (canonical). Nó bao gồm layer renderer, bàn tay vẽ, vẽ dần đường SVG (path), hiện dần chữ viết tay, hiệu ứng xuất hiện của cutout, các component shape/text/image và các preset camera tinh tế.
 
-`src/` in the Remotion project is the runtime mirror. Sync it from `engine/src/` only when applying an approved engine release. Do not edit the mirror independently.
+`src/` trong dự án Remotion là bản sao runtime (runtime mirror). Chỉ đồng bộ nó từ `engine/src/` khi áp dụng một bản phát hành engine đã được phê duyệt. Không được chỉnh sửa bản sao này một cách độc lập.
 
-## 4. Layer contract
+## 4. Hợp đồng layer (layer contract)
 
-A scene is a clean 1920×1080 editorial canvas and an ordered set of independent layers. Every layer has:
+Một scene là một canvas editorial sạch kích thước 1920×1080 cùng một tập hợp có thứ tự các layer độc lập. Mỗi layer có:
 
-- identity and kind: `id`, `kind`;
-- fixed-canvas geometry: `x`, `y`, `width`, `height`;
-- relative timeline: `startSec`, `durationSec`;
-- depth: optional `zIndex`;
-- one action from the registry;
-- kind-specific data such as image path, short text, vector points or shape type.
+- định danh và loại: `id`, `kind`;
+- hình học trên canvas cố định: `x`, `y`, `width`, `height`;
+- timeline tương đối: `startSec`, `durationSec`;
+- độ sâu: `zIndex` (tùy chọn);
+- một action từ registry;
+- dữ liệu riêng theo loại như đường dẫn ảnh, chữ ngắn, điểm vector hoặc loại shape.
 
-Allowed kinds: `image`, `text`, `path`, `shape`.
+Các loại được phép: `image`, `text`, `path`, `shape`.
 
-Allowed actions: `hold`, `draw-on`, `handwrite`, `pop-in`, `slide-in`, `scale-in`, `fade-in`, `wipe-reveal`, `float`, `pulse`, `counter` (restricted by layer kind).
+Các action được phép: `hold`, `draw-on`, `handwrite`, `pop-in`, `slide-in`, `scale-in`, `fade-in`, `wipe-reveal`, `float`, `pulse`, `counter` (bị giới hạn theo loại layer).
 
-The layer renderer controls easing, hand cursor, stroke reveal and font styles. Do not specify custom CSS or arbitrary colors in the storyboard.
+Layer renderer kiểm soát easing, con trỏ bàn tay, hiệu ứng hiện nét vẽ và style font. Không được chỉ định CSS tùy chỉnh hay màu tùy ý trong storyboard.
 
-## 5. What can vary per video
+## 5. Những gì được thay đổi theo từng video
 
-Allowed:
-- title, spoken narration, short on-screen labels, verified numbers, dates and sources;
-- registered content template and visual recipe;
-- approved local images/illustrations and SVG path points;
-- layer positions, sizes, stacking order and start/duration timing;
-- an approved camera preset.
+Được phép:
+- tiêu đề, lời thuyết minh, nhãn ngắn trên màn hình, số liệu, ngày tháng và nguồn đã được xác minh;
+- content template và visual recipe đã đăng ký;
+- ảnh/minh họa cục bộ đã được phê duyệt và các điểm của SVG path;
+- vị trí, kích thước, thứ tự xếp chồng và thời điểm bắt đầu/thời lượng của layer;
+- một preset camera đã được phê duyệt.
 
-Not allowed:
-- global background, channel palette, typography or fixed font tokens;
-- custom scene JSX, CSS, fonts, raw hex colors or animation code;
-- unregistered recipes/actions or topic-specific render components;
-- remote URLs as render-time assets;
-- static card grids as a replacement for visual storytelling.
+Không được phép:
+- nền chung, bảng màu của kênh, typography hoặc các font token cố định;
+- JSX, CSS, font, mã màu hex thô hoặc code animation tùy chỉnh cho scene;
+- recipe/action chưa đăng ký hoặc component render riêng cho chủ đề;
+- URL từ xa làm asset khi render;
+- lưới card tĩnh thay thế cho kể chuyện bằng hình ảnh.
 
-## 6. Asset rules
+## 6. Quy tắc asset
 
-- Use local assets only at render time.
-- Store each job's source assets in `jobs/<slug>/assets/` and mirror approved render files to `public/jobs/<slug>/assets/`.
-- Prefer clean transparent PNG/WebP cutouts for documentary subjects and approved editorial illustrations.
-- Use consistent original SVG paths for diagrams, arrows, annotations and maps when practical.
-- Record source URL, creator, license, attribution and usage status in the asset manifest.
-- Label generated illustrations honestly; never fabricate documentary evidence.
-- Do not bake important text, data labels or citations into generated raster images; render those as text layers.
+- Chỉ dùng asset cục bộ khi render.
+- Lưu asset nguồn của mỗi job trong `jobs/<slug>/assets/` và sao chép các file render đã được phê duyệt sang `public/jobs/<slug>/assets/`.
+- Ưu tiên cutout PNG/WebP nền trong suốt, sạch cho các chủ thể tư liệu (documentary) và các minh họa editorial đã được phê duyệt.
+- Dùng các SVG path gốc, nhất quán cho sơ đồ, mũi tên, chú thích và bản đồ khi khả thi.
+- Ghi lại URL nguồn, tác giả, giấy phép, ghi công (attribution) và trạng thái sử dụng trong asset manifest.
+- Gắn nhãn trung thực cho minh họa được tạo bằng AI; tuyệt đối không ngụy tạo bằng chứng tư liệu.
+- Không được đưa chữ quan trọng, nhãn dữ liệu hoặc trích dẫn vào thẳng ảnh raster được tạo; hãy render chúng dưới dạng text layer.
 
-## 7. Motion and pacing rules
+## 7. Quy tắc chuyển động và nhịp độ
 
-- Each scene must have at least one meaningful motion action; hold/fade alone is rejected.
-- For scenes longer than five seconds, aim for at least two independently timed animated layers.
-- Introduce a meaningful visual action roughly every 2–4 seconds where narration allows.
-- Use draw-on for vector paths and annotations; use handwrite for short handwritten labels.
-- Use a cutout pop/slide to introduce a subject; avoid putting it inside a default card.
-- Camera motion is subtle and never replaces object-level animation.
+- Mỗi scene phải có ít nhất một action chuyển động có ý nghĩa; chỉ hold/fade sẽ bị từ chối.
+- Với scene dài hơn năm giây, hướng tới ít nhất hai layer animation được định thời độc lập.
+- Đưa vào một action hình ảnh có ý nghĩa khoảng mỗi 2–4 giây khi lời thuyết minh cho phép.
+- Dùng draw-on cho vector path và chú thích; dùng handwrite cho nhãn viết tay ngắn.
+- Dùng hiệu ứng pop/slide của cutout để giới thiệu chủ thể; tránh đặt nó trong một card mặc định.
+- Chuyển động camera phải tinh tế và không bao giờ thay thế animation ở cấp đối tượng.
 
-## 8. Engine-change governance
+## 8. Quản trị thay đổi engine
 
-A change to `engine/` is a channel-level change. It must be reusable across multiple future topics, include a reason and a short motion preview, and be explicitly approved by the user. Claude must not implement engine changes during normal topic production.
+Một thay đổi đối với `engine/` là thay đổi ở cấp kênh. Nó phải tái sử dụng được cho nhiều chủ đề trong tương lai, kèm lý do và một bản preview chuyển động ngắn, và phải được người dùng phê duyệt rõ ràng. Claude không được triển khai thay đổi engine trong quá trình sản xuất chủ đề thông thường.
 
-## 9. TTS boundary
+## 9. Ranh giới TTS
 
-The existing VieNeu TTS adapter/source is outside the visual Core Engine. This visual-art update does not modify it. Audio synchronization now uses one measured WAV segment per scene; each scene's duration is driven by the actual segment duration.
+Adapter/source TTS VieNeu hiện có nằm ngoài Core Engine hình ảnh. Bản cập nhật visual-art này không sửa đổi nó. Đồng bộ âm thanh hiện dùng một đoạn WAV đã đo cho mỗi scene; thời lượng của mỗi scene được quyết định bởi thời lượng thực tế của đoạn đó.

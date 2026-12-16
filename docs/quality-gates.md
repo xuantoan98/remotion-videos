@@ -1,47 +1,47 @@
-# Quality Gates — Practical Preview First
+# Quality Gates — Ưu tiên preview thực tế
 
-These checks support a fast first render. Do not turn every quality note into a render blocker.
+Các bước kiểm tra này hỗ trợ cho lần render đầu tiên nhanh chóng. Không được biến mọi ghi chú chất lượng thành yếu tố chặn render.
 
-## A. Research and factuality
-- [ ] Important factual claims are supported by a reliable source or labeled as analysis/forecast.
-- [ ] Figures have units, period and context.
-- [ ] Do not invent facts, quotations or citations.
+## A. Nghiên cứu và tính xác thực
+- [ ] Các khẳng định quan trọng về sự kiện được hỗ trợ bởi nguồn đáng tin cậy hoặc được gắn nhãn là phân tích/dự báo.
+- [ ] Số liệu có đơn vị, giai đoạn và bối cảnh.
+- [ ] Không được bịa đặt sự kiện, trích dẫn hoặc nguồn tham khảo.
 
-## B. Script
-- [ ] The opening gives viewers a clear reason to continue.
-- [ ] Narration is natural Vietnamese and answers the central question.
-- [ ] On-screen text is concise.
+## B. Kịch bản
+- [ ] Phần mở đầu cho người xem một lý do rõ ràng để xem tiếp.
+- [ ] Lời thuyết minh là tiếng Việt tự nhiên và trả lời câu hỏi trọng tâm.
+- [ ] Chữ trên màn hình ngắn gọn.
 
 ## C. Storyboard
-- [ ] Content templates, visual recipes, layer kinds and actions exist in the registry.
-- [ ] Layers have unique IDs, valid timings and canvas positions.
-- [ ] Image paths are local and point to real files.
-- [ ] Scenes use meaningful movement; avoid a sequence of static slides.
+- [ ] Content template, visual recipe, loại layer và action đều có trong registry.
+- [ ] Các layer có ID duy nhất, thời gian hợp lệ và vị trí trên canvas hợp lệ.
+- [ ] Đường dẫn ảnh là cục bộ và trỏ tới file có thật.
+- [ ] Các scene dùng chuyển động có ý nghĩa; tránh một chuỗi slide tĩnh.
 
-## D. Visual quality
-- [ ] Follow the channel style and Reference Board.
-- [ ] Use one hero visual and only useful supporting elements.
-- [ ] Keep documentary photos factual and generated concepts labeled as illustrations.
-- [ ] Avoid obvious image defects, broken cutouts, generic clip-art and slide/card grids.
+## D. Chất lượng hình ảnh
+- [ ] Tuân theo style của kênh và Reference Board.
+- [ ] Dùng một hero visual và chỉ những yếu tố hỗ trợ hữu ích.
+- [ ] Giữ ảnh tư liệu đúng sự thật và gắn nhãn các concept được tạo bằng AI là minh họa.
+- [ ] Tránh các lỗi ảnh dễ thấy, cutout bị lỗi, clip-art chung chung và lưới slide/card.
 
-## E. Asset validation — preview
-- [ ] `node scripts/validate-assets.mjs <slug>` passes.
-- [ ] Every referenced image file exists under `jobs/<slug>/assets/`.
-- [ ] No unsafe path or explicitly prohibited/rejected asset is referenced.
-- [ ] Missing source, rights or review metadata is reported as a warning, not a preview blocker.
+## E. Kiểm tra asset — preview
+- [ ] `node scripts/validate-assets.mjs <slug>` chạy thành công.
+- [ ] Mọi file ảnh được tham chiếu đều tồn tại trong `jobs/<slug>/assets/`.
+- [ ] Không tham chiếu đường dẫn không an toàn hoặc asset bị đánh dấu rõ ràng là bị cấm/bị từ chối.
+- [ ] Thiếu metadata về nguồn, bản quyền hoặc review được báo cáo dưới dạng cảnh báo, không phải yếu tố chặn preview.
 
-Optional strict audit before publication:
+Kiểm tra nghiêm ngặt (strict audit) tùy chọn trước khi phát hành:
 
 ```bash
 node scripts/validate-assets.mjs <slug> --strict
 ```
 
-Strict mode requires manifest rows, approved status, quality score 90–100 and complete source/rights metadata. Do not invent scores or license approvals to pass it.
+Chế độ strict yêu cầu có dòng trong manifest, trạng thái đã duyệt (approved), điểm chất lượng 90–100 và metadata nguồn/bản quyền đầy đủ. Không được bịa điểm số hoặc phê duyệt giấy phép để vượt qua bước này.
 
 ## F. Render
-- [ ] MP4 exists and plays.
-- [ ] No missing images, blank frames or corrupted media.
-- [ ] Visual movement follows narration and is not merely a fade-in for every scene.
-- [ ] If no voiceover is present, mark the output as a silent preview.
+- [ ] File MP4 tồn tại và phát được.
+- [ ] Không có ảnh bị thiếu, frame trống hoặc media bị hỏng.
+- [ ] Chuyển động hình ảnh bám theo lời thuyết minh và không chỉ đơn thuần là fade-in cho mọi scene.
+- [ ] Nếu không có voiceover, đánh dấu đầu ra là bản preview không tiếng.
 
-Human visual review is recommended before publishing, but it should not prevent a local preview from being rendered.
+Nên có người review hình ảnh trước khi phát hành, nhưng việc đó không được ngăn việc render bản preview cục bộ.

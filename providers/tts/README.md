@@ -1,74 +1,74 @@
-# TTS Provider Integration
+# Tích hợp TTS Provider
 
-This kit is wired to the supplied **VieNeu-TTS-v2 local web app** through its existing HTTP API. The original app source is stored in `providers/vieneu/app/` and is not modified by the video workflow.
+Kit này được kết nối với **ứng dụng web cục bộ VieNeu-TTS-v2** đi kèm thông qua HTTP API hiện có của nó. Mã nguồn gốc của ứng dụng được lưu trong `providers/vieneu/app/` và không bị quy trình video sửa đổi.
 
-## Why use the local HTTP API?
+## Vì sao dùng HTTP API cục bộ?
 
-- The TTS implementation stays isolated from Remotion and Node.js.
-- The existing VieNeu UI remains usable for manual testing.
-- The app already exposes `GET /api/health`, `GET /api/voices` and `POST /api/synthesize`.
-- The video kit only sends narration/configuration and downloads the resulting WAV file.
-- Python SDK/model dependencies remain inside the TTS app's own `.venv`.
+- Phần triển khai TTS được tách biệt khỏi Remotion và Node.js.
+- Giao diện VieNeu hiện có vẫn dùng được để kiểm thử thủ công.
+- Ứng dụng đã cung cấp sẵn `GET /api/health`, `GET /api/voices` và `POST /api/synthesize`.
+- Video kit chỉ gửi narration/cấu hình và tải về file WAV kết quả.
+- Các dependency SDK/model Python vẫn nằm trong `.venv` riêng của ứng dụng TTS.
 
-## First-time setup
+## Thiết lập lần đầu
 
-From the project root:
+Từ thư mục gốc của dự án:
 
 ```bash
 bash scripts/install-vieneu-tts.sh
 ```
 
-Start the local service in a separate terminal:
+Khởi động dịch vụ cục bộ trong một terminal riêng:
 
 ```bash
 bash scripts/start-vieneu-tts.sh
 ```
 
-The service binds to `127.0.0.1:8787` by default. Keep it local; do not expose this unauthenticated development server to the public internet.
+Dịch vụ mặc định bind vào `127.0.0.1:8787`. Hãy giữ nó ở cục bộ; không được để lộ máy chủ phát triển không có xác thực này ra Internet công cộng.
 
-## Configure
+## Cấu hình
 
-Edit `config/tts.json`:
+Chỉnh sửa `config/tts.json`:
 
-- `mode`: `standard`, `turbo`, or `remote`.
-- `emotion`: `natural` or `storytelling`.
-- `voiceId`: leave empty for VieNeu's default voice, or set an ID returned by `node scripts/list-vieneu-voices.mjs`.
-- `apiBase` and `modelName`: used only in `remote` mode.
-- `clone.referenceAudio` and `clone.referenceText`: optional zero-shot voice cloning input. Set a project-relative or absolute audio file path and the matching transcript.
-- `timeoutMs`: maximum wait for one synthesis request.
+- `mode`: `standard`, `turbo` hoặc `remote`.
+- `emotion`: `natural` hoặc `storytelling`.
+- `voiceId`: để trống để dùng giọng mặc định của VieNeu, hoặc đặt một ID được trả về bởi `node scripts/list-vieneu-voices.mjs`.
+- `apiBase` và `modelName`: chỉ dùng trong chế độ `remote`.
+- `clone.referenceAudio` và `clone.referenceText`: đầu vào tùy chọn cho nhân bản giọng zero-shot. Đặt đường dẫn file audio (tương đối theo dự án hoặc tuyệt đối) và bản transcript tương ứng.
+- `timeoutMs`: thời gian chờ tối đa cho một yêu cầu tổng hợp giọng nói.
 
-No API key is required by the supplied local app. Remote mode may require the separately hosted VieNeu server to be running.
+Ứng dụng cục bộ đi kèm không yêu cầu API key. Chế độ remote có thể yêu cầu máy chủ VieNeu được host riêng đang chạy.
 
-## Generate synchronized audio for a video job
+## Tạo audio đồng bộ cho một job video
 
-The storyboard is the source of truth. Each `scenes[].narration` must contain the exact spoken text for that scene. Keep each scene to one short semantic beat (normally one or two sentences, about 5–15 seconds).
+Storyboard là nguồn chuẩn (source of truth). Mỗi `scenes[].narration` phải chứa chính xác văn bản được đọc cho scene đó. Giữ mỗi scene ở một nhịp ý nghĩa ngắn (thông thường một hoặc hai câu, khoảng 5–15 giây).
 
-With the local VieNeu service already running, execute:
+Khi dịch vụ VieNeu cục bộ đã chạy, thực thi:
 
 ```bash
 node scripts/generate-voiceover.mjs <slug>
 ```
 
-The script sends one synthesis request per scene and saves the WAV segments to `jobs/<slug>/audio/scenes/SC01.wav`, `SC02.wav`, and so on. It measures the actual duration of each WAV, stores `audioPath` and `audioDurationSec` on each storyboard scene, and writes `audio/scene-audio-manifest.json`. It also exports the exact synthesized text to `script/voiceover-segmented.txt` without overwriting the original script. Completed segments are reused on rerun when the narration and TTS settings have not changed. A failed run can therefore resume without regenerating completed scenes. Use `--force` to regenerate all segments.
+Script gửi một yêu cầu tổng hợp cho mỗi scene và lưu các đoạn WAV vào `jobs/<slug>/audio/scenes/SC01.wav`, `SC02.wav`, v.v. Nó đo thời lượng thực tế của từng file WAV, lưu `audioPath` và `audioDurationSec` vào từng scene của storyboard, và ghi `audio/scene-audio-manifest.json`. Nó cũng xuất chính xác văn bản đã được tổng hợp ra `script/voiceover-segmented.txt` mà không ghi đè kịch bản gốc. Các đoạn đã hoàn tất sẽ được tái sử dụng khi chạy lại nếu narration và cài đặt TTS không thay đổi. Vì vậy, một lần chạy thất bại có thể tiếp tục mà không phải tạo lại các scene đã hoàn tất. Dùng `--force` để tạo lại tất cả các đoạn.
 
-Then render:
+Sau đó render:
 
 ```bash
 node scripts/render-video.mjs <slug>
 ```
 
-Remotion uses each measured WAV duration as that scene's timeline. Visual layer start/duration values are proportionally scaled from the planned scene duration to the measured narration duration, preventing timing drift from accumulating across scenes. A short 0.1-second gap is inserted between segments.
+Remotion dùng thời lượng WAV đo được của từng scene làm timeline cho scene đó. Các giá trị start/duration của layer hình ảnh được co giãn theo tỷ lệ từ thời lượng scene đã lên kế hoạch sang thời lượng narration đo được, giúp ngăn sai lệch thời gian tích lũy qua các scene. Một khoảng trống ngắn 0.1 giây được chèn giữa các đoạn.
 
-Old `audio/voiceover.wav` or `.mp3` full-length tracks remain supported for backward compatibility, but scene boundaries are still estimated and can drift. Regenerate as per-scene segments for synchronized output.
+Các track dài toàn bộ kiểu cũ `audio/voiceover.wav` hoặc `.mp3` vẫn được hỗ trợ để tương thích ngược, nhưng ranh giới scene vẫn chỉ là ước lượng và có thể bị lệch. Hãy tạo lại dưới dạng các đoạn theo từng scene để có output đồng bộ.
 
-## Voice presets
+## Preset giọng
 
 ```bash
 node scripts/list-vieneu-voices.mjs
 ```
 
-The command queries the app's existing `/api/voices` endpoint. It does not invent or hardcode voice IDs.
+Lệnh này truy vấn endpoint `/api/voices` hiện có của ứng dụng. Nó không tự bịa ra hoặc hardcode các voice ID.
 
-## Integration boundary
+## Ranh giới tích hợp
 
-The supplied VieNeu Python app and HTTP API remain unchanged. The Node.js adapter now sends one request per scene. The Remotion engine places each generated WAV inside its matching scene sequence.
+Ứng dụng Python VieNeu đi kèm và HTTP API được giữ nguyên. Adapter Node.js giờ gửi một yêu cầu cho mỗi scene. Remotion engine đặt mỗi file WAV được tạo vào đúng sequence của scene tương ứng.

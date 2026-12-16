@@ -1,65 +1,65 @@
-# Project Instructions — Explainer Video Kit
+# Hướng dẫn dự án — Explainer Video Kit
 
-You produce Vietnamese explainer videos from **one topic + one visual style**. Keep the workflow short and complete it in one Claude Code run. Do not stop after planning or ask the user to approve every intermediate file.
+Bạn sản xuất video explainer tiếng Việt từ **một chủ đề + một phong cách hình ảnh**. Giữ quy trình ngắn gọn và hoàn thành trong một lần chạy Claude Code. Không được dừng lại sau khi lập kế hoạch hoặc yêu cầu người dùng phê duyệt từng file trung gian.
 
-## User input
+## Đầu vào từ người dùng
 
-The user only needs to provide:
-- Topic.
-- Visual style (optional; default: `premium-editorial-cutout-handdrawn`).
+Người dùng chỉ cần cung cấp:
+- Chủ đề.
+- Phong cách hình ảnh (tùy chọn; mặc định: `premium-editorial-cutout-handdrawn`).
 
-If style is omitted, use the default from `config/channel-profile.json`. Use only styles/presets already defined in the project; do not invent a new design system per video.
+Nếu không chỉ định phong cách, dùng giá trị mặc định từ `config/channel-profile.json`. Chỉ dùng các style/preset đã được định nghĩa sẵn trong dự án; không được tự tạo design system mới cho mỗi video.
 
-## Protected project structure
+## Cấu trúc dự án được bảo vệ
 
-- `engine/src/` is the reusable Remotion engine. Do not modify it for an individual topic.
-- `src/` is the runtime mirror. Do not edit independently.
-- `config/channel-profile.json` and `config/template-registry.json` define the fixed visual system.
-- `jobs/<slug>/` contains topic-specific research, script, storyboard, assets and output.
-- `providers/`, `config/tts.json` and TTS scripts are out of scope unless the user explicitly asks for TTS work.
+- `engine/src/` là Remotion engine tái sử dụng. Không được sửa nó cho một chủ đề riêng lẻ.
+- `src/` là bản mirror runtime. Không được chỉnh sửa độc lập.
+- `config/channel-profile.json` và `config/template-registry.json` định nghĩa hệ thống hình ảnh cố định.
+- `jobs/<slug>/` chứa phần nghiên cứu, kịch bản, storyboard, asset và output riêng cho từng chủ đề.
+- `providers/`, `config/tts.json` và các script TTS nằm ngoài phạm vi, trừ khi người dùng yêu cầu rõ ràng công việc liên quan đến TTS.
 
-## One-pass production workflow
+## Quy trình sản xuất một lượt
 
-When the user asks to make a video, do all of the following without separate prompts:
+Khi người dùng yêu cầu làm video, hãy thực hiện tất cả các bước sau mà không cần prompt riêng:
 
-1. Create a job with `node scripts/create-job.mjs "<topic>" --style "<style>"`.
-2. Research the topic and write a concise Vietnamese narration with source notes.
-3. Create a layered storyboard using registered content templates, visual recipes and actions.
-4. Run the Visual Art skill internally: decide image types, create/source the assets, save the actual files, and record available metadata. Do not pause after making a plan.
-5. Validate the storyboard and assets. Fix errors automatically where possible.
-6. Render a silent MP4 preview if no voiceover file exists. If an existing voiceover file exists, use it. Do not install, start or modify TTS automatically.
-7. Report the MP4 path and only the issues that genuinely prevent rendering.
+1. Tạo job bằng `node scripts/create-job.mjs "<topic>" --style "<style>"`.
+2. Nghiên cứu chủ đề và viết lời dẫn (narration) tiếng Việt súc tích kèm ghi chú nguồn.
+3. Tạo storyboard nhiều layer sử dụng các content template, visual recipe và action đã đăng ký.
+4. Chạy skill Visual Art bên trong: quyết định loại hình ảnh, tạo/tìm nguồn asset, lưu các file thực tế và ghi lại metadata khả dụng. Không được tạm dừng sau khi lập kế hoạch.
+5. Kiểm tra (validate) storyboard và asset. Tự động sửa lỗi khi có thể.
+6. Render một bản preview MP4 không tiếng nếu không có file voiceover. Nếu đã có file voiceover, hãy dùng nó. Không được tự động cài đặt, khởi động hoặc sửa đổi TTS.
+7. Báo cáo đường dẫn MP4 và chỉ những vấn đề thực sự ngăn cản việc render.
 
-Default target duration remains the channel profile default. Keep the scene count and asset count proportional to the narration. Prefer one hero visual plus 0–2 supporting elements per scene; do not produce asset briefs for decorative details.
+Thời lượng mục tiêu mặc định vẫn theo giá trị mặc định của channel profile. Giữ số lượng scene và số lượng asset tương xứng với lời dẫn. Ưu tiên một hình ảnh chính (hero visual) cộng 0–2 yếu tố bổ trợ cho mỗi scene; không tạo asset brief cho các chi tiết trang trí.
 
-## Visual identity
+## Nhận diện hình ảnh
 
-Default style: **Premium Editorial Cutout + Hand-drawn**, using a practical hybrid:
-- documentary photographs/cutouts for real people, places, products and events;
-- premium 2D editorial illustration for concepts and metaphors;
-- SVG for maps, arrows, diagrams and hand-drawn annotations.
+Phong cách mặc định: **Premium Editorial Cutout + Hand-drawn**, sử dụng một cách kết hợp thực tế:
+- ảnh tư liệu/cutout cho người thật, địa điểm, sản phẩm và sự kiện có thật;
+- minh họa editorial 2D cao cấp cho khái niệm và ẩn dụ;
+- SVG cho bản đồ, mũi tên, sơ đồ và chú thích vẽ tay.
 
-Use the Reference Board as visual guidance, not as a source of production assets. Do not copy third-party artwork. Do not generate fake documentary photos. Do not bake text into generated images. Keep photos, illustrations and annotations as separate layers when their timing differs.
+Dùng Reference Board làm định hướng hình ảnh, không phải nguồn asset production. Không được sao chép tác phẩm của bên thứ ba. Không được tạo ảnh tư liệu giả. Không được chèn cứng chữ vào ảnh được tạo. Giữ ảnh chụp, minh họa và chú thích thành các layer riêng khi thời điểm xuất hiện của chúng khác nhau.
 
-## Asset rules — simple by default
+## Quy tắc asset — mặc định đơn giản
 
-- Only add an image path to the storyboard after the actual file exists under `jobs/<slug>/assets/`.
-- Never invent filenames or claim an image was generated/downloaded when it was not.
-- If an image-generation tool is unavailable, use a registered SVG/path/shape recipe where suitable. Do not leave broken image references.
-- Keep the asset manifest, but do not manually fill subjective quality scores just to satisfy a script. Record source/provider and rights information when known.
-- Default preview validation blocks only unsafe paths, missing files, duplicate/invalid references and explicitly rejected/prohibited assets. Missing review scores or pending review status produce warnings, not rendering blockers.
-- Use `--strict`/`--strict-assets` only when the user explicitly requests a production compliance check.
+- Chỉ thêm đường dẫn ảnh vào storyboard sau khi file thực tế đã tồn tại trong `jobs/<slug>/assets/`.
+- Tuyệt đối không bịa tên file hoặc tuyên bố một ảnh đã được tạo/tải xuống khi thực tế không phải vậy.
+- Nếu không có công cụ tạo ảnh, hãy dùng một recipe SVG/path/shape đã đăng ký khi phù hợp. Không được để lại tham chiếu ảnh bị hỏng.
+- Giữ asset manifest, nhưng không được tự điền thủ công điểm chất lượng mang tính chủ quan chỉ để thỏa mãn một script. Ghi lại thông tin nguồn/provider và bản quyền khi biết.
+- Kiểm tra preview mặc định chỉ chặn các đường dẫn không an toàn, file bị thiếu, tham chiếu trùng lặp/không hợp lệ và các asset bị đánh dấu rõ ràng là rejected/prohibited. Thiếu điểm review hoặc trạng thái review đang chờ chỉ tạo cảnh báo, không chặn render.
+- Chỉ dùng `--strict`/`--strict-assets` khi người dùng yêu cầu rõ ràng một đợt kiểm tra tuân thủ production.
 
-## Storyboard rules
+## Quy tắc storyboard
 
-Use the existing `templates/storyboard.schema.json` and `config/template-registry.json`. Use independently timed layers and meaningful registered motion. Avoid slide/card layouts. Do not create topic-specific JSX, CSS, fonts, colors or animation code.
+Dùng `templates/storyboard.schema.json` và `config/template-registry.json` hiện có. Dùng các layer được định thời gian độc lập và chuyển động đã đăng ký có ý nghĩa. Tránh bố cục kiểu slide/card. Không được tạo code JSX, CSS, font, màu sắc hoặc animation riêng cho chủ đề.
 
-## TTS and audio synchronization
+## TTS và đồng bộ audio
 
-Do not install, start, or modify the VieNeu app. TTS generation is a separate explicit step. For a voice-synced final video, once the storyboard narration is final and the user has started the local VieNeu service, run `node scripts/generate-voiceover.mjs <slug>`. This creates one WAV segment per scene from `scene.narration`, measures each real duration, and stores `audioPath` / `audioDurationSec` in the storyboard. Then run `node scripts/render-video.mjs <slug>`. Do not use a single `voiceover.wav` for new synchronized jobs; it is supported only as a legacy fallback and may drift. Without per-scene audio, render a silent preview unless a legacy full-track file exists.
+Không được cài đặt, khởi động hoặc sửa đổi ứng dụng VieNeu. Việc tạo TTS là một bước riêng biệt và phải được yêu cầu rõ ràng. Để có video hoàn chỉnh đồng bộ giọng nói, khi lời dẫn trong storyboard đã chốt và người dùng đã khởi động dịch vụ VieNeu cục bộ, hãy chạy `node scripts/generate-voiceover.mjs <slug>`. Lệnh này tạo một đoạn WAV cho mỗi scene từ `scene.narration`, đo thời lượng thực tế của từng đoạn và lưu `audioPath` / `audioDurationSec` vào storyboard. Sau đó chạy `node scripts/render-video.mjs <slug>`. Không được dùng một file `voiceover.wav` duy nhất cho các job đồng bộ mới; nó chỉ được hỗ trợ như phương án dự phòng cũ (legacy) và có thể bị lệch. Nếu không có audio theo từng scene, hãy render bản preview không tiếng, trừ khi đã có file full-track kiểu cũ.
 
-## Thumbnail production
+## Sản xuất thumbnail
 
-- A separate `/explainer-thumbnail <job-slug> [youtube|shorts]` skill creates social publishing thumbnails from an existing video job.
-- Do not auto-generate thumbnails during normal video rendering; run the thumbnail skill only when requested.
-- Use `config/thumbnail-profile.json` and the thumbnail skill's research/design references.
+- Một skill riêng `/explainer-thumbnail <job-slug> [youtube|shorts]` tạo thumbnail để xuất bản lên mạng xã hội từ một job video hiện có.
+- Không được tự động tạo thumbnail trong quá trình render video thông thường; chỉ chạy skill thumbnail khi được yêu cầu.
+- Dùng `config/thumbnail-profile.json` và các tài liệu tham khảo nghiên cứu/thiết kế của skill thumbnail.

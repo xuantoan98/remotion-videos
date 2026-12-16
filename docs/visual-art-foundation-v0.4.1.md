@@ -1,32 +1,32 @@
-# v0.4.1 Visual Art Foundation — Change Notes
+# v0.4.1 Visual Art Foundation — Ghi chú thay đổi
 
-## What changed
+## Những gì đã thay đổi
 
-- New skill: `.claude/skills/explainer-visual-art/SKILL.md`.
-- New references: asset production workflow and visual QA checklist.
-- New templates: asset brief and visual review.
-- New reference-board workspace under `assets/reference-board/`.
-- Updated `docs/style-bible.md` to Premium Editorial Cutout + Hand-drawn.
-- Updated `config/channel-profile.json` identity/asset metadata while preserving the current engine palette tokens.
-- Updated `CLAUDE.md` and `explainer-video/SKILL.md` to delegate asset direction/production/QA.
-- Updated workflow and quality gates.
-- Updated job template with visual planning/brief/review documents.
-- Expanded asset manifest metadata fields.
+- Skill mới: `.claude/skills/explainer-visual-art/SKILL.md`.
+- Tài liệu tham chiếu mới: quy trình sản xuất asset và checklist QA hình ảnh.
+- Template mới: asset brief và visual review.
+- Không gian làm việc reference board mới tại `assets/reference-board/`.
+- Cập nhật `docs/style-bible.md` sang Premium Editorial Cutout + Hand-drawn.
+- Cập nhật metadata nhận diện/asset trong `config/channel-profile.json` trong khi vẫn giữ nguyên các palette token hiện tại của engine.
+- Cập nhật `CLAUDE.md` và `explainer-video/SKILL.md` để ủy thác việc định hướng/sản xuất/QA asset.
+- Cập nhật workflow và quality gates.
+- Cập nhật template job với các tài liệu lập kế hoạch/brief/review hình ảnh.
+- Mở rộng các trường metadata của asset manifest.
 
-## What was deliberately not changed
+## Những gì cố ý không thay đổi
 
-- `engine/src/`, runtime `src/`, `scripts/`, `templates/storyboard.schema.json` and `config/template-registry.json` are unchanged.
-- VieNeu source, TTS adapter, TTS config and TTS scripts are unchanged.
-- No image provider/API has been wired in. The skill uses only providers/tools available in the execution environment and reports missing capability rather than pretending to create assets.
-- The reference board is a scaffold; 12–20 reference images still need to be selected and approved by the project owner.
+- `engine/src/`, runtime `src/`, `scripts/`, `templates/storyboard.schema.json` và `config/template-registry.json` không thay đổi.
+- Source VieNeu, TTS adapter, cấu hình TTS và các script TTS không thay đổi.
+- Chưa kết nối nhà cung cấp/API tạo ảnh nào. Skill chỉ dùng các nhà cung cấp/công cụ có sẵn trong môi trường thực thi và báo cáo khi thiếu khả năng thay vì giả vờ đã tạo asset.
+- Reference board mới chỉ là khung sườn (scaffold); vẫn cần chủ sở hữu dự án chọn và phê duyệt 12–20 ảnh tham chiếu.
 
-## How to use
+## Cách sử dụng
 
-1. Unzip this kit into the current project (backup first).
-2. Open Claude Code at the project root.
-3. Ask Claude to read `CLAUDE.md` and `.claude/skills/explainer-visual-art/SKILL.md`.
-4. Curate and approve the Reference Board before treating it as the final visual benchmark.
-5. Create a job; fill `visual/scene-visual-plan.md` and `visual/asset-briefs.md` before creating assets.
-6. Review assets and mark approved in the manifest before rendering.
+1. Giải nén kit này vào dự án hiện tại (sao lưu trước).
+2. Mở Claude Code tại thư mục gốc dự án.
+3. Yêu cầu Claude đọc `CLAUDE.md` và `.claude/skills/explainer-visual-art/SKILL.md`.
+4. Tuyển chọn và phê duyệt Reference Board trước khi coi nó là chuẩn hình ảnh cuối cùng.
+5. Tạo một job; điền `visual/scene-visual-plan.md` và `visual/asset-briefs.md` trước khi tạo asset.
+6. Review asset và đánh dấu approved trong manifest trước khi render.
 
-This is a documentation/skill/workflow update. It does not by itself improve existing artwork or change the rendered engine; it changes how Claude plans, creates and reviews assets.
+Đây là bản cập nhật tài liệu/skill/workflow. Bản thân nó không cải thiện artwork hiện có hay thay đổi engine render; nó thay đổi cách Claude lên kế hoạch, tạo và review asset.

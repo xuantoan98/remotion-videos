@@ -1,76 +1,76 @@
 ---
 name: explainer-thumbnail
-description: Create high-clarity, high-curiosity thumbnails for an existing explainer video. Uses the project's premium editorial cutout and hand-drawn identity.
+description: Tạo thumbnail rõ ràng, gây tò mò cao cho một video explainer đã có. Dùng bản sắc premium editorial cutout và vẽ tay (hand-drawn) của dự án.
 argument-hint: "<job-slug> [youtube|shorts|social]"
 ---
 
 # Explainer Thumbnail
 
-Create thumbnail artwork for an existing video job. Keep the workflow short and finish in one run.
+Tạo artwork thumbnail cho một video job đã có. Giữ quy trình ngắn gọn và hoàn thành trong một lượt chạy.
 
-## Input
+## Đầu vào
 
-`$ARGUMENTS` = an existing job slug/path and optional platform.
+`$ARGUMENTS` = slug/đường dẫn của một job đã có và nền tảng (platform) tùy chọn.
 
-Examples:
+Ví dụ:
 - `/explainer-thumbnail vi-sao-gia-vang-tang`
 - `/explainer-thumbnail thue-my-anh-huong-viet-nam youtube`
 - `/explainer-thumbnail vi-sao-gia-vang-tang shorts`
 
-If no platform is provided, use `youtube` (long-form 16:9). Do not ask for details that can be read from the job.
+Nếu không có nền tảng, dùng `youtube` (video dài 16:9). Không được hỏi những chi tiết có thể đọc được từ job.
 
-## Read only what is needed
+## Chỉ đọc những gì cần thiết
 
-Read:
+Đọc:
 1. `CLAUDE.md`
 2. `config/thumbnail-profile.json`
 3. `docs/style-bible.md`
-4. This skill's `references/thumbnail-research.md` and `references/thumbnail-design-rules.md`
-5. The selected job's `01-brief.md`, final title if present, `script/voiceover.txt`, `storyboard/video.json`, and `research/source-ledger.csv` if present.
+4. `references/thumbnail-research.md` và `references/thumbnail-design-rules.md` của skill này
+5. `01-brief.md` của job được chọn, tiêu đề cuối cùng nếu có, `script/voiceover.txt`, `storyboard/video.json`, và `research/source-ledger.csv` nếu có.
 
-Do not read the entire project or regenerate the video.
+Không được đọc toàn bộ dự án hoặc tạo lại video.
 
-## One-pass workflow
+## Quy trình một lượt
 
-1. Resolve the job. If the slug is slightly different, find the closest matching job folder. If no completed/usable job exists, stop and state exactly which input is missing.
-2. Identify the video's single strongest promise: surprising fact, conflict, consequence, scale, or unanswered question. Do not make a claim the video does not support.
-3. Produce three genuinely different concepts, not minor colour variations:
-   - **A — Subject / Stakes:** recognizable real subject or main object + consequence.
-   - **B — Scale / Contrast:** one striking number, size difference, before/after or opposing forces.
-   - **C — Map / Evidence / Metaphor:** map, object, visual metaphor or evidence that explains the issue at a glance.
-4. For each concept define: one-sentence idea, hero subject, up to two supporting elements, 2–5 word overlay (or no text), palette, composition, factual source requirements and why it fits the video.
-5. Select the strongest concept for the primary thumbnail. Keep the other two as alternates when an image provider is available.
-6. Create the artwork. Prefer real, rights-cleared documentary images for actual people/events/places; use generated editorial illustration for abstract concepts; use original SVG/vector for maps, arrows and simple diagrams. Never fabricate documentary photography, logos, quotes, figures, flags or evidence.
-7. Do not ask an image model to render important text. Generate/obtain the visual artwork first, then add typography as a separate editable layer using SVG/HTML or a graphics tool. Check Vietnamese diacritics manually.
-8. Use the project's visual identity, but simplify it for thumbnail scale: one focal point, clear silhouette, strong value contrast, restrained hand-drawn marks and no slide/card layout.
-9. Export the platform size from `config/thumbnail-profile.json`. Make a small-size preview and check legibility at mobile scale.
-10. Save the files and a short review report. Do not claim that an image was generated if the image provider is unavailable. In that case, save the concept/asset brief and exact prompts, and clearly mark image rendering as blocked.
+1. Xác định job. Nếu slug hơi khác, tìm thư mục job khớp gần nhất. Nếu không có job nào đã hoàn thành/dùng được, hãy dừng lại và nêu chính xác đầu vào nào đang thiếu.
+2. Xác định lời hứa mạnh nhất duy nhất của video: sự thật gây bất ngờ, xung đột, hệ quả, quy mô, hoặc câu hỏi chưa có lời giải. Không được đưa ra nhận định mà video không hỗ trợ.
+3. Tạo ba concept thực sự khác nhau, không phải các biến thể màu nhỏ:
+   - **A — Subject / Stakes (Đối tượng / Hệ lụy):** đối tượng thật dễ nhận diện hoặc vật thể chính + hệ quả.
+   - **B — Scale / Contrast (Quy mô / Tương phản):** một con số ấn tượng, chênh lệch kích thước, trước/sau hoặc các lực đối lập.
+   - **C — Map / Evidence / Metaphor (Bản đồ / Bằng chứng / Ẩn dụ):** bản đồ, vật thể, ẩn dụ hình ảnh hoặc bằng chứng giải thích vấn đề chỉ trong một cái nhìn.
+4. Với mỗi concept, xác định: ý tưởng một câu, đối tượng hero, tối đa hai yếu tố phụ trợ, chữ overlay 2–5 từ (hoặc không có chữ), bảng màu, bố cục, yêu cầu về nguồn thực tế và lý do nó phù hợp với video.
+5. Chọn concept mạnh nhất cho thumbnail chính. Giữ hai concept còn lại làm phương án thay thế khi có provider ảnh khả dụng.
+6. Tạo artwork. Ưu tiên ảnh tư liệu thật, đã được xác nhận quyền sử dụng cho người/sự kiện/địa điểm có thật; dùng minh họa editorial được tạo ra cho khái niệm trừu tượng; dùng SVG/vector tự tạo cho bản đồ, mũi tên và sơ đồ đơn giản. Tuyệt đối không làm giả ảnh tư liệu, logo, trích dẫn, số liệu, lá cờ hoặc bằng chứng.
+7. Không được yêu cầu mô hình tạo ảnh render chữ quan trọng. Tạo/lấy artwork hình ảnh trước, sau đó thêm typography thành một layer riêng có thể chỉnh sửa bằng SVG/HTML hoặc công cụ đồ họa. Kiểm tra dấu tiếng Việt thủ công.
+8. Dùng bản sắc hình ảnh của dự án, nhưng đơn giản hóa cho kích thước thumbnail: một điểm nhấn, silhouette rõ ràng, tương phản sáng tối mạnh, nét vẽ tay tiết chế và không dùng bố cục slide/card.
+9. Xuất kích thước theo nền tảng từ `config/thumbnail-profile.json`. Tạo một bản preview cỡ nhỏ và kiểm tra độ dễ đọc ở kích thước di động.
+10. Lưu các file và một báo cáo review ngắn. Không được khẳng định một ảnh đã được tạo nếu provider ảnh không khả dụng. Trong trường hợp đó, lưu concept/asset brief và các prompt chính xác, đồng thời đánh dấu rõ ràng việc render ảnh đang bị chặn.
 
-## Output
+## Đầu ra
 
-Save under `jobs/<slug>/thumbnail/`:
-- `thumbnail-brief.md` — the promise and design constraints.
-- `concepts.md` — concepts A/B/C and selected direction.
-- `thumbnail-a.png`, `thumbnail-b.png`, `thumbnail-c.png` — when all variants can be rendered.
-- `thumbnail-final.png` — selected master, when rendered.
-- `thumbnail-final.jpg` — compressed upload copy, when rendered.
-- `thumbnail-preview-small.jpg` — small-size readability preview.
-- `thumbnail-review.md` — factual, composition and technical QA.
-- `thumbnail-metadata.json` — platform, dimensions, text, source/provider and output paths.
+Lưu trong `jobs/<slug>/thumbnail/`:
+- `thumbnail-brief.md` — lời hứa và các ràng buộc thiết kế.
+- `concepts.md` — các concept A/B/C và hướng được chọn.
+- `thumbnail-a.png`, `thumbnail-b.png`, `thumbnail-c.png` — khi render được tất cả các biến thể.
+- `thumbnail-final.png` — bản master được chọn, khi đã render.
+- `thumbnail-final.jpg` — bản nén để tải lên, khi đã render.
+- `thumbnail-preview-small.jpg` — bản preview cỡ nhỏ để kiểm tra độ dễ đọc.
+- `thumbnail-review.md` — QA về tính thực tế, bố cục và kỹ thuật.
+- `thumbnail-metadata.json` — nền tảng, kích thước, chữ, nguồn/provider và đường dẫn đầu ra.
 
-If only one or two variants can be rendered, output only those real files and explain why. Never create empty or placeholder images and label them final.
+Nếu chỉ render được một hoặc hai biến thể, chỉ xuất những file thật đó và giải thích lý do. Tuyệt đối không tạo ảnh rỗng hoặc ảnh giữ chỗ rồi gắn nhãn là bản cuối.
 
-## Hard rules
+## Quy tắc cứng
 
-- Thumbnail and video title must complement each other; do not repeat the whole title.
-- One main visual idea. Usually one hero subject and no more than two supporting elements.
-- Overlay text target: 2–5 short words. No text is acceptable when the image communicates clearly.
-- Do not use fake surprise/fear expressions, misleading before/after, fabricated numbers or out-of-context faces.
-- Do not use tiny labels, paragraphs, multiple cards, dense charts or generic icon grids.
-- Do not copy another creator's exact thumbnail. Learn the visual principle and create an original composition.
-- Respect the project's documentary/illustration separation and record source/usage information.
-- Report what was actually created. A concept document is not a rendered thumbnail.
+- Thumbnail và tiêu đề video phải bổ trợ cho nhau; không được lặp lại toàn bộ tiêu đề.
+- Một ý tưởng hình ảnh chính. Thường là một đối tượng hero và không quá hai yếu tố phụ trợ.
+- Mục tiêu chữ overlay: 2–5 từ ngắn. Không có chữ cũng chấp nhận được khi hình ảnh truyền đạt rõ ràng.
+- Không được dùng biểu cảm ngạc nhiên/sợ hãi giả tạo, trước/sau gây hiểu lầm, số liệu bịa đặt hoặc khuôn mặt bị đặt ngoài ngữ cảnh.
+- Không được dùng nhãn quá nhỏ, đoạn văn, nhiều card, biểu đồ dày đặc hoặc lưới icon chung chung.
+- Không được sao chép chính xác thumbnail của creator khác. Học nguyên tắc hình ảnh và tạo một bố cục nguyên bản.
+- Tôn trọng sự phân tách giữa ảnh tư liệu/minh họa của dự án và ghi lại thông tin nguồn/cách sử dụng.
+- Báo cáo những gì thực sự đã được tạo. Một tài liệu concept không phải là một thumbnail đã render.
 
-## Final report
+## Báo cáo cuối cùng
 
-Keep the final response short: selected concept, available variants, actual file paths, platform dimensions, and any blocker. Do not claim performance or predict virality.
+Giữ câu trả lời cuối cùng ngắn gọn: concept được chọn, các biến thể có sẵn, đường dẫn file thực tế, kích thước theo nền tảng và mọi trở ngại. Không được khẳng định về hiệu quả hoặc dự đoán khả năng viral.

@@ -1,35 +1,35 @@
-# Changelog
+# Nhật ký thay đổi
 
-## v0.5.1 — Simplified One-Pass Production
+## v0.5.1 — Sản xuất một lượt được đơn giản hóa
 
-- Reduced the user input to topic + optional visual style.
-- Changed `explainer-video` to run research, script, visual assets, validation and render in one pass.
-- Removed the requirement for separate user prompts for Visual Art plan/produce/review.
-- Changed the default asset gate: missing/unsafe files and explicitly prohibited assets block; incomplete metadata and pending review are warnings for preview.
-- Added optional strict asset audit (`validate-assets --strict` / `render-video --strict-assets`).
-- Made silent visual rendering the default when no voiceover file is present; TTS is unchanged.
-- Enforced: never add an image path to the storyboard before the actual file exists.
-- Reduced pilot instructions to three scenes and three commands.
+- Rút gọn đầu vào của người dùng thành chủ đề + phong cách hình ảnh tùy chọn.
+- Thay đổi `explainer-video` để chạy nghiên cứu, kịch bản, asset hình ảnh, kiểm tra (validation) và render trong một lượt.
+- Loại bỏ yêu cầu phải có prompt riêng từ người dùng cho các bước plan/produce/review của Visual Art.
+- Thay đổi cổng kiểm tra asset mặc định: file bị thiếu/không an toàn và asset bị cấm rõ ràng sẽ bị chặn; metadata chưa đầy đủ và review đang chờ chỉ là cảnh báo đối với preview.
+- Thêm kiểm định asset nghiêm ngặt tùy chọn (`validate-assets --strict` / `render-video --strict-assets`).
+- Đặt render hình ảnh không tiếng làm mặc định khi không có file voiceover; TTS không thay đổi.
+- Bắt buộc: tuyệt đối không thêm đường dẫn ảnh vào storyboard trước khi file thực tế tồn tại.
+- Rút gọn hướng dẫn thử nghiệm (pilot) còn ba scene và ba lệnh.
 
 ## v0.5.0
 
-- Added Visual Art production skill, prompt playbook, asset manifest gate and visual pilot test.
-- Integrated visual planning, production and review with the video skill.
+- Thêm skill sản xuất Visual Art, prompt playbook, cổng kiểm tra asset manifest và bài thử nghiệm hình ảnh (visual pilot test).
+- Tích hợp việc lập kế hoạch, sản xuất và review hình ảnh với skill video.
 
 
-## v0.5.2 — Explainer Thumbnail Skill
+## v0.5.2 — Skill Explainer Thumbnail
 
-- Added the optional `explainer-thumbnail` skill for video publishing artwork.
-- Added research benchmarks from economics, geopolitics and documentary explainer channels.
-- Added three concept routes, thumbnail design rules, brief/review templates and platform export profile.
-- Added optional project instructions; normal video rendering does not auto-create thumbnails.
-- TTS and Remotion Core Engine remain unchanged.
+- Thêm skill tùy chọn `explainer-thumbnail` để tạo hình ảnh xuất bản video.
+- Thêm các benchmark nghiên cứu từ các kênh explainer về kinh tế, địa chính trị và tài liệu.
+- Thêm ba hướng concept, quy tắc thiết kế thumbnail, template brief/review và profile xuất theo nền tảng.
+- Thêm hướng dẫn dự án tùy chọn; render video thông thường không tự động tạo thumbnail.
+- TTS và Remotion Core Engine giữ nguyên.
 
-## 0.5.3 — Scene-synced narration
+## 0.5.3 — Lời dẫn đồng bộ theo scene
 
-- Changed VieNeu orchestration from one full-length voiceover request to one WAV segment per storyboard scene.
-- Store measured `audioDurationSec` and `audioPath` on each scene.
-- Remotion derives scene duration from the measured audio segment, inserts a short 0.1-second inter-scene pause, and scales layer timing to the actual segment duration.
-- Added resumable generation using narration/config hashes and a scene-audio manifest.
-- Kept legacy single-track voiceover support with an explicit drift warning.
-- Kept the VieNeu Python source and thumbnail skill unchanged.
+- Thay đổi cách điều phối VieNeu từ một yêu cầu voiceover dài toàn bộ thành một đoạn WAV cho mỗi scene của storyboard.
+- Lưu `audioDurationSec` và `audioPath` đo được trên từng scene.
+- Remotion tính thời lượng scene từ đoạn audio đã đo, chèn một khoảng nghỉ ngắn 0.1 giây giữa các scene, và co giãn thời gian của layer theo thời lượng thực tế của đoạn.
+- Thêm khả năng tạo tiếp (resumable) bằng hash của narration/config và một scene-audio manifest.
+- Giữ hỗ trợ voiceover một track kiểu cũ (legacy) kèm cảnh báo lệch (drift) rõ ràng.
+- Giữ nguyên mã nguồn Python VieNeu và skill thumbnail.
