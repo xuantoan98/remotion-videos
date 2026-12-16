@@ -1,28 +1,28 @@
-# Start Here
+# Bắt đầu tại đây
 
-Open Claude Code in the project root and send one request:
+Mở Claude Code tại thư mục gốc của dự án và gửi một yêu cầu duy nhất:
 
 ```text
 /explainer-video <CHỦ ĐỀ> | <PHONG CÁCH>
 ```
 
-Example:
+Ví dụ:
 
 ```text
 /explainer-video Vì sao giá vàng tăng? | Premium Editorial Cutout + Hand-drawn
 ```
 
-If style is omitted, Claude uses the channel default. Claude should create the job, research, write the narration, build the storyboard, create/source real assets, validate and render in one run. You should not need separate prompts for plan, produce, review or render.
+Nếu không chỉ định phong cách, Claude dùng phong cách mặc định của kênh. Claude cần tạo job, nghiên cứu, viết lời dẫn, dựng storyboard, tạo/tìm nguồn asset thực, kiểm tra (validate) và render trong một lần chạy. Bạn không cần các prompt riêng cho plan, produce, review hay render.
 
-TTS is not started automatically. For synchronized narration, start the VieNeu service and run `node scripts/generate-voiceover.mjs <slug>` after the storyboard is final; this creates one WAV per scene. Otherwise render a silent preview.
+TTS không được khởi động tự động. Để có lời dẫn đồng bộ, hãy khởi động dịch vụ VieNeu và chạy `node scripts/generate-voiceover.mjs <slug>` sau khi storyboard đã chốt; lệnh này tạo một file WAV cho mỗi scene. Nếu không, hãy render một bản preview không tiếng.
 
 
-## Create a publishing thumbnail
+## Tạo thumbnail để xuất bản
 
-After a video job is ready, run:
+Sau khi một job video đã sẵn sàng, chạy:
 
 ```text
 /explainer-thumbnail <job-slug> youtube
 ```
 
-Use `shorts` for a vertical 9:16 cover. The skill creates three distinct concepts and renders actual files only when an image provider is available.
+Dùng `shorts` cho ảnh bìa dọc 9:16. Skill tạo ba concept khác biệt và chỉ render file thực tế khi có sẵn một image provider.

@@ -1,57 +1,57 @@
-# Scene Library — Editorial Content Templates + Visual Recipes
+# Scene Library — Content Template Editorial + Visual Recipe
 
-`config/template-registry.json` is the source of truth. The system deliberately separates **what the scene explains** from **how the scene is visually composed and animated**.
+`config/template-registry.json` là nguồn dữ liệu chuẩn (source of truth). Hệ thống chủ ý tách biệt **scene giải thích điều gì** với **scene được bố cục và tạo animation bằng hình ảnh như thế nào**.
 
-## 1. Content templates
+## 1. Content template
 
-A content template labels the editorial purpose. It does not render a fixed slide layout.
+Một content template gắn nhãn mục đích biên tập. Nó không render một bố cục slide cố định.
 
-| Template ID | Use it for | Typical visual treatment |
+| Template ID | Dùng cho | Cách xử lý hình ảnh điển hình |
 |---|---|---|
-| `hook` | Central question, contradiction or consequence | A cutout subject, short handwritten question and a drawn emphasis mark |
-| `chapter` | Introduce a new part of the story | A symbol/object is drawn or revealed; chapter label appears as a brief annotation |
-| `photo-callout` | Explain a person, institution, object or event | Cutout photo plus hand-drawn circle, arrow and one or two notes |
-| `timeline` | Chronology | A line is drawn; date and event layers appear in sequence |
-| `stat` | One verified number | Count-up number, drawn underline/circle, then unit and source context |
-| `comparison` | Two cases, periods or outcomes | Independent visual subjects enter one after another; a hand-drawn divider or marks connect them |
-| `cause-effect` | A mechanism or causal chain | Objects and nodes are built in order and connected by drawn arrows |
-| `quote` | A short sourced statement | Short handwritten phrase or progressive text reveal with a cutout portrait/document if useful |
-| `recap` | Consolidate important ideas | Three or four visual symbols/objects are revealed sequentially, each with a short label |
-| `outro` | Answer the central question and close | One final visual metaphor, takeaway phrase and restrained channel sign-off |
+| `hook` | Câu hỏi trọng tâm, mâu thuẫn hoặc hệ quả | Một chủ thể cutout, câu hỏi viết tay ngắn và một dấu nhấn mạnh được vẽ |
+| `chapter` | Giới thiệu một phần mới của câu chuyện | Một biểu tượng/đối tượng được vẽ hoặc hiện ra; nhãn chương xuất hiện dưới dạng chú thích ngắn |
+| `photo-callout` | Giải thích một người, tổ chức, đồ vật hoặc sự kiện | Ảnh cutout cùng vòng tròn, mũi tên vẽ tay và một hoặc hai ghi chú |
+| `timeline` | Trình tự thời gian | Một đường được vẽ; các layer ngày tháng và sự kiện xuất hiện theo thứ tự |
+| `stat` | Một con số đã được xác minh | Số đếm tăng dần, gạch chân/vòng tròn được vẽ, sau đó là đơn vị và bối cảnh nguồn |
+| `comparison` | Hai trường hợp, giai đoạn hoặc kết quả | Các chủ thể hình ảnh độc lập lần lượt xuất hiện; một đường phân cách hoặc các dấu vẽ tay kết nối chúng |
+| `cause-effect` | Một cơ chế hoặc chuỗi nhân quả | Các đối tượng và nút được dựng theo thứ tự và nối với nhau bằng mũi tên được vẽ |
+| `quote` | Một phát ngôn ngắn có nguồn | Cụm từ viết tay ngắn hoặc hiện chữ dần dần, kèm ảnh chân dung/tài liệu cutout nếu hữu ích |
+| `recap` | Tổng hợp các ý quan trọng | Ba hoặc bốn biểu tượng/đối tượng hình ảnh lần lượt hiện ra, mỗi cái có một nhãn ngắn |
+| `outro` | Trả lời câu hỏi trọng tâm và kết thúc | Một ẩn dụ hình ảnh cuối cùng, câu đúc kết và lời chào kết kênh tiết chế |
 
-## 2. Visual recipes
+## 2. Visual recipe
 
-A recipe guides layer selection and sequence. It is not a new JSX component and does not grant permission to invent a new style.
+Một recipe định hướng việc chọn layer và trình tự. Nó không phải là một JSX component mới và không cho phép tự tạo ra style mới.
 
-| Visual recipe | What the viewer sees | Core actions |
+| Visual recipe | Người xem thấy gì | Action cốt lõi |
 |---|---|---|
-| `whiteboard-draw` | Diagram, symbol or concept drawn on the clean editorial canvas | `draw-on`, `handwrite`, `pop-in` |
-| `handwrite` | Short annotation revealed as if written by hand | `handwrite`, `draw-on` |
-| `cutout-reveal` | Transparent cutout photo/illustration enters without a card | `pop-in`, `slide-in`, `draw-on` |
-| `collage-build` | Several independent assets build a visual collage | `pop-in`, `slide-in`, `draw-on`, `handwrite` |
-| `timeline-draw` | Timeline path followed by date/event reveals | `draw-on`, `handwrite`, `pop-in` |
-| `map-draw` | Map, route and highlighted region build progressively | `draw-on`, `wipe-reveal`, `pop-in` |
-| `process-build` | A mechanism is assembled with objects, arrows and notes | `draw-on`, `pop-in`, `handwrite` |
-| `comparison-build` | Two subjects enter and are contrasted through visual marks | `slide-in`, `draw-on`, `handwrite`, `pop-in` |
-| `animated-stat` | A verified number counts up and receives drawn emphasis | `counter`, `draw-on`, `handwrite`, `pop-in` |
-| `character-action` | A cutout character/object makes a simple expressive movement | `pop-in`, `float`, `pulse`, `slide-in` |
+| `whiteboard-draw` | Sơ đồ, biểu tượng hoặc khái niệm được vẽ trên canvas editorial sạch | `draw-on`, `handwrite`, `pop-in` |
+| `handwrite` | Chú thích ngắn hiện ra như được viết tay | `handwrite`, `draw-on` |
+| `cutout-reveal` | Ảnh/minh họa cutout nền trong suốt xuất hiện mà không có card | `pop-in`, `slide-in`, `draw-on` |
+| `collage-build` | Nhiều asset độc lập dựng nên một collage hình ảnh | `pop-in`, `slide-in`, `draw-on`, `handwrite` |
+| `timeline-draw` | Đường timeline, sau đó hiện dần ngày tháng/sự kiện | `draw-on`, `handwrite`, `pop-in` |
+| `map-draw` | Bản đồ, lộ trình và vùng được làm nổi bật dựng dần dần | `draw-on`, `wipe-reveal`, `pop-in` |
+| `process-build` | Một cơ chế được lắp ghép bằng đối tượng, mũi tên và ghi chú | `draw-on`, `pop-in`, `handwrite` |
+| `comparison-build` | Hai chủ thể xuất hiện và được đối chiếu qua các dấu hình ảnh | `slide-in`, `draw-on`, `handwrite`, `pop-in` |
+| `animated-stat` | Một con số đã xác minh đếm tăng dần và được nhấn mạnh bằng nét vẽ | `counter`, `draw-on`, `handwrite`, `pop-in` |
+| `character-action` | Một nhân vật/đối tượng cutout thực hiện một chuyển động biểu cảm đơn giản | `pop-in`, `float`, `pulse`, `slide-in` |
 
-## 3. Layer kinds
+## 3. Loại layer
 
-- `image`: local transparent PNG/WebP or SVG cutout. Has its own timing, fit and entrance action.
-- `text`: short copy using a registered `styleToken` and palette token. `handwrite` is reserved for the handwritten style token.
-- `path`: SVG-like polyline described by local points. `draw-on` progressively reveals the stroke and moves the pencil-hand along it.
-- `shape`: a reusable circle, ellipse, rectangle or line. Use `draw-on` for annotation marks, not for decorative boxes around all content.
+- `image`: cutout PNG/WebP nền trong suốt hoặc SVG cục bộ. Có thời gian, cách căn khớp (fit) và action xuất hiện riêng.
+- `text`: chữ ngắn dùng một `styleToken` đã đăng ký và một palette token. `handwrite` chỉ dành cho style token chữ viết tay.
+- `path`: đường gấp khúc dạng SVG được mô tả bằng các điểm cục bộ. `draw-on` hiện dần nét vẽ và di chuyển bàn tay cầm bút chì dọc theo nó.
+- `shape`: hình tròn, elip, hình chữ nhật hoặc đường thẳng có thể tái sử dụng. Dùng `draw-on` cho các dấu chú thích, không dùng cho các khung trang trí bao quanh mọi nội dung.
 
-Each layer declares `x`, `y`, `width`, `height`, `startSec`, `durationSec`, `zIndex` and an approved action. Coordinates use the fixed 1920×1080 canvas. Layer time is relative to the beginning of its scene.
+Mỗi layer khai báo `x`, `y`, `width`, `height`, `startSec`, `durationSec`, `zIndex` và một action đã được phê duyệt. Tọa độ dùng canvas cố định 1920×1080. Thời gian của layer tính tương đối từ lúc bắt đầu scene của nó.
 
-## 4. Composition rules
+## 4. Quy tắc bố cục
 
-1. Use approximately 3–8 purposeful layers for a typical scene; never exceed 25.
-2. Stagger layers according to narration. Do not make every layer start at zero.
-3. Prefer transparent cutouts without borders, cards or background panels.
-4. Draw relationships with paths: arrows, routes, timelines, circles and underlines.
-5. Keep on-screen copy short; the voiceover explains details.
-6. For scenes longer than five seconds, aim for at least two independently timed moving layers.
-7. A fade-in alone is not meaningful editorial motion. Every scene must contain at least one meaningful action such as draw-on, handwrite, pop-in, slide-in, scale-in, wipe-reveal, float, pulse or counter.
-8. Keep the visual recipe consistent with the purpose, but vary the assets and spatial arrangement to tell the story. Do not recreate the same slide layout over and over.
+1. Dùng khoảng 3–8 layer có mục đích cho một scene điển hình; tuyệt đối không vượt quá 25.
+2. Xếp so le các layer theo lời thuyết minh. Không được để mọi layer bắt đầu tại 0.
+3. Ưu tiên cutout nền trong suốt không có viền, card hoặc tấm nền.
+4. Vẽ các mối quan hệ bằng path: mũi tên, lộ trình, timeline, vòng tròn và gạch chân.
+5. Giữ chữ trên màn hình ngắn gọn; voiceover giải thích chi tiết.
+6. Với scene dài hơn năm giây, hướng tới ít nhất hai layer chuyển động được định thời độc lập.
+7. Chỉ fade-in thì không phải là chuyển động editorial có ý nghĩa. Mọi scene phải có ít nhất một action có ý nghĩa như draw-on, handwrite, pop-in, slide-in, scale-in, wipe-reveal, float, pulse hoặc counter.
+8. Giữ visual recipe nhất quán với mục đích, nhưng thay đổi asset và cách sắp xếp không gian để kể câu chuyện. Không được lặp đi lặp lại cùng một bố cục slide.

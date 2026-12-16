@@ -1,58 +1,58 @@
-# Thumbnail Design Rules
+# Quy tắc thiết kế Thumbnail
 
-## Core formula
+## Công thức cốt lõi
 
-**One promise + one hero visual + one tension/contrast + minimal text.**
+**Một lời hứa + một hero visual + một điểm căng thẳng/tương phản + chữ tối thiểu.**
 
-The thumbnail is a cover composition, not a screenshot of the video and not a miniature infographic.
+Thumbnail là một bố cục ảnh bìa, không phải ảnh chụp màn hình từ video và cũng không phải một infographic thu nhỏ.
 
-## Composition
+## Bố cục
 
-- Pick one hero subject: person, product, place, object, map or visual metaphor.
-- Add no more than two supporting elements unless the story genuinely requires a comparison.
-- Establish foreground/background separation and a clean silhouette.
-- Keep empty space for text; avoid putting text over a busy face or important evidence.
-- Use an asymmetrical composition when it improves motion/attention, but preserve clear hierarchy.
-- Design at full size, then inspect at 10–15% scale / approximately 320px wide.
+- Chọn một đối tượng hero: người, sản phẩm, địa điểm, vật thể, bản đồ hoặc ẩn dụ hình ảnh.
+- Thêm không quá hai yếu tố phụ trợ, trừ khi câu chuyện thật sự đòi hỏi một phép so sánh.
+- Tạo sự tách biệt giữa tiền cảnh/hậu cảnh và một silhouette sạch sẽ.
+- Chừa khoảng trống cho chữ; tránh đặt chữ đè lên khuôn mặt rối mắt hoặc bằng chứng quan trọng.
+- Dùng bố cục bất đối xứng khi nó tăng cảm giác chuyển động/thu hút sự chú ý, nhưng vẫn giữ thứ bậc rõ ràng.
+- Thiết kế ở kích thước đầy đủ, sau đó kiểm tra ở tỉ lệ 10–15% / chiều rộng khoảng 320px.
 
-## Text
+## Chữ
 
-- Aim for 2–5 words in Vietnamese or English; fewer is often stronger.
-- Text should add a hook, not repeat the video title.
-- Prefer one short claim, question or contrast.
-- Never render final Vietnamese words inside an image-generation prompt. Add typography afterward with editable text/SVG.
-- Check Vietnamese accents, line breaks, contrast and mobile readability.
+- Nhắm tới 2–5 từ bằng tiếng Việt hoặc tiếng Anh; càng ít thường càng mạnh.
+- Chữ nên bổ sung một hook, không lặp lại tiêu đề video.
+- Ưu tiên một nhận định, câu hỏi hoặc sự tương phản ngắn.
+- Tuyệt đối không render chữ tiếng Việt cuối cùng bên trong một prompt tạo ảnh. Thêm typography sau đó bằng text/SVG có thể chỉnh sửa.
+- Kiểm tra dấu tiếng Việt, ngắt dòng, độ tương phản và độ dễ đọc trên di động.
 
-## Subject selection
+## Lựa chọn đối tượng
 
-- Use a recognizable real person only when factual and relevant to the story.
-- Do not invent a channel host/persona. If no presenter is established, use a relevant leader, worker, product, object or map.
-- Use genuine facial expressions; do not exaggerate emotions artificially.
-- Prefer a physical object/metaphor for abstract subjects.
+- Chỉ dùng một người thật dễ nhận diện khi điều đó đúng sự thật và liên quan đến câu chuyện.
+- Không được bịa ra một người dẫn/persona của kênh. Nếu chưa có người dẫn chương trình chính thức, dùng một nhà lãnh đạo, người lao động, sản phẩm, vật thể hoặc bản đồ liên quan.
+- Dùng biểu cảm khuôn mặt chân thực; không phóng đại cảm xúc một cách giả tạo.
+- Ưu tiên một vật thể/ẩn dụ vật lý cho các chủ đề trừu tượng.
 
-## Visual style
+## Phong cách hình ảnh
 
-- Maintain the project's Premium Editorial Cutout + Hand-drawn identity.
-- Thumbnail can be more dramatic and simplified than in-video scenes, but it must still feel part of the same channel.
-- Keep one dominant accent colour plus the established palette.
-- Use cutout edge, restrained shadow, hand-drawn arrow/circle/underline only when each helps explain the idea.
-- Never use generic icon grids, multiple cards, tiny charts, dense labels or random decoration.
+- Duy trì bản sắc Premium Editorial Cutout + Hand-drawn của dự án.
+- Thumbnail có thể kịch tính và đơn giản hơn các cảnh trong video, nhưng vẫn phải mang cảm giác thuộc cùng một kênh.
+- Giữ một màu nhấn chủ đạo cộng với bảng màu đã thiết lập.
+- Chỉ dùng viền cutout, đổ bóng tiết chế, mũi tên/vòng tròn/gạch chân vẽ tay khi mỗi yếu tố giúp giải thích ý tưởng.
+- Tuyệt đối không dùng lưới icon chung chung, nhiều card, biểu đồ nhỏ xíu, nhãn dày đặc hoặc trang trí tùy tiện.
 
-## Three concept routes
+## Ba hướng concept
 
-A. **Subject / Stakes:** person or hero object + visible consequence.
-B. **Scale / Contrast:** number, size difference, before/after or two opposing forces.
-C. **Map / Evidence / Metaphor:** map, route, one piece of evidence or one clear metaphor.
+A. **Subject / Stakes (Đối tượng / Hệ lụy):** người hoặc vật thể hero + hệ quả có thể nhìn thấy.
+B. **Scale / Contrast (Quy mô / Tương phản):** con số, chênh lệch kích thước, trước/sau hoặc hai lực đối lập.
+C. **Map / Evidence / Metaphor (Bản đồ / Bằng chứng / Ẩn dụ):** bản đồ, tuyến đường, một bằng chứng hoặc một ẩn dụ rõ ràng.
 
-The three routes must differ in their central idea, not merely colour or text.
+Ba hướng này phải khác nhau ở ý tưởng trung tâm, không chỉ đơn thuần ở màu sắc hoặc chữ.
 
-## Technical exports
+## Xuất file kỹ thuật
 
-- YouTube long-form: 3840 × 2160, 16:9, PNG/JPG.
-- YouTube Shorts cover: 2160 × 3840, 9:16 when requested.
-- For any other social platform, check its current upload/display specification before final export. Do not assume one crop works everywhere.
-- Keep important subjects and text away from edges and interface overlays.
+- YouTube video dài: 3840 × 2160, 16:9, PNG/JPG.
+- Ảnh bìa YouTube Shorts: 2160 × 3840, 9:16 khi được yêu cầu.
+- Với bất kỳ nền tảng mạng xã hội nào khác, hãy kiểm tra thông số tải lên/hiển thị hiện hành trước khi xuất bản cuối. Không được giả định một khung cắt dùng được ở mọi nơi.
+- Giữ các đối tượng và chữ quan trọng tránh xa mép ảnh và các lớp giao diện phủ lên.
 
 ## A/B testing
 
-If the channel/video is eligible, prepare up to three meaningfully different alternatives. YouTube's native Test & Compare chooses by watch-time share, not CTR alone. It supports up to three thumbnail/title variants for eligible long-form videos; Shorts are not eligible for this A/B test feature (check current YouTube eligibility before relying on it).
+Nếu kênh/video đủ điều kiện, hãy chuẩn bị tối đa ba phương án thay thế khác nhau một cách có ý nghĩa. Tính năng Test & Compare gốc của YouTube chọn theo tỉ lệ thời gian xem (watch-time share), không chỉ theo CTR. Tính năng này hỗ trợ tối đa ba biến thể thumbnail/tiêu đề cho video dài đủ điều kiện; Shorts không đủ điều kiện dùng tính năng A/B test này (hãy kiểm tra điều kiện hiện hành của YouTube trước khi dựa vào nó).

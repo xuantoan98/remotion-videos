@@ -1,133 +1,133 @@
 # Art Direction Bible — Premium Editorial Cutout + Hand-drawn
 
-## 1. Channel identity
+## 1. Nhận diện kênh
 
-**Identity:** Premium Editorial Cutout + Hand-drawn Explainer.
+**Nhận diện:** Premium Editorial Cutout + Hand-drawn Explainer.
 
-The visual language combines three asset families:
+Ngôn ngữ hình ảnh kết hợp ba nhóm asset:
 
-1. **Documentary cutouts:** real, attributable photographs of people, places, products, buildings, machines and events.
-2. **Editorial illustrations:** original 2D illustrations for abstract ideas, mechanisms, metaphors and non-documentary subjects.
-3. **Hand-drawn annotations:** arrows, circles, routes, underlines, labels and diagrams that connect the visual story.
+1. **Cutout tư liệu (documentary cutout):** ảnh chụp thật, có thể ghi nguồn, về con người, địa điểm, sản phẩm, công trình, máy móc và sự kiện.
+2. **Minh họa editorial (editorial illustration):** minh họa 2D nguyên bản cho các ý tưởng trừu tượng, cơ chế, ẩn dụ và các chủ thể không mang tính tư liệu.
+3. **Chú thích vẽ tay (hand-drawn annotation):** mũi tên, vòng tròn, lộ trình, gạch chân, nhãn và sơ đồ kết nối câu chuyện hình ảnh.
 
-The white canvas is a stage, not a slide. Scenes should feel like an editorial collage being assembled in front of the viewer. The result must be visually rich but clear, restrained and factually honest.
+Canvas trắng là một sân khấu, không phải một slide. Các scene nên tạo cảm giác như một collage editorial đang được lắp ghép ngay trước mắt người xem. Kết quả phải phong phú về hình ảnh nhưng rõ ràng, tiết chế và trung thực về sự kiện.
 
-## 2. Non-negotiable rules
+## 2. Các quy tắc bắt buộc
 
-- Do not create a complete slide, poster or infographic image for a scene.
-- Build scenes from separate, reusable assets and independently timed layers.
-- Use real photographs for real people, real events, locations and documentary evidence whenever suitable rights-cleared sources are available.
-- Use AI illustration for conceptual objects, metaphors and scenes that do not claim to document a real event.
-- Never present generated imagery as documentary photography.
-- Use SVG for maps, arrows, paths, routes, circles, underlines and diagrams that need clean scaling or draw-on animation.
-- Render all important text in Remotion; do not bake text, labels, dates or numbers into generated raster images.
-- One scene should communicate one dominant visual idea. Supporting elements must clarify that idea, not decorate it.
-- Maintain a consistent art direction across all scenes in one video and across the channel.
+- Không được tạo một ảnh slide, poster hay infographic hoàn chỉnh cho một scene.
+- Dựng scene từ các asset riêng biệt, có thể tái sử dụng và các layer được định thời độc lập.
+- Dùng ảnh chụp thật cho người thật, sự kiện thật, địa điểm và bằng chứng tư liệu bất cứ khi nào có nguồn phù hợp đã được xác nhận bản quyền.
+- Dùng minh họa AI cho các đối tượng mang tính khái niệm, ẩn dụ và những cảnh không tuyên bố là ghi lại một sự kiện có thật.
+- Tuyệt đối không trình bày hình ảnh do AI tạo như ảnh chụp tư liệu.
+- Dùng SVG cho bản đồ, mũi tên, path, lộ trình, vòng tròn, gạch chân và sơ đồ cần co giãn sắc nét hoặc cần animation draw-on.
+- Render mọi chữ quan trọng trong Remotion; không được đưa chữ, nhãn, ngày tháng hay con số vào thẳng ảnh raster được tạo.
+- Một scene nên truyền tải một ý tưởng hình ảnh chủ đạo. Các yếu tố hỗ trợ phải làm rõ ý tưởng đó, không phải để trang trí.
+- Duy trì định hướng nghệ thuật nhất quán giữa mọi scene trong một video và trên toàn kênh.
 
-## 3. Asset families and when to use them
+## 3. Các nhóm asset và khi nào sử dụng
 
-| Asset family | Use it for | Preferred source/output |
+| Nhóm asset | Dùng cho | Nguồn/đầu ra ưu tiên |
 |---|---|---|
-| Documentary photo/cutout | Real people, places, companies, products, events, industry and objects | Rights-cleared photograph; PNG/WebP with alpha when compositing |
-| Editorial illustration | Abstract ideas, economic mechanisms, concepts, simplified objects, visual metaphors | AI-generated or manually authored 2D illustration; transparent PNG/WebP or SVG |
-| Hand-drawn annotation | Relationships, emphasis, routes, sequence, cause/effect, highlights | Original SVG paths |
-| Data/map graphic | Verified data, geography, trade routes, comparisons and processes | Source-backed data + editable SVG/vector layers |
+| Ảnh/cutout tư liệu | Người thật, địa điểm, công ty, sản phẩm, sự kiện, ngành công nghiệp và đồ vật | Ảnh chụp đã xác nhận bản quyền; PNG/WebP có kênh alpha khi ghép (compositing) |
+| Minh họa editorial | Ý tưởng trừu tượng, cơ chế kinh tế, khái niệm, đối tượng đơn giản hóa, ẩn dụ hình ảnh | Minh họa 2D do AI tạo hoặc tự vẽ thủ công; PNG/WebP nền trong suốt hoặc SVG |
+| Chú thích vẽ tay | Mối quan hệ, nhấn mạnh, lộ trình, trình tự, nhân quả, điểm nổi bật | SVG path nguyên bản |
+| Đồ họa dữ liệu/bản đồ | Dữ liệu đã xác minh, địa lý, tuyến thương mại, so sánh và quy trình | Dữ liệu có nguồn + các layer SVG/vector có thể chỉnh sửa |
 
-Choose the most truthful medium for the subject. Do not use AI merely because an image is needed; first check whether a reusable approved asset or a suitable documentary source already exists.
+Chọn phương tiện trung thực nhất cho chủ thể. Không được dùng AI chỉ vì cần một tấm ảnh; trước hết hãy kiểm tra xem đã có asset đã phê duyệt có thể tái sử dụng hoặc nguồn tư liệu phù hợp hay chưa.
 
-## 4. Premium visual treatment
+## 4. Xử lý hình ảnh cao cấp (premium)
 
-### Documentary cutouts
-- Use a clear subject with a strong silhouette and enough resolution for 1080p composition.
-- Prefer natural photographic lighting and realistic proportions.
-- Remove the background cleanly; inspect hair, fingers, transparent edges, wheels, rigging and other fine details.
-- Do not distort faces, uniforms, flags, products, logos or recognizable real-world details.
-- Keep photographic subjects photographic. Do not mix a photoreal person with a toy-like 3D object unless the art direction explicitly calls for that contrast.
-- Use subtle shadow/edge treatment at composition time where supported; do not bake heavy shadows into the source asset.
+### Cutout tư liệu
+- Dùng chủ thể rõ ràng với hình bóng (silhouette) mạnh và đủ độ phân giải cho bố cục 1080p.
+- Ưu tiên ánh sáng nhiếp ảnh tự nhiên và tỉ lệ chân thực.
+- Tách nền sạch sẽ; kiểm tra kỹ tóc, ngón tay, cạnh trong suốt, bánh xe, dây buồm/dây chằng (rigging) và các chi tiết nhỏ khác.
+- Không được làm méo khuôn mặt, đồng phục, quốc kỳ, sản phẩm, logo hoặc các chi tiết thực tế dễ nhận biết.
+- Giữ chủ thể ảnh chụp ở dạng ảnh chụp. Không được trộn một người chân thực như ảnh với một vật thể 3D trông như đồ chơi, trừ khi định hướng nghệ thuật yêu cầu rõ ràng sự tương phản đó.
+- Dùng xử lý đổ bóng/viền nhẹ ở bước ghép bố cục khi được hỗ trợ; không được đưa bóng đổ đậm vào thẳng asset nguồn.
 
-### Editorial illustrations
-- Use premium 2D editorial illustration, not generic clip-art or basic icon packs.
-- Use clear silhouettes, considered proportions, purposeful poses and a consistent perspective within a scene.
-- Use restrained organic linework and subtle shading/texture. Avoid excessive gradients, glossy 3D, anime, chibi and childish cartoon styling.
-- Keep illustration detail appropriate to its on-screen size. Tiny ornamental detail that disappears at 1080p should not be generated.
-- Generate isolated subjects or small coherent groups on transparent/simple backgrounds whenever possible.
+### Minh họa editorial
+- Dùng minh họa editorial 2D cao cấp, không dùng clip-art chung chung hay các bộ icon cơ bản.
+- Dùng hình bóng rõ ràng, tỉ lệ có chủ đích, tư thế có mục đích và phối cảnh nhất quán trong một scene.
+- Dùng nét vẽ hữu cơ tiết chế và đổ bóng/chất liệu (texture) tinh tế. Tránh gradient quá mức, 3D bóng bẩy, anime, chibi và phong cách hoạt hình trẻ con.
+- Giữ mức độ chi tiết của minh họa phù hợp với kích thước hiển thị trên màn hình. Không nên tạo các chi tiết trang trí li ti sẽ biến mất ở 1080p.
+- Tạo các chủ thể riêng lẻ hoặc nhóm nhỏ thống nhất trên nền trong suốt/đơn giản bất cứ khi nào có thể.
 
-### Hand-drawn annotations
-- Use one consistent family of stroke shapes, end caps, line weight and imperfect-but-controlled curves.
-- Keep annotations purposeful: point, connect, circle, underline, reveal or explain.
-- Prefer SVG paths so the Remotion engine can animate them.
-- Avoid random doodles, decorative scribbles and inconsistent stock icon styles.
+### Chú thích vẽ tay
+- Dùng một họ nhất quán về hình dạng nét, đầu nét (end cap), độ dày nét và đường cong không hoàn hảo nhưng có kiểm soát.
+- Giữ chú thích có mục đích: chỉ vào, kết nối, khoanh tròn, gạch chân, làm hiện ra hoặc giải thích.
+- Ưu tiên SVG path để Remotion engine có thể tạo animation cho chúng.
+- Tránh nét vẽ nguệch ngoạc ngẫu nhiên, nét vẽ trang trí và các style icon stock không nhất quán.
 
-## 5. Composition and hierarchy
+## 5. Bố cục và thứ bậc
 
-Use an editorial collage rather than a standard slide layout.
+Dùng collage editorial thay vì bố cục slide tiêu chuẩn.
 
-- **Hero visual:** one primary subject or visual metaphor that carries the scene's meaning.
-- **Supporting visuals:** usually 1–4 elements such as a flag, object, map, product, label or secondary cutout.
-- **Annotations:** only the marks needed to explain a relationship or direct attention.
-- **Negative space:** leave breathing room around the hero and important text.
-- **Layering:** use controlled overlap and depth; do not overlap important faces, labels or data.
-- **Scale:** use meaningful size contrast to establish hierarchy, not arbitrary decoration.
-- **Asymmetry:** prefer a balanced editorial composition over identical card columns or a rigid title/image split.
-- **Reading order:** the viewer should understand what to look at first, second and third without searching.
+- **Hero visual:** một chủ thể chính hoặc ẩn dụ hình ảnh mang ý nghĩa của scene.
+- **Hình ảnh hỗ trợ:** thường từ 1–4 yếu tố như quốc kỳ, đồ vật, bản đồ, sản phẩm, nhãn hoặc cutout phụ.
+- **Chú thích:** chỉ những dấu cần thiết để giải thích một mối quan hệ hoặc dẫn hướng sự chú ý.
+- **Khoảng trống (negative space):** chừa khoảng thở quanh hero và chữ quan trọng.
+- **Xếp lớp:** dùng chồng lấp và chiều sâu có kiểm soát; không được che khuôn mặt, nhãn hoặc dữ liệu quan trọng.
+- **Tỉ lệ:** dùng tương phản kích thước có ý nghĩa để thiết lập thứ bậc, không phải để trang trí tùy tiện.
+- **Bất đối xứng:** ưu tiên bố cục editorial cân bằng thay vì các cột card giống hệt nhau hay kiểu chia tiêu đề/ảnh cứng nhắc.
+- **Thứ tự đọc:** người xem phải hiểu nên nhìn gì đầu tiên, thứ hai và thứ ba mà không phải tìm kiếm.
 
-Do not force every scene to contain all three asset families. A strong documentary scene may use one photo plus a drawn annotation; another scene may be mostly illustration; a data scene may be mostly SVG.
+Không được ép mọi scene phải chứa cả ba nhóm asset. Một scene tư liệu mạnh có thể chỉ dùng một ảnh cộng một chú thích vẽ tay; scene khác có thể chủ yếu là minh họa; một scene dữ liệu có thể chủ yếu là SVG.
 
-## 6. Channel tokens
+## 6. Token của kênh
 
-The current engine exposes a fixed palette. Until an approved engine update changes those tokens, use only these values:
+Engine hiện tại cung cấp một bảng màu cố định. Cho đến khi một bản cập nhật engine được phê duyệt thay đổi các token này, chỉ được dùng các giá trị sau:
 
-| Token | Current value | Intended role |
+| Token | Giá trị hiện tại | Vai trò dự kiến |
 |---|---|---|
-| `ink` | `#171717` | Main linework and primary text |
-| `secondary` | `#334155` | Secondary text and supporting marks |
-| `red` | `#D62828` | Main emphasis and warning |
-| `navy` | `#172554` | Institutional/structural emphasis |
-| `yellow` | `#F4C542` | Highlight and focal accent |
-| `blue` | `#2563EB` | Secondary emphasis and links |
-| `white` | `#FFFFFF` | Canvas and clean negative space |
-| `paper` | `#FFFFFF` | Current paper/background token |
+| `ink` | `#171717` | Nét vẽ chính và chữ chính |
+| `secondary` | `#334155` | Chữ phụ và các dấu hỗ trợ |
+| `red` | `#D62828` | Nhấn mạnh chính và cảnh báo |
+| `navy` | `#172554` | Nhấn mạnh mang tính thể chế/cấu trúc |
+| `yellow` | `#F4C542` | Làm nổi bật và điểm nhấn trọng tâm |
+| `blue` | `#2563EB` | Nhấn mạnh phụ và liên kết |
+| `white` | `#FFFFFF` | Canvas và khoảng trống sạch |
+| `paper` | `#FFFFFF` | Token giấy/nền hiện tại |
 
-Do not introduce a per-video palette or write arbitrary hex colors into storyboard JSON. A warmer off-white canvas or revised palette is a future engine-level design decision, not a per-job workaround.
+Không được đưa vào bảng màu riêng cho từng video hoặc ghi mã màu hex tùy ý vào storyboard JSON. Một canvas trắng ngà ấm hơn hoặc bảng màu sửa đổi là quyết định thiết kế ở cấp engine trong tương lai, không phải cách xử lý tạm thời cho từng job.
 
 ## 7. Typography
 
-- Use the existing registered typography tokens only.
-- Primary display/headline text must remain highly legible at 1080p.
-- Handwritten text is for short annotations, not paragraphs.
-- Do not ask image-generation tools to render important text. Add text as editable Remotion layers.
-- Keep names, dates, numbers, currencies and units editable and fact-checked.
+- Chỉ dùng các typography token đã đăng ký hiện có.
+- Chữ hiển thị/tiêu đề chính phải luôn dễ đọc ở 1080p.
+- Chữ viết tay dành cho chú thích ngắn, không dành cho đoạn văn.
+- Không được yêu cầu công cụ tạo ảnh render chữ quan trọng. Thêm chữ dưới dạng layer Remotion có thể chỉnh sửa.
+- Giữ tên riêng, ngày tháng, con số, đơn vị tiền tệ và đơn vị đo có thể chỉnh sửa và đã được kiểm chứng.
 
-## 8. Image-generation rules
+## 8. Quy tắc tạo ảnh
 
-Before generating an image, write an asset brief. Prompts should specify:
-- subject and action;
-- camera/view angle and composition;
-- visual family (documentary photo is not interchangeable with illustration);
-- illustration treatment where applicable;
-- desired crop, silhouette and negative space;
-- background/alpha requirement;
-- palette constraints;
-- elements to exclude;
-- intended on-screen role and approximate size.
+Trước khi tạo ảnh, hãy viết một asset brief. Prompt nên chỉ rõ:
+- chủ thể và hành động;
+- góc máy/góc nhìn và bố cục;
+- nhóm hình ảnh (ảnh tư liệu không thể thay thế cho minh họa);
+- cách xử lý minh họa khi áp dụng;
+- khung cắt (crop), hình bóng và khoảng trống mong muốn;
+- yêu cầu về nền/kênh alpha;
+- ràng buộc về bảng màu;
+- các yếu tố cần loại trừ;
+- vai trò dự kiến trên màn hình và kích thước ước tính.
 
-Generate one subject/asset at a time unless the brief explicitly requires a coherent multi-object illustration. Do not generate a complete scene, collage, slide, poster, chart with labels or image containing important text.
+Tạo từng chủ thể/asset một, trừ khi brief yêu cầu rõ ràng một minh họa nhiều đối tượng thống nhất. Không được tạo một scene hoàn chỉnh, collage, slide, poster, biểu đồ có nhãn hoặc ảnh chứa chữ quan trọng.
 
-Use a style reference only when it is approved for the project and the image provider supports it. Do not claim consistent character/style reproduction unless the output has been visually checked.
+Chỉ dùng style reference khi nó đã được phê duyệt cho dự án và nhà cung cấp ảnh hỗ trợ tính năng này. Không được tuyên bố tái tạo nhân vật/style nhất quán trừ khi đầu ra đã được kiểm tra bằng mắt.
 
-## 9. Reference use
+## 9. Sử dụng tham chiếu
 
-`assets/reference-board/` contains the curated 16-reference board, machine-readable manifest and three frames from the user-provided target video. The target-video frames are the closest benchmark for the channel look; external examples are secondary references for specific attributes only.
+`assets/reference-board/` chứa board 16 tham chiếu đã tuyển chọn, manifest dạng máy đọc được và ba frame từ video mục tiêu do người dùng cung cấp. Các frame từ video mục tiêu là chuẩn so sánh gần nhất cho phong cách của kênh; các ví dụ bên ngoài chỉ là tham chiếu thứ cấp cho những thuộc tính cụ thể.
 
-The external references are approved for **style study only**. They are not production assets and their reuse rights are not cleared. Do not copy exact compositions, characters, logos or proprietary artwork. Production assets need their own source/license record and QA approval. Read `assets/reference-board/README.md` and `reference-manifest.json` before planning any new visual package.
+Các tham chiếu bên ngoài được phê duyệt **chỉ để nghiên cứu style**. Chúng không phải asset production và quyền tái sử dụng chưa được xác nhận. Không được sao chép y nguyên bố cục, nhân vật, logo hoặc tác phẩm độc quyền. Asset production cần có bản ghi nguồn/giấy phép và phê duyệt QA riêng. Đọc `assets/reference-board/README.md` và `reference-manifest.json` trước khi lên kế hoạch cho bất kỳ gói hình ảnh mới nào.
 
-## 10. Definition of done
+## 10. Định nghĩa hoàn thành (Definition of done)
 
-A visual package is ready for Remotion only when:
-- each required asset has a brief and a recorded source/method;
-- documentary and generated assets are clearly distinguished;
-- asset files pass technical and visual QA;
-- scene-level composition is coherent and on-brand;
-- approved assets are identifiable in the manifest;
-- the asset handoff identifies which elements should be drawn, revealed, moved or held;
-- no unapproved, rejected or rights-unclear asset is included in the render set.
+Một gói hình ảnh chỉ sẵn sàng cho Remotion khi:
+- mỗi asset cần thiết có một brief và nguồn/phương pháp được ghi lại;
+- asset tư liệu và asset do AI tạo được phân biệt rõ ràng;
+- các file asset vượt qua QA kỹ thuật và QA hình ảnh;
+- bố cục ở cấp scene mạch lạc và đúng nhận diện thương hiệu;
+- các asset đã phê duyệt có thể nhận biết được trong manifest;
+- phần bàn giao asset xác định rõ yếu tố nào cần được vẽ, làm hiện ra, di chuyển hoặc giữ nguyên;
+- không có asset chưa được phê duyệt, bị từ chối hoặc chưa rõ bản quyền nào nằm trong bộ render.

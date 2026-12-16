@@ -1,36 +1,36 @@
 # Visual Review — [JOB SLUG]
 
-- **Reviewer:** [name/agent]
-- **Review date:** [YYYY-MM-DD]
-- **Reference Board version:** [version/date]
-- **Storyboard version/hash:** [optional]
+- **Người review:** [tên/agent]
+- **Ngày review:** [YYYY-MM-DD]
+- **Phiên bản Reference Board:** [phiên bản/ngày]
+- **Phiên bản/hash của storyboard:** [tùy chọn]
 
-## Asset-level results
+## Kết quả theo từng asset
 
-| Asset ID | Art direction /25 | Craft /20 | Composition /20 | Technical /15 | Animation /10 | Source & rights /10 | Total /100 | Decision | Required changes |
+| Asset ID | Art direction /25 | Tay nghề /20 | Bố cục /20 | Kỹ thuật /15 | Animation /10 | Nguồn & quyền sử dụng /10 | Tổng /100 | Quyết định | Thay đổi bắt buộc |
 |---|---:|---:|---:|---:|---:|---:|---:|---|---|
 | [A001] | | | | | | | | pending | |
 
-## Scene-level review
+## Review theo từng cảnh
 
-| Scene | Hero visual clear? | Assets cohesive? | Composition clean? | Factual/rights safe? | Animation-ready? | Decision / notes |
+| Cảnh | Hero visual rõ ràng? | Asset đồng nhất? | Bố cục gọn gàng? | An toàn về thực tế/quyền sử dụng? | Sẵn sàng cho animation? | Quyết định / ghi chú |
 |---|---|---|---|---|---|---|
 | [SC01] | | | | | | pending |
 
-## Video-level review
+## Review toàn video
 
-- [ ] Palette, linework, shading and illustration treatment remain consistent.
-- [ ] Photo and illustration are mixed intentionally.
-- [ ] No low-quality asset is an obvious outlier.
-- [ ] Scene compositions vary without breaking the channel identity.
-- [ ] No source/rights uncertainty remains for assets marked approved.
-- [ ] Contact sheet has been reviewed.
+- [ ] Bảng màu, nét vẽ, đổ bóng và cách xử lý minh họa luôn nhất quán.
+- [ ] Ảnh chụp và minh họa được kết hợp có chủ đích.
+- [ ] Không có asset chất lượng thấp nào lạc lõng rõ rệt.
+- [ ] Bố cục các cảnh đa dạng mà không phá vỡ bản sắc của kênh.
+- [ ] Không còn điều gì chưa chắc chắn về nguồn/quyền sử dụng đối với các asset đã đánh dấu approved.
+- [ ] Contact sheet đã được review.
 
-## Final decision
+## Quyết định cuối cùng
 
-- **Status:** pending / approved / needs-revision / rejected
-- **Blocking issues:** [list]
-- **Non-blocking improvements:** [list]
-- **Approved assets:** [IDs]
-- **Assets excluded from render:** [IDs and reason]
-- **Next action:** [produce / revise / proceed to storyboard/render]
+- **Trạng thái:** pending / approved / needs-revision / rejected
+- **Vấn đề chặn:** [danh sách]
+- **Cải thiện không chặn:** [danh sách]
+- **Asset đã phê duyệt:** [IDs]
+- **Asset bị loại khỏi render:** [IDs và lý do]
+- **Hành động tiếp theo:** [produce / revise / proceed to storyboard/render]

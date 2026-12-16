@@ -1,53 +1,53 @@
 # Asset Brief — [ASSET-ID]
 
-## Identification
+## Định danh
 - **Job:** [slug]
-- **Scene / Layer IDs:** [SCxx / layer IDs]
-- **Working name:** [short name]
-- **Asset family:** [documentary-cutout / editorial-illustration / hand-drawn-annotation / source-backed-vector / approved-reuse]
-- **Production method:** [source / generate / create-vector / reuse]
+- **ID cảnh / layer:** [SCxx / layer IDs]
+- **Tên làm việc:** [tên ngắn]
+- **Nhóm asset (asset family):** [documentary-cutout / editorial-illustration / hand-drawn-annotation / source-backed-vector / approved-reuse]
+- **Phương pháp sản xuất:** [source / generate / create-vector / reuse]
 
-## Visual purpose
-- **Message to communicate:** [one sentence]
-- **Why this asset is needed:** [what cannot be communicated as clearly by an existing approved asset or editable text/path]
-- **Hero or supporting asset:** [hero / supporting]
+## Mục đích hình ảnh
+- **Thông điệp cần truyền tải:** [một câu]
+- **Vì sao cần asset này:** [điều gì không thể truyền tải rõ ràng bằng một asset đã phê duyệt sẵn có hoặc bằng text/path có thể chỉnh sửa]
+- **Asset hero hay phụ trợ:** [hero / supporting]
 
-## Subject and composition
-- **Subject:** [exact object/person/concept; factual details if relevant]
-- **Action / pose:** [what it is doing; orientation]
-- **View / perspective:** [front / side / three-quarter / aerial / other]
-- **Crop / silhouette:** [full body / half body / isolated object / close-up]
-- **Composition:** [focal point, negative space, placement needs]
-- **Required details:** [essential visual attributes]
-- **Must avoid:** [text, logos, extra objects, wrong flags, style defects, distortions]
+## Đối tượng và bố cục
+- **Đối tượng:** [vật thể/người/khái niệm chính xác; chi tiết thực tế nếu liên quan]
+- **Hành động / tư thế:** [đang làm gì; hướng]
+- **Góc nhìn / phối cảnh:** [front / side / three-quarter / aerial / other]
+- **Khung cắt / silhouette:** [toàn thân / nửa người / vật thể tách riêng / cận cảnh]
+- **Bố cục:** [điểm nhấn, khoảng trống, yêu cầu về vị trí đặt]
+- **Chi tiết bắt buộc:** [các thuộc tính hình ảnh thiết yếu]
+- **Phải tránh:** [chữ, logo, vật thể thừa, sai cờ, lỗi style, biến dạng]
 
 ## Art direction
-- **Style reference IDs:** [e.g. TARGET-02, REF-ILL-03]
-- **Style traits to learn:** [specific linework, palette, shading, cutout or collage characteristics]
-- **Palette:** [channel tokens only; note neutral photographic treatment when documentary]
-- **Lighting / shading:** [soft, directional, flat, etc.]
-- **Background:** [transparent / plain white / documentary environment]
-- **Texture:** [none / subtle paper / restrained grain]
+- **ID tham chiếu style:** [ví dụ TARGET-02, REF-ILL-03]
+- **Đặc điểm style cần học:** [đặc điểm cụ thể về nét vẽ, bảng màu, đổ bóng, cutout hoặc collage]
+- **Bảng màu:** [chỉ dùng token của kênh; ghi chú xử lý màu nhiếp ảnh trung tính khi là ảnh tư liệu]
+- **Ánh sáng / đổ bóng:** [mềm, có hướng, phẳng, v.v.]
+- **Nền:** [trong suốt / trắng trơn / bối cảnh tư liệu]
+- **Chất liệu bề mặt (texture):** [không có / giấy nhẹ / grain tiết chế]
 
-## Production requirements
-- **Source requirement:** [traceable documentary source / AI illustration / original SVG / approved reuse]
-- **Source or provider:** [URL/provider or pending]
-- **Rights / attribution requirement:** [terms to verify]
-- **Output:** [PNG/WebP/SVG], [target dimensions]
-- **Alpha:** [required / not required]
-- **Animation readiness:** [independent layer / separate moving parts / draw-on path / static background]
-- **Target path:** `jobs/<slug>/assets/[folder]/[filename]`
-- **Storyboard public path:** `jobs/<slug>/assets/[folder]/[filename]`
+## Yêu cầu sản xuất
+- **Yêu cầu về nguồn:** [nguồn tư liệu truy vết được / minh họa AI / SVG tự tạo / tái sử dụng asset đã phê duyệt]
+- **Nguồn hoặc provider:** [URL/provider hoặc pending]
+- **Yêu cầu về quyền sử dụng / ghi công (attribution):** [các điều khoản cần xác minh]
+- **Đầu ra:** [PNG/WebP/SVG], [kích thước mục tiêu]
+- **Alpha:** [bắt buộc / không bắt buộc]
+- **Mức sẵn sàng cho animation:** [layer độc lập / các bộ phận chuyển động tách riêng / path draw-on / nền tĩnh]
+- **Đường dẫn đích:** `jobs/<slug>/assets/[folder]/[filename]`
+- **Đường dẫn public trong storyboard:** `jobs/<slug>/assets/[folder]/[filename]`
 
-## Prompt / search brief
-[Write the final provider-neutral prompt or search query. Use the Prompt Playbook.]
+## Prompt / brief tìm kiếm
+[Viết prompt cuối cùng không phụ thuộc provider hoặc truy vấn tìm kiếm. Dùng Prompt Playbook.]
 
-## Acceptance criteria
-- [ ] Subject and factual details are correct.
-- [ ] Matches the chosen asset family and approved art direction.
-- [ ] Strong silhouette and clear hierarchy at 1080p.
-- [ ] Clean technical output and correct background/alpha.
-- [ ] Suitable for its planned animation/composition.
+## Tiêu chí chấp nhận
+- [ ] Đối tượng và các chi tiết thực tế đều đúng.
+- [ ] Khớp với nhóm asset đã chọn và art direction đã được phê duyệt.
+- [ ] Silhouette mạnh và thứ bậc rõ ràng ở 1080p.
+- [ ] Đầu ra kỹ thuật sạch sẽ và nền/alpha đúng.
+- [ ] Phù hợp với animation/bố cục đã lên kế hoạch.
 
-- **Status:** planned
-- **Review decision:** pending
+- **Trạng thái:** planned
+- **Quyết định review:** pending

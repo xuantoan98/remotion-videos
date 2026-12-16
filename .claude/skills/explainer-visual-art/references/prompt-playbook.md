@@ -1,29 +1,29 @@
 # Prompt Playbook — Premium Editorial Cutout + Hand-drawn
 
-## Purpose
+## Mục đích
 
-Use this playbook to brief image-generation tools. It is not tied to one provider. First check which image-generation/editing tools are actually available. Do not claim provider-specific controls unless the selected tool supports them.
+Dùng playbook này để viết brief cho các công cụ tạo ảnh. Nó không gắn với một provider cụ thể nào. Trước tiên hãy kiểm tra những công cụ tạo/chỉnh sửa ảnh nào thực sự khả dụng. Không được khẳng định có các tùy chọn điều khiển riêng của provider trừ khi công cụ được chọn hỗ trợ chúng.
 
-## Prompt order
+## Thứ tự prompt
 
-Write prompts in this order:
+Viết prompt theo thứ tự sau:
 
-1. **Asset role:** what the asset must explain in the scene.
-2. **Subject:** exact object/person type and only essential details.
-3. **Action/pose:** what the subject is doing; orientation and expression.
-4. **View:** camera angle, perspective and crop.
-5. **Visual family:** documentary photo or 2D editorial illustration; never mix the two descriptions.
-6. **Art direction:** premium, restrained, hand-drawn editorial treatment where relevant; consistent with the channel Reference Board.
-7. **Composition:** silhouette, focal point, negative space and where the asset may be placed.
-8. **Palette:** channel palette or neutral photographic color treatment.
-9. **Background/output:** transparent or plain background, isolated subject, intended aspect/crop.
-10. **Exclusions:** text, labels, logos, extra objects, unwanted styles and common defects.
+1. **Vai trò asset:** asset phải giải thích điều gì trong cảnh.
+2. **Đối tượng:** loại vật thể/người chính xác và chỉ các chi tiết thiết yếu.
+3. **Hành động/tư thế:** đối tượng đang làm gì; hướng và biểu cảm.
+4. **Góc nhìn:** góc máy, phối cảnh và khung cắt (crop).
+5. **Nhóm hình ảnh:** ảnh tư liệu hoặc minh họa editorial 2D; tuyệt đối không trộn lẫn hai kiểu mô tả.
+6. **Art direction:** xử lý editorial cao cấp (premium), tiết chế, vẽ tay khi phù hợp; nhất quán với Reference Board của kênh.
+7. **Bố cục:** silhouette, điểm nhấn, khoảng trống (negative space) và vị trí có thể đặt asset.
+8. **Bảng màu:** bảng màu của kênh hoặc xử lý màu nhiếp ảnh trung tính.
+9. **Nền/đầu ra:** nền trong suốt hoặc nền trơn, đối tượng được tách riêng, tỉ lệ/khung cắt dự định.
+10. **Loại trừ:** chữ, nhãn, logo, vật thể thừa, style không mong muốn và các lỗi thường gặp.
 
-## Documentary photo prompt rules
+## Quy tắc prompt cho ảnh tư liệu
 
-Do not use image generation to depict a real person, actual event or location as if it were an authentic photograph. Search for documentary imagery with traceable source and rights. Use image editing only for permitted technical work such as cropping or background removal, without changing factual identity or event context.
+Không được dùng việc tạo ảnh để mô tả một người thật, sự kiện thực tế hoặc địa điểm như thể đó là một bức ảnh xác thực. Hãy tìm hình ảnh tư liệu có nguồn và quyền sử dụng truy vết được. Chỉ dùng chỉnh sửa ảnh cho các thao tác kỹ thuật được phép như cắt khung hoặc xóa nền, không làm thay đổi danh tính thực tế hay bối cảnh sự kiện.
 
-## Editorial illustration prompt pattern
+## Mẫu prompt cho minh họa editorial
 
 ```text
 Create one isolated asset for a premium editorial explainer video.
@@ -40,22 +40,22 @@ Output: one independent asset, suitable for compositing and motion.
 Exclude: words, letters, numbers, captions, logos, watermarks, UI, decorative frames, unrelated props, glossy 3D, anime, chibi, childish clip-art and distorted anatomy.
 ```
 
-## Hand-drawn/vector prompt rules
+## Quy tắc prompt cho nét vẽ tay/vector
 
-Prefer original SVG paths for anything that must be animated with draw-on. Brief the path as a clear, purposeful mark: its start/end point, direction, visual meaning, stroke family, cap/join style and relation to other layers. Do not use a rasterized doodle when the engine needs an editable path.
+Ưu tiên các SVG path tự tạo cho bất cứ thứ gì cần animate kiểu draw-on. Mô tả path như một nét vẽ rõ ràng, có mục đích: điểm đầu/điểm cuối, hướng, ý nghĩa hình ảnh, nhóm nét (stroke family), kiểu cap/join và quan hệ với các layer khác. Không được dùng một nét vẽ nguệch ngoạc dạng raster khi engine cần một path có thể chỉnh sửa.
 
-## Reference use
+## Sử dụng tham chiếu
 
-When supported by the provider, use approved project references only as style guidance. Describe the traits to retain (line character, palette restraint, collage hierarchy, shading) and the traits to avoid. Do not ask for an exact copy, a near-duplicate composition or a recognizable proprietary character.
+Khi provider hỗ trợ, chỉ dùng các tham chiếu đã được phê duyệt của dự án làm định hướng style. Mô tả các đặc điểm cần giữ (tính chất nét vẽ, sự tiết chế bảng màu, thứ bậc collage, đổ bóng) và các đặc điểm cần tránh. Không được yêu cầu một bản sao chính xác, một bố cục gần như trùng lặp hoặc một nhân vật độc quyền dễ nhận diện.
 
-## Variant discipline
+## Kỷ luật biến thể
 
-- Start with one candidate per brief.
-- Review it against the brief and Reference Board before creating another.
-- Change one meaningful variable per iteration (pose, silhouette, crop, shading, palette or background).
-- Record the selected version and rejected reason.
-- Do not run batches of speculative generations or paid calls without approval.
+- Bắt đầu với một ứng viên cho mỗi brief.
+- Xem xét nó so với brief và Reference Board trước khi tạo thêm cái khác.
+- Mỗi lần lặp chỉ thay đổi một biến có ý nghĩa (tư thế, silhouette, khung cắt, đổ bóng, bảng màu hoặc nền).
+- Ghi lại phiên bản được chọn và lý do loại bỏ.
+- Không được chạy hàng loạt lượt tạo ảnh mang tính thử nghiệm hoặc các lệnh gọi trả phí khi chưa được phê duyệt.
 
-## Required prompt handoff
+## Bàn giao prompt bắt buộc
 
-Store the final prompt or a concise prompt reference in `brief_id_or_prompt_ref` in the asset manifest. Keep provider job IDs or generation metadata when available and appropriate.
+Lưu prompt cuối cùng hoặc một tham chiếu prompt ngắn gọn vào `brief_id_or_prompt_ref` trong asset manifest. Giữ lại job ID của provider hoặc metadata tạo ảnh khi có và phù hợp.

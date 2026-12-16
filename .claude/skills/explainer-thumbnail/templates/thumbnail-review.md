@@ -1,22 +1,22 @@
 # Thumbnail Review
 
-Score each item 0–2 (0 = fail, 1 = needs work, 2 = pass). Use as a practical review, not a prediction of views.
+Chấm điểm mỗi mục từ 0–2 (0 = không đạt, 1 = cần cải thiện, 2 = đạt). Dùng như một bản review thực tiễn, không phải dự đoán lượt xem.
 
-| Criterion | Score |
+| Tiêu chí | Điểm |
 |---|---:|
-| One clear idea is understood within 1 second | /2 |
-| Hero subject is obvious at mobile size | /2 |
-| Strong contrast and clean silhouette | /2 |
-| Text is short, readable and not a title duplicate | /2 |
-| Visual accurately represents the video | /2 |
-| Composition matches the channel identity | /2 |
-| No clutter, fake evidence or misleading emotion | /2 |
-| Correct platform ratio and export dimensions | /2 |
-| Sources/rights recorded for factual assets | /2 |
-| Final image is sharp and has no AI/text artifacts | /2 |
+| Một ý tưởng rõ ràng được hiểu trong vòng 1 giây | /2 |
+| Đối tượng hero hiển nhiên ở kích thước di động | /2 |
+| Tương phản mạnh và silhouette sạch sẽ | /2 |
+| Chữ ngắn, dễ đọc và không trùng lặp tiêu đề | /2 |
+| Hình ảnh thể hiện chính xác nội dung video | /2 |
+| Bố cục phù hợp với bản sắc của kênh | /2 |
+| Không rối mắt, không có bằng chứng giả hoặc cảm xúc gây hiểu lầm | /2 |
+| Đúng tỉ lệ nền tảng và kích thước xuất file | /2 |
+| Đã ghi lại nguồn/quyền sử dụng cho các asset thực tế | /2 |
+| Ảnh cuối cùng sắc nét và không có lỗi AI/lỗi chữ | /2 |
 
-Total: /20
+Tổng: /20
 
-Decision: Approved / Revise / Rejected
+Quyết định: Approved / Revise / Rejected
 
-Notes:
+Ghi chú:

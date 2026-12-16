@@ -1,15 +1,15 @@
 # Thumbnail Brief
 
 - Job slug:
-- Video title:
-- Platform / aspect ratio:
-- Audience:
-- Core promise (one sentence):
-- Main curiosity/tension:
-- Verified facts/numbers allowed on thumbnail:
-- Hero subject:
-- Supporting elements (max 2):
-- Thumbnail text (2–5 words or none):
-- Visual concept:
-- Sources/rights needed:
-- Reference pattern used:
+- Tiêu đề video:
+- Nền tảng / tỉ lệ khung hình:
+- Khán giả:
+- Lời hứa cốt lõi (một câu):
+- Điểm tò mò/căng thẳng chính:
+- Sự thật/con số đã xác minh được phép dùng trên thumbnail:
+- Đối tượng hero:
+- Yếu tố phụ trợ (tối đa 2):
+- Chữ trên thumbnail (2–5 từ hoặc không có):
+- Concept hình ảnh:
+- Nguồn/quyền sử dụng cần có:
+- Mẫu tham chiếu đã dùng:

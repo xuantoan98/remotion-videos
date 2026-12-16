@@ -1,22 +1,22 @@
-# Asset Manifest — Simple Rules
+# Asset Manifest — Quy tắc đơn giản
 
-`assets/asset-manifest.csv` is a tracking record, not a form that must be completed before preview rendering.
+`assets/asset-manifest.csv` là bản ghi theo dõi, không phải biểu mẫu bắt buộc phải điền đầy đủ trước khi render preview.
 
-Fill in known fields: asset ID, filename, public path, scene/layer IDs, source type, provider/source URL and rights note. Do not guess rights, dimensions, attribution or quality scores. Pending/blank review fields are acceptable for a local preview.
+Điền các trường đã biết: asset ID, tên file, đường dẫn public, ID của scene/layer, loại nguồn, nhà cung cấp/URL nguồn và ghi chú bản quyền. Không được đoán bản quyền, kích thước, ghi công (attribution) hay điểm chất lượng. Các trường review để trống hoặc ở trạng thái chờ (pending) đều chấp nhận được cho bản preview cục bộ.
 
-## What blocks preview rendering
+## Những gì chặn render preview
 
-- Unsafe or remote image path.
-- Image path outside the current job asset folder.
-- Referenced asset file missing or empty.
-- Asset explicitly marked rejected or prohibited.
+- Đường dẫn ảnh không an toàn hoặc là đường dẫn từ xa (remote).
+- Đường dẫn ảnh nằm ngoài thư mục asset của job hiện tại.
+- File asset được tham chiếu bị thiếu hoặc rỗng.
+- Asset được đánh dấu rõ ràng là bị từ chối (rejected) hoặc bị cấm (prohibited).
 
-## What only warns
+## Những gì chỉ cảnh báo
 
-- Manifest row missing.
-- Source/provider or rights detail incomplete.
-- Attribution, dimensions, alpha, quality score or review status not recorded.
+- Thiếu dòng trong manifest.
+- Thông tin nguồn/nhà cung cấp hoặc bản quyền chưa đầy đủ.
+- Chưa ghi nhận ghi công (attribution), kích thước, kênh alpha, điểm chất lượng hoặc trạng thái review.
 
-## Strict audit
+## Kiểm tra nghiêm ngặt (strict audit)
 
-Use `node scripts/validate-assets.mjs <slug> --strict` when preparing a publishable production delivery. Strict mode requires approved statuses, score 90–100 and complete source/rights metadata.
+Dùng `node scripts/validate-assets.mjs <slug> --strict` khi chuẩn bị bản giao production có thể phát hành. Chế độ strict yêu cầu trạng thái đã được duyệt (approved), điểm 90–100 và metadata nguồn/bản quyền đầy đủ.

@@ -1,43 +1,43 @@
 ---
 name: explainer-visual-art
-description: Internal visual-production workflow for explainer-video. Create a small, coherent set of documentary cutouts, premium 2D illustrations and SVG annotations.
+description: Quy trình sản xuất hình ảnh nội bộ cho explainer-video. Tạo một bộ nhỏ, nhất quán gồm cutout tư liệu, minh họa 2D cao cấp (premium) và chú thích SVG.
 ---
 
-# Explainer Visual Art — Fast Production Mode
+# Explainer Visual Art — Chế độ sản xuất nhanh
 
-This skill is called by `explainer-video`. Run it as one internal workflow; do not ask the user to invoke separate plan, produce and review prompts.
+Skill này được gọi bởi `explainer-video`. Chạy nó như một quy trình nội bộ duy nhất; không được yêu cầu người dùng gọi các prompt plan, produce và review riêng biệt.
 
-## Goal
+## Mục tiêu
 
-Create only the visuals needed to explain the narration. Keep the chosen Art Direction consistent: **Premium Editorial Cutout + Hand-drawn / Hybrid**.
+Chỉ tạo những hình ảnh cần thiết để giải thích narration. Giữ nhất quán Art Direction đã chọn: **Premium Editorial Cutout + Hand-drawn / Hybrid**.
 
-## Minimal workflow
+## Quy trình tối giản
 
-1. Read `docs/style-bible.md` and `assets/reference-board/README.md`. Inspect the board when available.
-2. For each scene, choose the best medium: documentary photo/cutout for real subjects, 2D editorial illustration for abstract concepts, SVG for routes/arrows/maps/diagrams.
-3. Keep one hero visual and no more than 0–2 supporting assets per scene unless the scene genuinely needs more.
-4. Create/source the actual asset files. Use only tools/providers that are available. Never pretend an image exists.
-5. Save each file under `jobs/<slug>/assets/`. Use clear lowercase filenames.
-6. Only after the file exists, add its path to storyboard `src` and to `assets/asset-manifest.csv`.
-7. Record what is known: asset ID, filename, public path, scene/layer, source type, source URL/provider and rights note. Do not invent license claims, dimensions or quality scores.
-8. Review the image visually at the intended size. Fix obvious defects. Record `pending` if a human decision is still needed; a pending score does not block a local preview.
-9. If an image provider is unavailable, use a registered SVG/path/shape if it can explain the concept. Otherwise remove the unavailable image layer and tell the video skill what could not be produced.
+1. Đọc `docs/style-bible.md` và `assets/reference-board/README.md`. Xem xét board khi có sẵn.
+2. Với mỗi cảnh, chọn chất liệu phù hợp nhất: ảnh/cutout tư liệu cho đối tượng có thật, minh họa editorial 2D cho khái niệm trừu tượng, SVG cho tuyến đường/mũi tên/bản đồ/sơ đồ.
+3. Giữ một hero visual và không quá 0–2 asset phụ trợ mỗi cảnh, trừ khi cảnh đó thật sự cần nhiều hơn.
+4. Tạo/tìm nguồn các file asset thật. Chỉ dùng các công cụ/provider khả dụng. Tuyệt đối không giả vờ rằng một ảnh đã tồn tại.
+5. Lưu từng file trong `jobs/<slug>/assets/`. Dùng tên file chữ thường, rõ ràng.
+6. Chỉ sau khi file đã tồn tại, mới thêm đường dẫn của nó vào `src` của storyboard và vào `assets/asset-manifest.csv`.
+7. Ghi lại những gì đã biết: asset ID, tên file, đường dẫn public, cảnh/layer, loại nguồn, URL nguồn/provider và ghi chú về quyền sử dụng. Không được bịa ra thông tin giấy phép, kích thước hay điểm chất lượng.
+8. Xem xét ảnh bằng mắt ở kích thước dự định. Sửa các lỗi hiển nhiên. Ghi `pending` nếu vẫn cần con người quyết định; điểm ở trạng thái pending không chặn bản preview cục bộ.
+9. Nếu provider ảnh không khả dụng, dùng một SVG/path/shape đã đăng ký nếu nó có thể giải thích được khái niệm. Nếu không, bỏ layer ảnh không có được và báo cho skill video biết những gì không thể tạo ra.
 
-## Non-negotiable visual rules
+## Quy tắc hình ảnh bắt buộc
 
-- Do not generate a complete scene with baked-in text. Create separate assets/layers.
-- Do not use AI-generated images as factual documentary photographs.
-- Do not use external Reference Board images in the video. They are style references only.
-- Avoid generic icon packs, childish clip-art, random 3D styles and card-based slides.
-- Do not create assets just to fill space.
-- Do not modify Remotion, storyboard schema or TTS.
+- Không được tạo một cảnh hoàn chỉnh có chữ in sẵn trong ảnh. Tạo các asset/layer riêng biệt.
+- Không được dùng ảnh do AI tạo làm ảnh tư liệu thực tế.
+- Không được dùng ảnh Reference Board bên ngoài trong video. Chúng chỉ là tham chiếu style.
+- Tránh bộ icon chung chung, clip-art trẻ con, style 3D tùy tiện và slide dạng card.
+- Không được tạo asset chỉ để lấp chỗ trống.
+- Không được sửa đổi Remotion, schema storyboard hoặc TTS.
 
-## Manifest and validation
+## Manifest và kiểm tra hợp lệ
 
-The asset manifest is a tracking record, not a manual approval form. Fill the fields you actually know. `status` and `review_status` may remain `pending` during preview. Quality score is optional until a human review is completed.
+Asset manifest là bản ghi theo dõi, không phải biểu mẫu phê duyệt thủ công. Điền các trường mà bạn thực sự biết. `status` và `review_status` có thể giữ là `pending` trong giai đoạn preview. Điểm chất lượng là tùy chọn cho đến khi hoàn tất review của con người.
 
-The normal preview validator checks that every storyboard image path is safe and its file exists. Missing optional metadata is a warning. Explicitly rejected/prohibited assets and missing files are blockers. Strict approval/score checking is reserved for an explicit production audit.
+Trình kiểm tra preview thông thường kiểm tra rằng mọi đường dẫn ảnh trong storyboard đều an toàn và file của nó tồn tại. Thiếu metadata tùy chọn chỉ là cảnh báo. Asset bị từ chối/cấm một cách rõ ràng và file bị thiếu là trở ngại chặn render. Việc kiểm tra nghiêm ngặt phê duyệt/điểm số chỉ dành cho một đợt audit sản xuất được yêu cầu rõ ràng.
 
-## Deliverables
+## Sản phẩm bàn giao
 
-Update `visual/scene-visual-plan.md` only as a short summary (not a long report), update `assets/asset-manifest.csv`, and ensure every storyboard image reference resolves to a real file. Then return control to `explainer-video` for rendering.
+Chỉ cập nhật `visual/scene-visual-plan.md` dưới dạng một bản tóm tắt ngắn (không phải báo cáo dài), cập nhật `assets/asset-manifest.csv`, và đảm bảo mọi tham chiếu ảnh trong storyboard đều trỏ tới một file có thật. Sau đó trả quyền điều khiển lại cho `explainer-video` để render.

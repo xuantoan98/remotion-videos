@@ -1,38 +1,38 @@
 # Whiteboard Remotion Engine
 
-`engine/src/` is the canonical, reusable Remotion source. It renders a scene as independently timed visual layers rather than as a single slide-like content block.
+`engine/src/` là mã nguồn Remotion chuẩn (canonical), có thể tái sử dụng. Nó render một scene dưới dạng các layer hình ảnh được định thời gian độc lập, thay vì một khối nội dung duy nhất kiểu slide.
 
-## What it supports
+## Những gì engine hỗ trợ
 
-- `image` layers for transparent cutouts and local SVG/PNG/WebP assets;
-- `text` layers using fixed style/palette tokens;
-- `path` layers with progressive SVG stroke reveal and a moving pencil-hand;
-- `shape` layers for hand-drawn circles, ellipses, rectangles and lines;
-- `handwrite`, `draw-on`, `pop-in`, `slide-in`, `scale-in`, `fade-in`, `wipe-reveal`, `float`, `pulse` and `counter` actions;
-- subtle scene-level camera presets.
+- layer `image` cho cutout nền trong suốt và các asset SVG/PNG/WebP cục bộ;
+- layer `text` dùng các token style/palette cố định;
+- layer `path` với hiệu ứng hiện dần nét SVG và bàn tay cầm bút chì di chuyển;
+- layer `shape` cho hình tròn, elip, hình chữ nhật và đường thẳng vẽ tay;
+- các action `handwrite`, `draw-on`, `pop-in`, `slide-in`, `scale-in`, `fade-in`, `wipe-reveal`, `float`, `pulse` và `counter`;
+- các preset camera nhẹ nhàng ở cấp scene.
 
-## Engine contract
+## Hợp đồng của engine
 
 - Composition ID: `ExplainerVideo`
-- Job data: `jobs/<slug>/storyboard/video.json`
-- Audio sync: one measured WAV segment per scene (`audioPath` + `audioDurationSec`); the legacy full-track path remains supported
-- Assets: `public/jobs/<slug>/assets/...`
-- Composition dimensions: 1920×1080, 30 fps
-- Renderer components must not live in topic job folders.
+- Dữ liệu job: `jobs/<slug>/storyboard/video.json`
+- Đồng bộ audio: một đoạn WAV đã đo cho mỗi scene (`audioPath` + `audioDurationSec`); đường dẫn full-track kiểu cũ (legacy) vẫn được hỗ trợ
+- Asset: `public/jobs/<slug>/assets/...`
+- Kích thước composition: 1920×1080, 30 fps
+- Các component renderer không được nằm trong thư mục job của chủ đề.
 
-## Runtime sync
+## Đồng bộ runtime
 
-`engine/src/` is the source of truth. After installing or updating the kit, run:
+`engine/src/` là nguồn chuẩn (source of truth). Sau khi cài đặt hoặc cập nhật kit, hãy chạy:
 
 ```bash
 node scripts/sync-engine.mjs
 node scripts/sync-engine.mjs --apply
 ```
 
-The first command previews the files that will be copied. The second applies the sync into the Remotion project's `src/` directory and saves replaced files under `.engine-backup/` first.
+Lệnh đầu tiên xem trước các file sẽ được sao chép. Lệnh thứ hai áp dụng việc đồng bộ vào thư mục `src/` của dự án Remotion và trước đó lưu các file bị thay thế vào `.engine-backup/`.
 
-This is a starter implementation. Confirm the installed Remotion version and render the sample storyboard before producing a full-length video.
+Đây là bản triển khai khởi đầu. Hãy xác nhận phiên bản Remotion đã cài đặt và render storyboard mẫu trước khi sản xuất một video đầy đủ thời lượng.
 
-## Audio timing
+## Định thời gian audio
 
-When a scene has `audioPath` and `audioDurationSec`, Remotion uses the measured WAV duration as the scene's timeline, inserts a short gap before the next scene, and scales that scene's layer timings proportionally from its planned `durationSec`. The same frame helper is used for composition metadata and rendering to avoid cumulative frame drift.
+Khi một scene có `audioPath` và `audioDurationSec`, Remotion dùng thời lượng WAV đo được làm timeline của scene, chèn một khoảng trống ngắn trước scene tiếp theo, và co giãn thời gian các layer của scene đó theo tỷ lệ từ `durationSec` đã lên kế hoạch. Cùng một hàm hỗ trợ tính frame được dùng cho metadata của composition và cho việc render để tránh lệch frame tích lũy.
