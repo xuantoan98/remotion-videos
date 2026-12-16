@@ -1,0 +1,12 @@
+{
+  "provider": "VieNeu-TTS-v2 local app",
+  "generatedAt": "2026-12-16T09:28:20.973Z",
+  "mode": "standard",
+  "emotion": "storytelling",
+  "voiceId": null,
+  "usedVoiceClone": false,
+  "outputFile": "audio/voiceover.wav",
+  "outputBytes": 33385004,
+  "durationSeconds": null,
+  "scriptSha256": "072977e27d503f91788c3da9c7bfba1d0be4b50c3c7ea0b03facce7eb6a9ed3a"
+}

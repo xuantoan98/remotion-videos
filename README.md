@@ -1,54 +1,90 @@
-# Remotion video
+# Claude Explainer Video Kit v0.5.3
 
-<p align="center">
-  <a href="https://github.com/remotion-dev/logo">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-dark.apng">
-      <img alt="Animated Remotion Logo" src="https://github.com/remotion-dev/logo/raw/main/animated-logo-banner-light.gif">
-    </picture>
-  </a>
-</p>
+A simple, template-first system for creating Vietnamese explainer videos from **one topic + an optional visual style**. Default Art Direction: Premium Editorial Cutout + Hand-drawn, produced with a hybrid of documentary cutouts, 2D editorial illustration and SVG annotation.
 
-Welcome to your Remotion project!
+## Use it
 
-## Commands
+1. Open Claude Code in the project folder.
+2. Send one request:
 
-**Install Dependencies**
-
-```console
-npm i --loglevel=error
+```text
+/explainer-video Thuế Mỹ ảnh hưởng đến Việt Nam như thế nào? | Premium Editorial Cutout + Hand-drawn
 ```
 
-**Start Preview**
+3. Claude creates the job, researches, writes narration, creates the layered storyboard, produces available visual assets, validates and renders `jobs/<slug>/delivery/final.mp4`.
 
-```console
-npm run dev
+You do not need to run separate plan/produce/review prompts. Claude runs those stages internally.
+
+## Simple commands
+
+Claude normally runs these itself.
+
+```bash
+node scripts/create-job.mjs "<topic>" --style "<style>"
+node scripts/validate-storyboard.mjs jobs/<slug>/storyboard/video.json
+node scripts/validate-assets.mjs <slug>
+node scripts/render-video.mjs <slug>
 ```
 
-**Render video**
+## Optional visual pilot
 
-```console
-npx remotion render
+`docs/visual-art-pilot-test.md` is only for testing a new image style/provider. It is not required for every topic.
+
+## Asset validation
+
+The default preview gate checks only actual render blockers: safe local paths, referenced files exist and are non-empty, and assets are not explicitly rejected/prohibited. Incomplete manifest metadata or pending visual review is a warning, not a blocker. Use `--strict` only for a separate production audit.
+
+```bash
+node scripts/validate-assets.mjs <slug> --strict
 ```
 
-**Upgrade Remotion**
+## Upgrade the engine mirror
 
-```console
-npx remotion upgrade
+This version updates `engine/src/`. After merging the ZIP into your existing project, sync the canonical engine into the Remotion runtime once:
+
+```bash
+node scripts/sync-engine.mjs
+node scripts/sync-engine.mjs --apply
 ```
 
-## Docs
+The sync script backs up replaced `src/` files before copying.
 
-Get started with Remotion by reading the [fundamentals page](https://www.remotion.dev/docs/the-fundamentals).
+## Voiceover and synchronization
 
-## Help
+The VieNeu Python app and model remain unchanged. For a final video with synchronized voiceover, start the existing local VieNeu service, then run:
 
-We provide help on our [Discord server](https://discord.gg/6VzzNDwUwV).
+```bash
+node scripts/generate-voiceover.mjs <slug>
+node scripts/render-video.mjs <slug> --prepare-only
+node scripts/render-video.mjs <slug>
+```
 
-## Issues
+The generator creates one WAV per scene from `scenes[].narration`, measures each actual duration and records it in the storyboard. Remotion uses those measured durations for scene boundaries and scales the layer timing inside each scene. This prevents timing errors from accumulating toward the end of the video.
 
-Found an issue with Remotion? [File an issue here](https://github.com/remotion-dev/remotion/issues/new).
+Keep each scene narration to one short semantic beat (preferably one or two sentences, about 5–15 seconds). The script can resume already-generated segments; use `--force` to regenerate all. Old single-track `voiceover.wav`/`.mp3` jobs remain supported with a warning, but may drift because scene boundaries are estimated. If no audio exists, render a silent preview.
 
-## License
+## Fixed architecture
 
-Note that for some entities a company license is needed. [Read the terms here](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).
+- `engine/src/`: protected reusable Remotion engine.
+- `config/`: channel profile and registered templates/actions.
+- `.claude/skills/explainer-video/`: one-pass production orchestrator.
+- `.claude/skills/explainer-visual-art/`: internal image/asset workflow.
+- `.claude/skills/explainer-thumbnail/`: optional thumbnail creation for publishing.
+- `jobs/<slug>/`: content and actual media files for one video.
+- `assets/reference-board/`: style references only; not production assets.
+
+Do not modify the Core Engine for a topic-specific visual.
+
+## Create a social publishing thumbnail
+
+After a video job is complete, use:
+
+```text
+/explainer-thumbnail <job-slug> youtube
+```
+
+For a vertical Shorts cover, use `shorts`. The skill studies the finished job, produces three distinct thumbnail concepts and exports the available variants. Actual image files require an image-generation or design provider available to Claude Code; without one, the skill outputs the design briefs/prompts and reports the limitation honestly.
+
+## Audio sync (v0.5.3)
+
+Generate one WAV per scene with `node scripts/generate-voiceover.mjs <slug>`, then render with `node scripts/render-video.mjs <slug>`. The measured segment durations, not Claude's estimated scene durations, now determine the final timeline.

@@ -1,0 +1,25 @@
+{
+  "identity": "premium-editorial-cutout-handdrawn",
+  "default_platform": "youtube",
+  "platforms": {
+    "youtube": {"width": 3840, "height": 2160, "aspect_ratio": "16:9", "format": ["png", "jpg"]},
+    "shorts": {"width": 2160, "height": 3840, "aspect_ratio": "9:16", "format": ["png", "jpg"]}
+  },
+  "design": {
+    "core_formula": "one promise + one hero visual + one tension/contrast + minimal text",
+    "text_words_min": 2,
+    "text_words_max": 5,
+    "supporting_elements_max": 2,
+    "concept_count": 3,
+    "concept_routes": ["subject-stakes", "scale-contrast", "map-evidence-metaphor"],
+    "palette_source": "config/channel-profile.json",
+    "style_reference": "assets/reference-board/",
+    "generate_text_inside_image": false,
+    "fabricate_documentary_photography": false
+  },
+  "output_directory": "jobs/<slug>/thumbnail/",
+  "provider": {
+    "mode": "auto-detect",
+    "note": "Use an image-generation provider actually available in the Claude Code environment. If none exists, return design briefs and prompts; do not claim image files were generated."
+  }
+}

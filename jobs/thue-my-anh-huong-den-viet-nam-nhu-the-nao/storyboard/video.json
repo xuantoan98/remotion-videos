@@ -1,0 +1,4601 @@
+{
+  "project": {
+    "title": "Thuế Mỹ ảnh hưởng đến Việt Nam như thế nào?",
+    "language": "vi-VN",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "brandLabel": "GIẢI THÍCH",
+    "targetDurationSec": 348.36
+  },
+  "scenes": [
+    {
+      "id": "SC01",
+      "template": "hook",
+      "visualRecipe": "collage-build",
+      "durationSec": 9.31,
+      "narration": "Tháng tư năm hai nghìn không trăm hai mươi lăm, Nhà Trắng công bố mức thuế bốn mươi sáu phần trăm với hàng hóa Việt Nam. Nhiều người lo rằng cánh cửa vào thị trường lớn nhất của chúng ta sắp khép lại.",
+      "sourceIds": [
+        "S01"
+      ],
+      "chapter": "MỞ ĐẦU",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "ship",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/container-ship.svg",
+          "alt": "Minh họa tàu container chở hàng",
+          "x": 80,
+          "y": 470,
+          "width": 820,
+          "height": 520,
+          "durationSec": 0.45,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "left",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "flagus",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/flag-us.svg",
+          "alt": "Quốc kỳ Hoa Kỳ (vẽ lại cách điệu)",
+          "x": 1320,
+          "y": 90,
+          "width": 420,
+          "height": 315,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 1.95,
+          "zIndex": 2
+        },
+        {
+          "id": "date",
+          "kind": "text",
+          "text": "Tháng 4/2025",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 1080,
+          "y": 420,
+          "width": 520,
+          "height": 80,
+          "durationSec": 0.7,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 3
+        },
+        {
+          "id": "n46",
+          "kind": "text",
+          "text": "46%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 1080,
+          "y": 520,
+          "width": 560,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 3.15,
+          "zIndex": 4
+        },
+        {
+          "id": "u46",
+          "kind": "path",
+          "x": 1070,
+          "y": 693,
+          "width": 460,
+          "height": 48,
+          "points": [
+            {
+              "x": 20,
+              "y": 22
+            },
+            {
+              "x": 230,
+              "y": 28
+            },
+            {
+              "x": 440,
+              "y": 20
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 4.05,
+          "zIndex": 5
+        },
+        {
+          "id": "gate",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/customs-gate.svg",
+          "alt": "Minh họa trạm hải quan có thanh chắn",
+          "x": 980,
+          "y": 760,
+          "width": 560,
+          "height": 300,
+          "durationSec": 0.45,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "startSec": 5.96,
+          "zIndex": 6
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC01.wav",
+      "audioDurationSec": 9.68
+    },
+    {
+      "id": "SC02",
+      "template": "hook",
+      "visualRecipe": "animated-stat",
+      "durationSec": 12.22,
+      "narration": "Thế nhưng, theo số liệu Hải quan, mười một tháng năm hai nghìn không trăm hai mươi sáu, xuất khẩu của Việt Nam sang Mỹ đạt khoảng một trăm bảy mươi chín tỷ đô la, tăng hai mươi chín phần trăm. Vậy thuế Mỹ rốt cuộc đang ảnh hưởng đến Việt Nam ra sao?",
+      "sourceIds": [
+        "S06"
+      ],
+      "chapter": "MỞ ĐẦU",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "vn",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/flag-vn.svg",
+          "alt": "Quốc kỳ Việt Nam (vẽ lại cách điệu)",
+          "x": 90,
+          "y": 120,
+          "width": 360,
+          "height": 270,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "arr",
+          "kind": "path",
+          "x": 400,
+          "y": 340,
+          "width": 600,
+          "height": 320,
+          "points": [
+            {
+              "x": 20,
+              "y": 300
+            },
+            {
+              "x": 300,
+              "y": 180
+            },
+            {
+              "x": 580,
+              "y": 20
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 12,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 3.79,
+          "zIndex": 2
+        },
+        {
+          "id": "lbl",
+          "kind": "text",
+          "text": "11 tháng 2026",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 110,
+          "y": 420,
+          "width": 560,
+          "height": 80,
+          "durationSec": 0.73,
+          "action": "handwrite",
+          "startSec": 1.44,
+          "zIndex": 3
+        },
+        {
+          "id": "n179",
+          "kind": "text",
+          "text": "179",
+          "styleToken": "number",
+          "textColor": "navy",
+          "align": "left",
+          "x": 1000,
+          "y": 170,
+          "width": 420,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 5.71,
+          "zIndex": 4
+        },
+        {
+          "id": "unit",
+          "kind": "text",
+          "text": "tỷ USD",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 1420,
+          "y": 230,
+          "width": 360,
+          "height": 80,
+          "durationSec": 0.55,
+          "action": "handwrite",
+          "startSec": 6.78,
+          "zIndex": 5
+        },
+        {
+          "id": "pct",
+          "kind": "text",
+          "text": "+29%",
+          "styleToken": "number",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1000,
+          "y": 380,
+          "width": 520,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 7.42,
+          "zIndex": 6
+        },
+        {
+          "id": "q",
+          "kind": "text",
+          "text": "Thuế Mỹ tác động ra sao?",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "center",
+          "x": 520,
+          "y": 830,
+          "width": 900,
+          "height": 90,
+          "durationSec": 1,
+          "action": "handwrite",
+          "startSec": 8.7,
+          "zIndex": 7
+        },
+        {
+          "id": "qc",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 480,
+          "y": 800,
+          "width": 980,
+          "height": 150,
+          "strokeColor": "red",
+          "strokeWidth": 6,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 9.8,
+          "zIndex": 8
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC02.wav",
+      "audioDurationSec": 12.32
+    },
+    {
+      "id": "SC03",
+      "template": "chapter",
+      "visualRecipe": "handwrite",
+      "durationSec": 11.96,
+      "narration": "Trước hết, cần hiểu đúng thuế quan là gì. Thuế quan là khoản thuế đánh vào hàng hóa khi nó đi qua cửa khẩu để vào một quốc gia. Khi một chiếc áo may ở Việt Nam cập cảng Mỹ, hải quan Mỹ sẽ thu thuế trước khi chiếc áo được bán ra.",
+      "sourceIds": [
+        "S01"
+      ],
+      "chapter": "1 · THUẾ QUAN LÀ GÌ",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "chap",
+          "kind": "text",
+          "text": "1 · Thuế quan là gì?",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 100,
+          "y": 60,
+          "width": 700,
+          "height": 80,
+          "durationSec": 0.9,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "shirt",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/tshirt.svg",
+          "alt": "Minh họa áo thun",
+          "x": 100,
+          "y": 330,
+          "width": 460,
+          "height": 345,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 6.32,
+          "zIndex": 2
+        },
+        {
+          "id": "a1",
+          "kind": "path",
+          "x": 550,
+          "y": 460,
+          "width": 370,
+          "height": 60,
+          "points": [
+            {
+              "x": 20,
+              "y": 40
+            },
+            {
+              "x": 210,
+              "y": 20
+            },
+            {
+              "x": 350,
+              "y": 40
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 9,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 7.81,
+          "zIndex": 3
+        },
+        {
+          "id": "gate",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/customs-gate.svg",
+          "alt": "Minh họa trạm hải quan có thanh chắn",
+          "x": 920,
+          "y": 300,
+          "width": 640,
+          "height": 480,
+          "durationSec": 0.45,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "startSec": 4.2,
+          "zIndex": 4
+        },
+        {
+          "id": "def",
+          "kind": "text",
+          "text": "thuế thu tại cửa khẩu",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 960,
+          "y": 820,
+          "width": 700,
+          "height": 80,
+          "durationSec": 0.93,
+          "action": "handwrite",
+          "startSec": 2.5,
+          "zIndex": 5
+        },
+        {
+          "id": "usf",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/flag-us.svg",
+          "alt": "Quốc kỳ Hoa Kỳ (vẽ lại cách điệu)",
+          "x": 1560,
+          "y": 120,
+          "width": 260,
+          "height": 195,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 8.45,
+          "zIndex": 6
+        },
+        {
+          "id": "ud",
+          "kind": "path",
+          "x": 950,
+          "y": 883,
+          "width": 600,
+          "height": 48,
+          "points": [
+            {
+              "x": 20,
+              "y": 22
+            },
+            {
+              "x": 300,
+              "y": 28
+            },
+            {
+              "x": 580,
+              "y": 20
+            }
+          ],
+          "strokeColor": "navy",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 3.53,
+          "zIndex": 7
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC03.wav",
+      "audioDurationSec": 11.76
+    },
+    {
+      "id": "SC04",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 15.51,
+      "narration": "Một điểm nhiều người hiểu nhầm: người nộp khoản thuế này không phải doanh nghiệp Việt Nam, mà là nhà nhập khẩu ở Mỹ. Tuy vậy, chi phí thường bị chia ra: nhà nhập khẩu có thể ép nhà cung cấp Việt Nam giảm giá, hoặc chuyển một phần sang người tiêu dùng Mỹ qua giá bán cao hơn.",
+      "sourceIds": [
+        "S01"
+      ],
+      "chapter": "1 · THUẾ QUAN LÀ GÌ",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "cont",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/container.svg",
+          "alt": "Minh họa một thùng container",
+          "x": 80,
+          "y": 380,
+          "width": 440,
+          "height": 330,
+          "durationSec": 0.45,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "left",
+          "startSec": 1.46,
+          "zIndex": 1
+        },
+        {
+          "id": "who",
+          "kind": "text",
+          "text": "Ai nộp thuế?",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 120,
+          "y": 90,
+          "width": 520,
+          "height": 90,
+          "durationSec": 0.7,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 2
+        },
+        {
+          "id": "imp",
+          "kind": "text",
+          "text": "nhà nhập khẩu Mỹ",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 620,
+          "y": 220,
+          "width": 620,
+          "height": 80,
+          "durationSec": 0.8,
+          "action": "handwrite",
+          "startSec": 4.72,
+          "zIndex": 3
+        },
+        {
+          "id": "ui",
+          "kind": "path",
+          "x": 610,
+          "y": 283,
+          "width": 560,
+          "height": 48,
+          "points": [
+            {
+              "x": 20,
+              "y": 22
+            },
+            {
+              "x": 280,
+              "y": 28
+            },
+            {
+              "x": 540,
+              "y": 20
+            }
+          ],
+          "strokeColor": "navy",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 5.62,
+          "zIndex": 4
+        },
+        {
+          "id": "a1",
+          "kind": "path",
+          "x": 1220,
+          "y": 210,
+          "width": 360,
+          "height": 140,
+          "points": [
+            {
+              "x": 20,
+              "y": 120
+            },
+            {
+              "x": 200,
+              "y": 70
+            },
+            {
+              "x": 340,
+              "y": 20
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 11.5,
+          "zIndex": 5
+        },
+        {
+          "id": "cart",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/shopping-cart.svg",
+          "alt": "Minh họa xe đẩy mua sắm",
+          "x": 1460,
+          "y": 40,
+          "width": 400,
+          "height": 300,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 12.5,
+          "zIndex": 6
+        },
+        {
+          "id": "c1",
+          "kind": "text",
+          "text": "giá bán cao hơn",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 1430,
+          "y": 340,
+          "width": 470,
+          "height": 80,
+          "durationSec": 0.78,
+          "action": "handwrite",
+          "startSec": 13.76,
+          "zIndex": 7
+        },
+        {
+          "id": "a2",
+          "kind": "path",
+          "x": 540,
+          "y": 310,
+          "width": 380,
+          "height": 270,
+          "points": [
+            {
+              "x": 360,
+              "y": 20
+            },
+            {
+              "x": 240,
+              "y": 160
+            },
+            {
+              "x": 20,
+              "y": 250
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 9,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 9.24,
+          "zIndex": 8
+        },
+        {
+          "id": "c2",
+          "kind": "text",
+          "text": "ép giá nhà cung cấp",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 620,
+          "y": 720,
+          "width": 680,
+          "height": 80,
+          "durationSec": 0.88,
+          "action": "handwrite",
+          "startSec": 9.94,
+          "zIndex": 9
+        },
+        {
+          "id": "tag",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/price-tag.svg",
+          "alt": "Minh họa thẻ giá",
+          "x": 1180,
+          "y": 560,
+          "width": 400,
+          "height": 300,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 10.74,
+          "zIndex": 10
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC04.wav",
+      "audioDurationSec": 13.07
+    },
+    {
+      "id": "SC05",
+      "template": "stat",
+      "visualRecipe": "animated-stat",
+      "durationSec": 12.89,
+      "narration": "Vì sao Việt Nam đặc biệt nhạy cảm với thuế Mỹ? Bởi Mỹ là thị trường xuất khẩu lớn nhất của chúng ta. Trong mười một tháng năm nay, Việt Nam bán sang Mỹ khoảng một trăm bảy mươi chín tỷ đô la, nhưng chỉ mua lại khoảng hai mươi mốt tỷ.",
+      "sourceIds": [
+        "S06"
+      ],
+      "chapter": "2 · VÌ SAO MỸ QUAN TRỌNG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "chap",
+          "kind": "text",
+          "text": "2 · Vì sao Mỹ quan trọng?",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 100,
+          "y": 60,
+          "width": 860,
+          "height": 80,
+          "durationSec": 1,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "scale",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/scale.svg",
+          "alt": "Minh họa cân thăng bằng",
+          "x": 560,
+          "y": 330,
+          "width": 800,
+          "height": 600,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 2.53,
+          "zIndex": 2
+        },
+        {
+          "id": "x",
+          "kind": "text",
+          "text": "Xuất sang Mỹ",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 120,
+          "y": 300,
+          "width": 480,
+          "height": 80,
+          "durationSec": 0.7,
+          "action": "handwrite",
+          "startSec": 5.34,
+          "zIndex": 3
+        },
+        {
+          "id": "xn",
+          "kind": "text",
+          "text": "179",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 140,
+          "y": 380,
+          "width": 420,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 8.15,
+          "zIndex": 4
+        },
+        {
+          "id": "m",
+          "kind": "text",
+          "text": "Nhập từ Mỹ",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1400,
+          "y": 220,
+          "width": 460,
+          "height": 80,
+          "durationSec": 0.65,
+          "action": "handwrite",
+          "startSec": 10.5,
+          "zIndex": 5
+        },
+        {
+          "id": "mn",
+          "kind": "text",
+          "text": "21",
+          "styleToken": "number",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1440,
+          "y": 300,
+          "width": 300,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 11.2,
+          "zIndex": 6
+        },
+        {
+          "id": "u",
+          "kind": "text",
+          "text": "tỷ USD · 11 tháng 2026",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "center",
+          "x": 640,
+          "y": 950,
+          "width": 760,
+          "height": 80,
+          "durationSec": 0.95,
+          "action": "handwrite",
+          "startSec": 11.84,
+          "zIndex": 7
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC05.wav",
+      "audioDurationSec": 10.96
+    },
+    {
+      "id": "SC06",
+      "template": "stat",
+      "visualRecipe": "whiteboard-draw",
+      "durationSec": 10.55,
+      "narration": "Khoảng chênh lệch ấy là thặng dư thương mại gần một trăm năm mươi tám tỷ đô la. Với Washington, đây chính là con số gây khó chịu nhất, và cũng là lý do Việt Nam luôn nằm trong nhóm bị chú ý mỗi khi Mỹ bàn chuyện thuế.",
+      "sourceIds": [
+        "S06"
+      ],
+      "chapter": "2 · VÌ SAO MỸ QUAN TRỌNG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "lbl",
+          "kind": "text",
+          "text": "Thặng dư với Mỹ",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 120,
+          "y": 110,
+          "width": 620,
+          "height": 80,
+          "durationSec": 0.78,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "157.7",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 120,
+          "y": 200,
+          "width": 640,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 1.96,
+          "zIndex": 2
+        },
+        {
+          "id": "u",
+          "kind": "text",
+          "text": "tỷ USD",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 780,
+          "y": 270,
+          "width": 300,
+          "height": 80,
+          "durationSec": 0.55,
+          "action": "handwrite",
+          "startSec": 2.97,
+          "zIndex": 3
+        },
+        {
+          "id": "c",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 90,
+          "y": 170,
+          "width": 1010,
+          "height": 250,
+          "strokeColor": "red",
+          "strokeWidth": 7,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 3.62,
+          "zIndex": 4
+        },
+        {
+          "id": "usf",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/flag-us.svg",
+          "alt": "Quốc kỳ Hoa Kỳ (vẽ lại cách điệu)",
+          "x": 1220,
+          "y": 120,
+          "width": 520,
+          "height": 390,
+          "durationSec": 0.45,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "startSec": 3.77,
+          "zIndex": 5
+        },
+        {
+          "id": "mag",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/magnifier.svg",
+          "alt": "Minh họa kính lúp",
+          "x": 1080,
+          "y": 520,
+          "width": 560,
+          "height": 420,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 7.99,
+          "zIndex": 6
+        },
+        {
+          "id": "w",
+          "kind": "text",
+          "text": "tâm điểm chú ý",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 260,
+          "y": 640,
+          "width": 640,
+          "height": 80,
+          "durationSec": 0.75,
+          "action": "handwrite",
+          "startSec": 7.39,
+          "zIndex": 7
+        },
+        {
+          "id": "a",
+          "kind": "path",
+          "x": 860,
+          "y": 660,
+          "width": 270,
+          "height": 60,
+          "points": [
+            {
+              "x": 20,
+              "y": 20
+            },
+            {
+              "x": 150,
+              "y": 40
+            },
+            {
+              "x": 250,
+              "y": 30
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 8.24,
+          "zIndex": 8
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC06.wav",
+      "audioDurationSec": 11.44
+    },
+    {
+      "id": "SC07",
+      "template": "cause-effect",
+      "visualRecipe": "collage-build",
+      "durationSec": 13.91,
+      "narration": "Mức độ phụ thuộc còn lớn hơn khi nhìn vào hàng hóa. Tám tháng đầu năm, riêng nhóm máy tính, điện tử và linh kiện xuất sang Mỹ đã đạt khoảng ba mươi chín tỷ đô la, máy móc thiết bị gần hai mươi tỷ, dệt may gần mười ba tỷ. Phía sau là hàng triệu việc làm trong nhà máy.",
+      "sourceIds": [
+        "S07"
+      ],
+      "chapter": "2 · VÌ SAO MỸ QUAN TRỌNG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "h",
+          "kind": "text",
+          "text": "8 tháng 2026 · sang Mỹ",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 100,
+          "y": 60,
+          "width": 820,
+          "height": 80,
+          "durationSec": 0.95,
+          "action": "handwrite",
+          "startSec": 2.55,
+          "zIndex": 1
+        },
+        {
+          "id": "lap",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/laptop.svg",
+          "alt": "Minh họa máy tính xách tay và điện thoại",
+          "x": 80,
+          "y": 220,
+          "width": 540,
+          "height": 405,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 3.85,
+          "zIndex": 2
+        },
+        {
+          "id": "n1",
+          "kind": "text",
+          "text": "38.7",
+          "styleToken": "number",
+          "textColor": "navy",
+          "align": "left",
+          "x": 170,
+          "y": 640,
+          "width": 420,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 6.66,
+          "zIndex": 3
+        },
+        {
+          "id": "fac",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/factory.svg",
+          "alt": "Minh họa nhà máy",
+          "x": 690,
+          "y": 230,
+          "width": 500,
+          "height": 375,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 7.96,
+          "zIndex": 4
+        },
+        {
+          "id": "n2",
+          "kind": "text",
+          "text": "19.6",
+          "styleToken": "number",
+          "textColor": "blue",
+          "align": "left",
+          "x": 760,
+          "y": 640,
+          "width": 420,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 8.83,
+          "zIndex": 5
+        },
+        {
+          "id": "shirt",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/tshirt.svg",
+          "alt": "Minh họa áo thun",
+          "x": 1320,
+          "y": 230,
+          "width": 460,
+          "height": 345,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 9.7,
+          "zIndex": 6
+        },
+        {
+          "id": "n3",
+          "kind": "text",
+          "text": "12.7",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 1370,
+          "y": 640,
+          "width": 420,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 10.34,
+          "zIndex": 7
+        },
+        {
+          "id": "u",
+          "kind": "text",
+          "text": "tỷ USD",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 820,
+          "y": 860,
+          "width": 300,
+          "height": 80,
+          "durationSec": 0.55,
+          "action": "handwrite",
+          "startSec": 11.24,
+          "zIndex": 8
+        },
+        {
+          "id": "wk",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/worker.svg",
+          "alt": "Minh họa người lao động",
+          "x": 1600,
+          "y": 760,
+          "width": 300,
+          "height": 300,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 11.64,
+          "zIndex": 9
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC07.wav",
+      "audioDurationSec": 13.71
+    },
+    {
+      "id": "SC08",
+      "template": "chapter",
+      "visualRecipe": "timeline-draw",
+      "durationSec": 11.14,
+      "narration": "Bây giờ hãy nhìn lại hai năm thuế quan đầy biến động. Ngày hai tháng tư năm hai nghìn không trăm hai mươi lăm, Mỹ công bố thuế đối ứng với hàng chục nền kinh tế. Việt Nam bị xếp mức bốn mươi sáu phần trăm, thuộc nhóm cao nhất.",
+      "sourceIds": [
+        "S01"
+      ],
+      "chapter": "3 · HAI NĂM BIẾN ĐỘNG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "chap",
+          "kind": "text",
+          "text": "3 · Hai năm biến động",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 100,
+          "y": 60,
+          "width": 760,
+          "height": 80,
+          "durationSec": 0.93,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "line",
+          "kind": "path",
+          "x": 100,
+          "y": 536,
+          "width": 1720,
+          "height": 46,
+          "points": [
+            {
+              "x": 20,
+              "y": 24
+            },
+            {
+              "x": 600,
+              "y": 20
+            },
+            {
+              "x": 1200,
+              "y": 26
+            },
+            {
+              "x": 1700,
+              "y": 22
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 8,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.9,
+          "action": "draw-on",
+          "startSec": 0.99,
+          "zIndex": 2
+        },
+        {
+          "id": "d1",
+          "kind": "shape",
+          "shape": "circle",
+          "x": 220,
+          "y": 536,
+          "width": 44,
+          "height": 44,
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fillColor": "red",
+          "startSec": 2.46,
+          "zIndex": 3
+        },
+        {
+          "id": "t1",
+          "kind": "text",
+          "text": "2/4/2025",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 140,
+          "y": 600,
+          "width": 360,
+          "height": 80,
+          "durationSec": 0.6,
+          "action": "handwrite",
+          "startSec": 2.46,
+          "zIndex": 4
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "46%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 130,
+          "y": 260,
+          "width": 480,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 8.51,
+          "zIndex": 5
+        },
+        {
+          "id": "gate",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/customs-gate.svg",
+          "alt": "Minh họa trạm hải quan có thanh chắn",
+          "x": 700,
+          "y": 200,
+          "width": 480,
+          "height": 330,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 5.59,
+          "zIndex": 6
+        },
+        {
+          "id": "note",
+          "kind": "text",
+          "text": "thuế \"đối ứng\"",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 140,
+          "y": 700,
+          "width": 520,
+          "height": 80,
+          "durationSec": 0.75,
+          "action": "handwrite",
+          "startSec": 6.14,
+          "zIndex": 7
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC08.wav",
+      "audioDurationSec": 10.64
+    },
+    {
+      "id": "SC09",
+      "template": "timeline",
+      "visualRecipe": "timeline-draw",
+      "durationSec": 14.59,
+      "narration": "Mức thuế này được hoãn chín mươi ngày để đàm phán. Đầu tháng bảy, hai bên đạt thỏa thuận khung: hàng Việt Nam chịu hai mươi phần trăm, còn hàng bị coi là trung chuyển qua Việt Nam chịu tới bốn mươi phần trăm. Mức hai mươi phần trăm có hiệu lực từ ngày bảy tháng tám năm hai nghìn không trăm hai mươi lăm.",
+      "sourceIds": [
+        "S02"
+      ],
+      "chapter": "3 · HAI NĂM BIẾN ĐỘNG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "line",
+          "kind": "path",
+          "x": 100,
+          "y": 536,
+          "width": 1720,
+          "height": 46,
+          "points": [
+            {
+              "x": 20,
+              "y": 24
+            },
+            {
+              "x": 600,
+              "y": 20
+            },
+            {
+              "x": 1200,
+              "y": 26
+            },
+            {
+              "x": 1700,
+              "y": 22
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 8,
+          "arrowHead": false,
+          "showHand": false,
+          "durationSec": 0.9,
+          "action": "draw-on",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "d1",
+          "kind": "shape",
+          "shape": "circle",
+          "x": 220,
+          "y": 536,
+          "width": 44,
+          "height": 44,
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fillColor": "red",
+          "startSec": 0.2,
+          "zIndex": 2
+        },
+        {
+          "id": "t1",
+          "kind": "text",
+          "text": "46%",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 160,
+          "y": 600,
+          "width": 220,
+          "height": 80,
+          "durationSec": 0.48,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 3
+        },
+        {
+          "id": "p",
+          "kind": "text",
+          "text": "+90 ngày",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 330,
+          "y": 440,
+          "width": 340,
+          "height": 80,
+          "durationSec": 0.6,
+          "action": "handwrite",
+          "startSec": 0.8,
+          "zIndex": 4
+        },
+        {
+          "id": "d2",
+          "kind": "shape",
+          "shape": "circle",
+          "x": 780,
+          "y": 536,
+          "width": 44,
+          "height": 44,
+          "strokeColor": "navy",
+          "strokeWidth": 8,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fillColor": "navy",
+          "startSec": 3.58,
+          "zIndex": 5
+        },
+        {
+          "id": "t2",
+          "kind": "text",
+          "text": "7/8/2025",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 690,
+          "y": 600,
+          "width": 360,
+          "height": 80,
+          "durationSec": 0.6,
+          "action": "handwrite",
+          "startSec": 11.28,
+          "zIndex": 6
+        },
+        {
+          "id": "n20",
+          "kind": "text",
+          "text": "20%",
+          "styleToken": "number",
+          "textColor": "navy",
+          "align": "left",
+          "x": 650,
+          "y": 260,
+          "width": 420,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 5.08,
+          "zIndex": 7
+        },
+        {
+          "id": "cont",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/container.svg",
+          "alt": "Minh họa một thùng container",
+          "x": 1060,
+          "y": 230,
+          "width": 380,
+          "height": 285,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 7,
+          "zIndex": 8
+        },
+        {
+          "id": "n40",
+          "kind": "text",
+          "text": "40%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 1500,
+          "y": 260,
+          "width": 400,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 8.5,
+          "zIndex": 9
+        },
+        {
+          "id": "ts",
+          "kind": "text",
+          "text": "hàng trung chuyển",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 1160,
+          "y": 640,
+          "width": 640,
+          "height": 80,
+          "durationSec": 0.83,
+          "action": "handwrite",
+          "startSec": 9.4,
+          "zIndex": 10
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 1150,
+          "y": 703,
+          "width": 600,
+          "height": 48,
+          "points": [
+            {
+              "x": 20,
+              "y": 22
+            },
+            {
+              "x": 300,
+              "y": 28
+            },
+            {
+              "x": 580,
+              "y": 20
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 11.98,
+          "zIndex": 11
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC09.wav",
+      "audioDurationSec": 14.39
+    },
+    {
+      "id": "SC10",
+      "template": "timeline",
+      "visualRecipe": "timeline-draw",
+      "durationSec": 13.85,
+      "narration": "Rồi một bước ngoặt đến từ tòa án. Ngày hai mươi tháng hai năm hai nghìn không trăm hai mươi sáu, Tòa án Tối cao Mỹ phán quyết rằng luật về quyền hạn kinh tế khẩn cấp, gọi tắt là IEEPA, không cho phép tổng thống áp các mức thuế này. Từ ngày hai mươi tư tháng hai, hải quan Mỹ ngừng thu.",
+      "sourceIds": [
+        "S03",
+        "S04"
+      ],
+      "chapter": "3 · HAI NĂM BIẾN ĐỘNG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "gavel",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/gavel.svg",
+          "alt": "Minh họa búa phán quyết của tòa án",
+          "x": 120,
+          "y": 200,
+          "width": 640,
+          "height": 480,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "20/2/2026",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 860,
+          "y": 160,
+          "width": 420,
+          "height": 80,
+          "durationSec": 0.62,
+          "action": "handwrite",
+          "startSec": 1.62,
+          "zIndex": 2
+        },
+        {
+          "id": "law",
+          "kind": "text",
+          "text": "IEEPA",
+          "styleToken": "display",
+          "textColor": "navy",
+          "align": "left",
+          "x": 860,
+          "y": 260,
+          "width": 640,
+          "height": 180,
+          "durationSec": 0.45,
+          "action": "scale-in",
+          "startSec": 6,
+          "zIndex": 3
+        },
+        {
+          "id": "x",
+          "kind": "shape",
+          "shape": "line",
+          "x": 850,
+          "y": 340,
+          "width": 520,
+          "height": 10,
+          "strokeColor": "red",
+          "strokeWidth": 14,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 8.51,
+          "zIndex": 4
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "không cho phép áp thuế",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 860,
+          "y": 480,
+          "width": 820,
+          "height": 80,
+          "durationSec": 0.95,
+          "action": "handwrite",
+          "startSec": 8.51,
+          "zIndex": 5
+        },
+        {
+          "id": "gate",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/customs-gate.svg",
+          "alt": "Minh họa trạm hải quan có thanh chắn",
+          "x": 1240,
+          "y": 620,
+          "width": 560,
+          "height": 380,
+          "durationSec": 0.45,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "startSec": 12.06,
+          "zIndex": 6
+        },
+        {
+          "id": "s",
+          "kind": "text",
+          "text": "24/2: ngừng thu",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 300,
+          "y": 800,
+          "width": 600,
+          "height": 80,
+          "durationSec": 0.78,
+          "action": "handwrite",
+          "startSec": 10.6,
+          "zIndex": 7
+        },
+        {
+          "id": "uk",
+          "kind": "path",
+          "x": 850,
+          "y": 543,
+          "width": 660,
+          "height": 48,
+          "points": [
+            {
+              "x": 20,
+              "y": 22
+            },
+            {
+              "x": 330,
+              "y": 28
+            },
+            {
+              "x": 640,
+              "y": 20
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 9.56,
+          "zIndex": 8
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC10.wav",
+      "audioDurationSec": 14.22
+    },
+    {
+      "id": "SC11",
+      "template": "timeline",
+      "visualRecipe": "timeline-draw",
+      "durationSec": 13.81,
+      "narration": "Nhưng thuế không biến mất. Ngay trong ngày phán quyết, Nhà Trắng chuyển sang một công cụ khác là Mục một trăm hai mươi hai, áp thuế toàn cầu tạm thời mười phần trăm. Công cụ này chỉ được dùng tối đa một trăm năm mươi ngày.",
+      "sourceIds": [
+        "S04"
+      ],
+      "chapter": "3 · HAI NĂM BIẾN ĐỘNG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "h",
+          "kind": "text",
+          "text": "Công cụ thay thế",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 100,
+          "y": 70,
+          "width": 660,
+          "height": 80,
+          "durationSec": 0.8,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "sec",
+          "kind": "text",
+          "text": "Mục 122",
+          "styleToken": "display",
+          "textColor": "navy",
+          "align": "left",
+          "x": 100,
+          "y": 170,
+          "width": 760,
+          "height": 180,
+          "durationSec": 0.45,
+          "action": "scale-in",
+          "startSec": 5.25,
+          "zIndex": 2
+        },
+        {
+          "id": "n10",
+          "kind": "text",
+          "text": "10%",
+          "styleToken": "number",
+          "textColor": "blue",
+          "align": "left",
+          "x": 120,
+          "y": 420,
+          "width": 460,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 8.6,
+          "zIndex": 3
+        },
+        {
+          "id": "lbl",
+          "kind": "text",
+          "text": "tạm thời · toàn cầu",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 120,
+          "y": 620,
+          "width": 640,
+          "height": 80,
+          "durationSec": 0.88,
+          "action": "handwrite",
+          "startSec": 7.48,
+          "zIndex": 4
+        },
+        {
+          "id": "ship",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/container-ship.svg",
+          "alt": "Minh họa tàu container chở hàng",
+          "x": 900,
+          "y": 260,
+          "width": 900,
+          "height": 560,
+          "durationSec": 0.45,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "startSec": 2.74,
+          "zIndex": 5
+        },
+        {
+          "id": "d",
+          "kind": "text",
+          "text": "tối đa 150 ngày",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 1060,
+          "y": 860,
+          "width": 560,
+          "height": 80,
+          "durationSec": 0.78,
+          "action": "handwrite",
+          "startSec": 11.11,
+          "zIndex": 6
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 1050,
+          "y": 923,
+          "width": 520,
+          "height": 48,
+          "points": [
+            {
+              "x": 20,
+              "y": 22
+            },
+            {
+              "x": 260,
+              "y": 28
+            },
+            {
+              "x": 500,
+              "y": 20
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 11.99,
+          "zIndex": 7
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC11.wav",
+      "audioDurationSec": 10.96
+    },
+    {
+      "id": "SC12",
+      "template": "timeline",
+      "visualRecipe": "timeline-draw",
+      "durationSec": 13.63,
+      "narration": "Khi thời hạn đó gần hết, Mỹ chuyển sang Mục ba trăm linh một của luật thương mại. Theo các tổng hợp của giới tư vấn thương mại, từ ngày hai mươi tư tháng bảy năm hai nghìn không trăm hai mươi sáu, hàng Việt Nam chịu mức thuế mười hai phẩy năm phần trăm theo cơ chế này.",
+      "sourceIds": [
+        "S05"
+      ],
+      "chapter": "3 · HAI NĂM BIẾN ĐỘNG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "h",
+          "kind": "text",
+          "text": "Sau 150 ngày",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 100,
+          "y": 70,
+          "width": 520,
+          "height": 80,
+          "durationSec": 0.7,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "sec",
+          "kind": "text",
+          "text": "Mục 301",
+          "styleToken": "display",
+          "textColor": "navy",
+          "align": "left",
+          "x": 100,
+          "y": 170,
+          "width": 760,
+          "height": 180,
+          "durationSec": 0.45,
+          "action": "scale-in",
+          "startSec": 1.92,
+          "zIndex": 2
+        },
+        {
+          "id": "doc",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/signing.svg",
+          "alt": "Minh họa văn bản đang được ký",
+          "x": 1080,
+          "y": 140,
+          "width": 620,
+          "height": 465,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 9.37,
+          "zIndex": 3
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "24/7/2026",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 120,
+          "y": 430,
+          "width": 420,
+          "height": 80,
+          "durationSec": 0.62,
+          "action": "handwrite",
+          "startSec": 6.52,
+          "zIndex": 4
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "12.5%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 120,
+          "y": 520,
+          "width": 640,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 10.69,
+          "zIndex": 5
+        },
+        {
+          "id": "c",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 90,
+          "y": 490,
+          "width": 700,
+          "height": 250,
+          "strokeColor": "red",
+          "strokeWidth": 7,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 11.59,
+          "zIndex": 6
+        },
+        {
+          "id": "src",
+          "kind": "text",
+          "text": "(theo tổng hợp của giới tư vấn)",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 900,
+          "y": 760,
+          "width": 900,
+          "height": 80,
+          "durationSec": 1,
+          "action": "handwrite",
+          "startSec": 3.89,
+          "zIndex": 7
+        },
+        {
+          "id": "ar",
+          "kind": "path",
+          "x": 780,
+          "y": 540,
+          "width": 320,
+          "height": 90,
+          "points": [
+            {
+              "x": 300,
+              "y": 20
+            },
+            {
+              "x": 120,
+              "y": 60
+            },
+            {
+              "x": 20,
+              "y": 70
+            }
+          ],
+          "strokeColor": "navy",
+          "strokeWidth": 8,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 4.99,
+          "zIndex": 8
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC12.wav",
+      "audioDurationSec": 11.86
+    },
+    {
+      "id": "SC13",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 12.08,
+      "narration": "Đến ngày hai mươi lăm tháng mười một, Văn phòng Đại diện Thương mại Mỹ công bố kết quả một cuộc điều tra về tình trạng dư thừa công suất, đề xuất áp thêm thuế lên tới ba mươi lăm phần trăm với hàng Việt Nam, và có thể giảm xuống hai mươi phần trăm nếu hai bên đạt được thỏa thuận.",
+      "sourceIds": [
+        "S05"
+      ],
+      "chapter": "3 · HAI NĂM BIẾN ĐỘNG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "mag",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/magnifier.svg",
+          "alt": "Minh họa kính lúp",
+          "x": 80,
+          "y": 160,
+          "width": 560,
+          "height": 420,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 3.62,
+          "zIndex": 1
+        },
+        {
+          "id": "fac",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/factory.svg",
+          "alt": "Minh họa nhà máy",
+          "x": 300,
+          "y": 520,
+          "width": 520,
+          "height": 390,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 4.72,
+          "zIndex": 2
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "25/11/2026 · đề xuất",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 900,
+          "y": 110,
+          "width": 760,
+          "height": 80,
+          "durationSec": 0.9,
+          "action": "handwrite",
+          "startSec": 0.32,
+          "zIndex": 3
+        },
+        {
+          "id": "n35",
+          "kind": "text",
+          "text": "tới 35%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 900,
+          "y": 220,
+          "width": 900,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 6.74,
+          "zIndex": 4
+        },
+        {
+          "id": "a",
+          "kind": "path",
+          "x": 1100,
+          "y": 420,
+          "width": 100,
+          "height": 250,
+          "points": [
+            {
+              "x": 20,
+              "y": 20
+            },
+            {
+              "x": 50,
+              "y": 140
+            },
+            {
+              "x": 80,
+              "y": 230
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 10,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 8.94,
+          "zIndex": 5
+        },
+        {
+          "id": "n20",
+          "kind": "text",
+          "text": "20%",
+          "styleToken": "number",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1120,
+          "y": 660,
+          "width": 420,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 9.31,
+          "zIndex": 6
+        },
+        {
+          "id": "c",
+          "kind": "text",
+          "text": "nếu có thỏa thuận",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1500,
+          "y": 720,
+          "width": 400,
+          "height": 80,
+          "durationSec": 0.83,
+          "action": "handwrite",
+          "startSec": 10.05,
+          "zIndex": 7
+        },
+        {
+          "id": "cc",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 1090,
+          "y": 640,
+          "width": 480,
+          "height": 220,
+          "strokeColor": "blue",
+          "strokeWidth": 6,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 10.98,
+          "zIndex": 8
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC13.wav",
+      "audioDurationSec": 13.63
+    },
+    {
+      "id": "SC14",
+      "template": "stat",
+      "visualRecipe": "handwrite",
+      "durationSec": 11.15,
+      "narration": "Cần nói rõ: con số ba mươi lăm phần trăm hiện mới chỉ là đề xuất, chưa có hiệu lực. Hạn góp ý kéo dài đến ngày năm tháng một năm hai nghìn không trăm hai mươi bảy, và mức cuối cùng có thể thay đổi.",
+      "sourceIds": [
+        "S05"
+      ],
+      "chapter": "3 · HAI NĂM BIẾN ĐỘNG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "35%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 140,
+          "y": 200,
+          "width": 520,
+          "height": 180,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "startSec": 1.09,
+          "zIndex": 1
+        },
+        {
+          "id": "c",
+          "kind": "shape",
+          "shape": "circle",
+          "x": 100,
+          "y": 130,
+          "width": 600,
+          "height": 320,
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 1.64,
+          "zIndex": 2
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "mới là đề xuất",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 760,
+          "y": 250,
+          "width": 600,
+          "height": 80,
+          "durationSec": 0.75,
+          "action": "handwrite",
+          "startSec": 2.45,
+          "zIndex": 3
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 750,
+          "y": 313,
+          "width": 560,
+          "height": 48,
+          "points": [
+            {
+              "x": 20,
+              "y": 22
+            },
+            {
+              "x": 280,
+              "y": 28
+            },
+            {
+              "x": 540,
+              "y": 20
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 3.3,
+          "zIndex": 4
+        },
+        {
+          "id": "doc",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/signing.svg",
+          "alt": "Minh họa văn bản đang được ký",
+          "x": 120,
+          "y": 520,
+          "width": 520,
+          "height": 390,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 4.49,
+          "zIndex": 5
+        },
+        {
+          "id": "h",
+          "kind": "text",
+          "text": "hạn góp ý: 5/1/2027",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 760,
+          "y": 640,
+          "width": 760,
+          "height": 80,
+          "durationSec": 0.88,
+          "action": "handwrite",
+          "startSec": 6.08,
+          "zIndex": 6
+        },
+        {
+          "id": "q",
+          "kind": "path",
+          "x": 740,
+          "y": 770,
+          "width": 740,
+          "height": 55,
+          "points": [
+            {
+              "x": 20,
+              "y": 30
+            },
+            {
+              "x": 360,
+              "y": 20
+            },
+            {
+              "x": 720,
+              "y": 35
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 6,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 8.81,
+          "zIndex": 7
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC14.wav",
+      "audioDurationSec": 9.6
+    },
+    {
+      "id": "SC15",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 10.06,
+      "narration": "Vậy những thay đổi đó tác động đến nền kinh tế như thế nào? Cơ chế đầu tiên là giá. Khi thuế tăng, hàng Việt Nam đến tay người mua Mỹ đắt hơn, và đơn hàng có thể chuyển sang những nước chịu thuế thấp hơn.",
+      "sourceIds": [
+        "S01"
+      ],
+      "chapter": "4 · ẢNH HƯỞNG THẾ NÀO",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "chap",
+          "kind": "text",
+          "text": "4 · Ảnh hưởng thế nào?",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 100,
+          "y": 60,
+          "width": 820,
+          "height": 80,
+          "durationSec": 0.95,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "tag",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/price-tag.svg",
+          "alt": "Minh họa thẻ giá",
+          "x": 140,
+          "y": 260,
+          "width": 520,
+          "height": 390,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 3.61,
+          "zIndex": 2
+        },
+        {
+          "id": "up",
+          "kind": "path",
+          "x": 680,
+          "y": 280,
+          "width": 160,
+          "height": 380,
+          "points": [
+            {
+              "x": 20,
+              "y": 360
+            },
+            {
+              "x": 80,
+              "y": 180
+            },
+            {
+              "x": 140,
+              "y": 20
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 12,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 4.02,
+          "zIndex": 3
+        },
+        {
+          "id": "g",
+          "kind": "text",
+          "text": "giá cao hơn",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 860,
+          "y": 320,
+          "width": 480,
+          "height": 80,
+          "durationSec": 0.68,
+          "action": "handwrite",
+          "startSec": 6.26,
+          "zIndex": 4
+        },
+        {
+          "id": "cart",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/shopping-cart.svg",
+          "alt": "Minh họa xe đẩy mua sắm",
+          "x": 1340,
+          "y": 220,
+          "width": 480,
+          "height": 360,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 5.65,
+          "zIndex": 5
+        },
+        {
+          "id": "mv",
+          "kind": "path",
+          "x": 800,
+          "y": 720,
+          "width": 720,
+          "height": 60,
+          "points": [
+            {
+              "x": 20,
+              "y": 40
+            },
+            {
+              "x": 350,
+              "y": 20
+            },
+            {
+              "x": 700,
+              "y": 40
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 9,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 6.87,
+          "zIndex": 6
+        },
+        {
+          "id": "d",
+          "kind": "text",
+          "text": "đơn hàng dịch chuyển",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 860,
+          "y": 800,
+          "width": 760,
+          "height": 80,
+          "durationSec": 0.9,
+          "action": "handwrite",
+          "startSec": 7.57,
+          "zIndex": 7
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC15.wav",
+      "audioDurationSec": 9.76
+    },
+    {
+      "id": "SC16",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 14.11,
+      "narration": "Nhưng điều quan trọng không chỉ là mức thuế của Việt Nam, mà là mức thuế so với đối thủ. Nếu mọi nước đều bị đánh thuế tương tự, lợi thế tương đối của hàng Việt Nam gần như không đổi. Còn nếu Việt Nam chịu thuế cao hơn, đơn hàng sẽ dễ dàng chảy đi nơi khác.",
+      "sourceIds": [
+        "S01"
+      ],
+      "chapter": "4 · ẢNH HƯỞNG THẾ NÀO",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "h",
+          "kind": "text",
+          "text": "Thuế so với đối thủ",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 120,
+          "y": 70,
+          "width": 760,
+          "height": 80,
+          "durationSec": 0.88,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "vn",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/flag-vn.svg",
+          "alt": "Quốc kỳ Việt Nam (vẽ lại cách điệu)",
+          "x": 160,
+          "y": 300,
+          "width": 400,
+          "height": 300,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 6.66,
+          "zIndex": 2
+        },
+        {
+          "id": "b1",
+          "kind": "shape",
+          "shape": "rectangle",
+          "x": 230,
+          "y": 640,
+          "width": 240,
+          "height": 120,
+          "strokeColor": "navy",
+          "strokeWidth": 6,
+          "durationSec": 0.45,
+          "action": "scale-in",
+          "fillColor": "navy",
+          "startSec": 1.57,
+          "zIndex": 3
+        },
+        {
+          "id": "vs",
+          "kind": "text",
+          "text": "so với",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 760,
+          "y": 450,
+          "width": 300,
+          "height": 80,
+          "durationSec": 0.55,
+          "action": "handwrite",
+          "startSec": 3.65,
+          "zIndex": 4
+        },
+        {
+          "id": "b2",
+          "kind": "shape",
+          "shape": "rectangle",
+          "x": 1260,
+          "y": 640,
+          "width": 240,
+          "height": 120,
+          "strokeColor": "secondary",
+          "strokeWidth": 6,
+          "durationSec": 0.45,
+          "action": "scale-in",
+          "fillColor": "secondary",
+          "startSec": 4.81,
+          "zIndex": 5
+        },
+        {
+          "id": "o",
+          "kind": "text",
+          "text": "nước cạnh tranh",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 1160,
+          "y": 520,
+          "width": 560,
+          "height": 80,
+          "durationSec": 0.78,
+          "action": "handwrite",
+          "startSec": 5.36,
+          "zIndex": 6
+        },
+        {
+          "id": "b3",
+          "kind": "shape",
+          "shape": "rectangle",
+          "x": 230,
+          "y": 460,
+          "width": 240,
+          "height": 300,
+          "strokeColor": "red",
+          "strokeWidth": 6,
+          "durationSec": 0.45,
+          "action": "scale-in",
+          "fillColor": "red",
+          "startSec": 10.35,
+          "zIndex": 7
+        },
+        {
+          "id": "a",
+          "kind": "path",
+          "x": 480,
+          "y": 500,
+          "width": 760,
+          "height": 220,
+          "points": [
+            {
+              "x": 20,
+              "y": 20
+            },
+            {
+              "x": 370,
+              "y": 100
+            },
+            {
+              "x": 740,
+              "y": 200
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 11.28,
+          "zIndex": 8
+        },
+        {
+          "id": "r",
+          "kind": "text",
+          "text": "đơn hàng chảy đi",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 700,
+          "y": 860,
+          "width": 600,
+          "height": 80,
+          "durationSec": 0.8,
+          "action": "handwrite",
+          "startSec": 12.44,
+          "zIndex": 9
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC16.wav",
+      "audioDurationSec": 12.88
+    },
+    {
+      "id": "SC17",
+      "template": "photo-callout",
+      "visualRecipe": "collage-build",
+      "durationSec": 10.76,
+      "narration": "Những ngành chịu áp lực rõ nhất là các ngành thâm dụng lao động và có biên lợi nhuận mỏng như dệt may, giày dép và đồ gỗ. Ở đây, chỉ vài phần trăm chi phí tăng thêm cũng có thể quyết định khách hàng ký hợp đồng ở Việt Nam hay ở nước khác.",
+      "sourceIds": [
+        "S07"
+      ],
+      "chapter": "4 · ẢNH HƯỞNG THẾ NÀO",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "shirt",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/tshirt.svg",
+          "alt": "Minh họa áo thun",
+          "x": 90,
+          "y": 200,
+          "width": 480,
+          "height": 360,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 3.79,
+          "zIndex": 1
+        },
+        {
+          "id": "l1",
+          "kind": "text",
+          "text": "dệt may",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 220,
+          "y": 580,
+          "width": 320,
+          "height": 80,
+          "durationSec": 0.58,
+          "action": "handwrite",
+          "startSec": 4.34,
+          "zIndex": 2
+        },
+        {
+          "id": "shoe",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/sneaker.svg",
+          "alt": "Minh họa giày thể thao",
+          "x": 690,
+          "y": 200,
+          "width": 520,
+          "height": 390,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 4.16,
+          "zIndex": 3
+        },
+        {
+          "id": "l2",
+          "kind": "text",
+          "text": "giày dép",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 830,
+          "y": 580,
+          "width": 340,
+          "height": 80,
+          "durationSec": 0.6,
+          "action": "handwrite",
+          "startSec": 4.71,
+          "zIndex": 4
+        },
+        {
+          "id": "chair",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/chair.svg",
+          "alt": "Minh họa ghế gỗ",
+          "x": 1330,
+          "y": 180,
+          "width": 480,
+          "height": 360,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 4.71,
+          "zIndex": 5
+        },
+        {
+          "id": "l3",
+          "kind": "text",
+          "text": "đồ gỗ",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 1480,
+          "y": 580,
+          "width": 260,
+          "height": 80,
+          "durationSec": 0.53,
+          "action": "handwrite",
+          "startSec": 5.26,
+          "zIndex": 6
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "biên lợi nhuận mỏng",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "center",
+          "x": 560,
+          "y": 760,
+          "width": 800,
+          "height": 80,
+          "durationSec": 0.88,
+          "action": "handwrite",
+          "startSec": 2.88,
+          "zIndex": 7
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 620,
+          "y": 823,
+          "width": 680,
+          "height": 48,
+          "points": [
+            {
+              "x": 20,
+              "y": 22
+            },
+            {
+              "x": 340,
+              "y": 28
+            },
+            {
+              "x": 660,
+              "y": 20
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 3.86,
+          "zIndex": 8
+        },
+        {
+          "id": "wk",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/worker.svg",
+          "alt": "Minh họa người lao động",
+          "x": 1600,
+          "y": 740,
+          "width": 300,
+          "height": 320,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 7.82,
+          "zIndex": 9
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC17.wav",
+      "audioDurationSec": 11.36
+    },
+    {
+      "id": "SC18",
+      "template": "photo-callout",
+      "visualRecipe": "cutout-reveal",
+      "durationSec": 12.95,
+      "narration": "Thực tế năm hai nghìn không trăm hai mươi sáu cho thấy sự phân hóa. Số liệu năm tháng đầu năm ghi nhận xuất khẩu dệt may sang Mỹ chỉ tăng khoảng một phần trăm, còn gỗ và sản phẩm gỗ giảm gần tám phần trăm, trong khi hàng điện tử tăng rất mạnh.",
+      "sourceIds": [
+        "S07"
+      ],
+      "chapter": "4 · ẢNH HƯỞNG THẾ NÀO",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "h",
+          "kind": "text",
+          "text": "5 tháng đầu 2026",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 100,
+          "y": 70,
+          "width": 640,
+          "height": 80,
+          "durationSec": 0.8,
+          "action": "handwrite",
+          "startSec": 3.81,
+          "zIndex": 1
+        },
+        {
+          "id": "shirt",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/tshirt.svg",
+          "alt": "Minh họa áo thun",
+          "x": 100,
+          "y": 230,
+          "width": 420,
+          "height": 315,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 5.62,
+          "zIndex": 2
+        },
+        {
+          "id": "n1",
+          "kind": "text",
+          "text": "+1.3%",
+          "styleToken": "number",
+          "textColor": "navy",
+          "align": "left",
+          "x": 120,
+          "y": 580,
+          "width": 520,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 7.21,
+          "zIndex": 3
+        },
+        {
+          "id": "chair",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/chair.svg",
+          "alt": "Minh họa ghế gỗ",
+          "x": 700,
+          "y": 230,
+          "width": 420,
+          "height": 315,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 8.12,
+          "zIndex": 4
+        },
+        {
+          "id": "n2",
+          "kind": "text",
+          "text": "-8%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 760,
+          "y": 580,
+          "width": 420,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 9.48,
+          "zIndex": 5
+        },
+        {
+          "id": "lap",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/laptop.svg",
+          "alt": "Minh họa máy tính xách tay và điện thoại",
+          "x": 1300,
+          "y": 230,
+          "width": 480,
+          "height": 360,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 10.84,
+          "zIndex": 6
+        },
+        {
+          "id": "up",
+          "kind": "path",
+          "x": 1400,
+          "y": 580,
+          "width": 280,
+          "height": 200,
+          "points": [
+            {
+              "x": 20,
+              "y": 180
+            },
+            {
+              "x": 140,
+              "y": 100
+            },
+            {
+              "x": 260,
+              "y": 20
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 14,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 11.52,
+          "zIndex": 7
+        },
+        {
+          "id": "n3",
+          "kind": "text",
+          "text": "tăng mạnh",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1400,
+          "y": 800,
+          "width": 420,
+          "height": 80,
+          "durationSec": 0.62,
+          "action": "handwrite",
+          "startSec": 12.22,
+          "zIndex": 8
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC18.wav",
+      "audioDurationSec": 12.16
+    },
+    {
+      "id": "SC19",
+      "template": "chapter",
+      "visualRecipe": "cutout-reveal",
+      "durationSec": 10.81,
+      "narration": "Có một khái niệm quyết định số phận của rất nhiều lô hàng: xuất xứ. Theo quy tắc của hải quan Mỹ, một sản phẩm được lắp ráp ở Việt Nam chưa chắc đã được coi là hàng Việt Nam.",
+      "sourceIds": [
+        "S08"
+      ],
+      "chapter": "5 · XUẤT XỨ LÀ CHÌA KHÓA",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "chap",
+          "kind": "text",
+          "text": "5 · Xuất xứ là chìa khóa",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 100,
+          "y": 60,
+          "width": 860,
+          "height": 80,
+          "durationSec": 1,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "cont",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/container.svg",
+          "alt": "Minh họa một thùng container",
+          "x": 120,
+          "y": 260,
+          "width": 620,
+          "height": 465,
+          "durationSec": 0.45,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "left",
+          "startSec": 2.73,
+          "zIndex": 2
+        },
+        {
+          "id": "mag",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/magnifier.svg",
+          "alt": "Minh họa kính lúp",
+          "x": 520,
+          "y": 180,
+          "width": 520,
+          "height": 390,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 3.24,
+          "zIndex": 3
+        },
+        {
+          "id": "o",
+          "kind": "text",
+          "text": "Xuất xứ?",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 1140,
+          "y": 280,
+          "width": 600,
+          "height": 120,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "startSec": 3.24,
+          "zIndex": 4
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "lắp ráp ≠ xuất xứ",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 1140,
+          "y": 470,
+          "width": 700,
+          "height": 80,
+          "durationSec": 0.83,
+          "action": "handwrite",
+          "startSec": 6.52,
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 1130,
+          "y": 533,
+          "width": 600,
+          "height": 48,
+          "points": [
+            {
+              "x": 20,
+              "y": 22
+            },
+            {
+              "x": 300,
+              "y": 28
+            },
+            {
+              "x": 580,
+              "y": 20
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 7.45,
+          "zIndex": 6
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC19.wav",
+      "audioDurationSec": 8.48
+    },
+    {
+      "id": "SC20",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 9.88,
+      "narration": "Nếu phần lớn giá trị và công đoạn chính nằm ở nước khác, rồi hàng chỉ đi qua Việt Nam để đổi nhãn, Mỹ có thể coi đó là hàng trung chuyển và áp mức thuế cao hơn. Đó là lý do thỏa thuận khung năm hai nghìn không trăm hai mươi lăm có mức bốn mươi phần trăm cho hàng trung chuyển.",
+      "sourceIds": [
+        "S02",
+        "S08"
+      ],
+      "chapter": "5 · XUẤT XỨ LÀ CHÌA KHÓA",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "c1",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/container.svg",
+          "alt": "Minh họa một thùng container",
+          "x": 80,
+          "y": 300,
+          "width": 380,
+          "height": 285,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 1.55,
+          "zIndex": 1
+        },
+        {
+          "id": "l1",
+          "kind": "text",
+          "text": "nước thứ ba",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 110,
+          "y": 600,
+          "width": 400,
+          "height": 80,
+          "durationSec": 0.68,
+          "action": "handwrite",
+          "startSec": 2.1,
+          "zIndex": 2
+        },
+        {
+          "id": "r1",
+          "kind": "path",
+          "x": 450,
+          "y": 380,
+          "width": 330,
+          "height": 80,
+          "points": [
+            {
+              "x": 20,
+              "y": 60
+            },
+            {
+              "x": 170,
+              "y": 20
+            },
+            {
+              "x": 310,
+              "y": 60
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 9,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 2.28,
+          "zIndex": 3
+        },
+        {
+          "id": "vn",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/flag-vn.svg",
+          "alt": "Quốc kỳ Việt Nam (vẽ lại cách điệu)",
+          "x": 760,
+          "y": 260,
+          "width": 400,
+          "height": 300,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 2.57,
+          "zIndex": 4
+        },
+        {
+          "id": "l2",
+          "kind": "text",
+          "text": "chỉ đổi nhãn",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 820,
+          "y": 600,
+          "width": 420,
+          "height": 80,
+          "durationSec": 0.7,
+          "action": "handwrite",
+          "startSec": 3.01,
+          "zIndex": 5
+        },
+        {
+          "id": "r2",
+          "kind": "path",
+          "x": 1150,
+          "y": 380,
+          "width": 320,
+          "height": 80,
+          "points": [
+            {
+              "x": 20,
+              "y": 60
+            },
+            {
+              "x": 160,
+              "y": 20
+            },
+            {
+              "x": 300,
+              "y": 60
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 9,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 3.74,
+          "zIndex": 6
+        },
+        {
+          "id": "gate",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/customs-gate.svg",
+          "alt": "Minh họa trạm hải quan có thanh chắn",
+          "x": 1440,
+          "y": 280,
+          "width": 440,
+          "height": 330,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 4.76,
+          "zIndex": 7
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "40%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 1460,
+          "y": 640,
+          "width": 400,
+          "height": 180,
+          "durationSec": 0.8,
+          "action": "counter",
+          "startSec": 7.96,
+          "zIndex": 8
+        },
+        {
+          "id": "c",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 760,
+          "y": 580,
+          "width": 500,
+          "height": 130,
+          "strokeColor": "red",
+          "strokeWidth": 6,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 3.81,
+          "zIndex": 9
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC20.wav",
+      "audioDurationSec": 13.16
+    },
+    {
+      "id": "SC21",
+      "template": "photo-callout",
+      "visualRecipe": "collage-build",
+      "durationSec": 13.27,
+      "narration": "Với doanh nghiệp, điều này có nghĩa là hồ sơ xuất xứ minh bạch trở thành một lợi thế cạnh tranh. Nhà máy nào chứng minh được nguyên liệu, công đoạn và giá trị gia tăng tại Việt Nam sẽ giữ được khách hàng tốt hơn.",
+      "sourceIds": [
+        "S08"
+      ],
+      "chapter": "5 · XUẤT XỨ LÀ CHÌA KHÓA",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "fac",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/factory.svg",
+          "alt": "Minh họa nhà máy",
+          "x": 90,
+          "y": 260,
+          "width": 620,
+          "height": 465,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "doc",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/signing.svg",
+          "alt": "Minh họa văn bản đang được ký",
+          "x": 760,
+          "y": 200,
+          "width": 540,
+          "height": 405,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 4.6,
+          "zIndex": 2
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "hồ sơ minh bạch",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 1320,
+          "y": 260,
+          "width": 560,
+          "height": 80,
+          "durationSec": 0.78,
+          "action": "handwrite",
+          "startSec": 2.14,
+          "zIndex": 3
+        },
+        {
+          "id": "i1",
+          "kind": "text",
+          "text": "· nguyên liệu",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 1340,
+          "y": 380,
+          "width": 500,
+          "height": 80,
+          "durationSec": 0.73,
+          "action": "handwrite",
+          "startSec": 7.33,
+          "zIndex": 4
+        },
+        {
+          "id": "i2",
+          "kind": "text",
+          "text": "· công đoạn",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 1340,
+          "y": 470,
+          "width": 500,
+          "height": 80,
+          "durationSec": 0.68,
+          "action": "handwrite",
+          "startSec": 7.87,
+          "zIndex": 5
+        },
+        {
+          "id": "i3",
+          "kind": "text",
+          "text": "· giá trị gia tăng",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 1340,
+          "y": 560,
+          "width": 540,
+          "height": 80,
+          "durationSec": 0.85,
+          "action": "handwrite",
+          "startSec": 8.69,
+          "zIndex": 6
+        },
+        {
+          "id": "c",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 1290,
+          "y": 230,
+          "width": 600,
+          "height": 140,
+          "strokeColor": "blue",
+          "strokeWidth": 6,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 10.88,
+          "zIndex": 7
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC21.wav",
+      "audioDurationSec": 9.44
+    },
+    {
+      "id": "SC22",
+      "template": "chapter",
+      "visualRecipe": "whiteboard-draw",
+      "durationSec": 6.55,
+      "narration": "Quay lại câu hỏi ban đầu: vì sao thuế tăng mà xuất khẩu sang Mỹ vẫn lập kỷ lục? Có ba lý do đáng chú ý.",
+      "sourceIds": [
+        "S06"
+      ],
+      "chapter": "6 · VÌ SAO VẪN TĂNG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "chap",
+          "kind": "text",
+          "text": "6 · Vì sao vẫn tăng?",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 100,
+          "y": 60,
+          "width": 760,
+          "height": 80,
+          "durationSec": 0.9,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "ship",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/container-ship.svg",
+          "alt": "Minh họa tàu container chở hàng",
+          "x": 140,
+          "y": 300,
+          "width": 900,
+          "height": 560,
+          "durationSec": 0.45,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "left",
+          "startSec": 2.42,
+          "zIndex": 2
+        },
+        {
+          "id": "up",
+          "kind": "path",
+          "x": 1130,
+          "y": 310,
+          "width": 450,
+          "height": 530,
+          "points": [
+            {
+              "x": 20,
+              "y": 510
+            },
+            {
+              "x": 220,
+              "y": 290
+            },
+            {
+              "x": 430,
+              "y": 20
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 14,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 3.55,
+          "zIndex": 3
+        },
+        {
+          "id": "n",
+          "kind": "text",
+          "text": "3 lý do",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 1260,
+          "y": 160,
+          "width": 560,
+          "height": 120,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "startSec": 4.45,
+          "zIndex": 4
+        },
+        {
+          "id": "c",
+          "kind": "shape",
+          "shape": "circle",
+          "x": 1230,
+          "y": 120,
+          "width": 480,
+          "height": 200,
+          "strokeColor": "red",
+          "strokeWidth": 7,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 5,
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC22.wav",
+      "audioDurationSec": 5.68
+    },
+    {
+      "id": "SC23",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 14.13,
+      "narration": "Thứ nhất, thuế áp lên rất nhiều nước cùng lúc, nên lợi thế tương đối của Việt Nam không mất đi. Thứ hai, nhiều nhà nhập khẩu đẩy nhanh đơn hàng để tránh rủi ro thuế tăng thêm. Thứ ba, làn sóng đầu tư vào điện tử và linh kiện khiến kim ngạch nhóm hàng này tăng vọt.",
+      "sourceIds": [
+        "S06",
+        "S07"
+      ],
+      "chapter": "6 · VÌ SAO VẪN TĂNG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "o1",
+          "kind": "text",
+          "text": "1",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 120,
+          "y": 120,
+          "width": 160,
+          "height": 180,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "t1",
+          "kind": "text",
+          "text": "nhiều nước cùng chịu thuế",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "left",
+          "x": 300,
+          "y": 170,
+          "width": 900,
+          "height": 80,
+          "durationSec": 1,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 2
+        },
+        {
+          "id": "vn",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/flag-vn.svg",
+          "alt": "Quốc kỳ Việt Nam (vẽ lại cách điệu)",
+          "x": 1300,
+          "y": 70,
+          "width": 300,
+          "height": 225,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 2.5,
+          "zIndex": 3
+        },
+        {
+          "id": "o2",
+          "kind": "text",
+          "text": "2",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 120,
+          "y": 400,
+          "width": 160,
+          "height": 180,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "startSec": 4.81,
+          "zIndex": 4
+        },
+        {
+          "id": "t2",
+          "kind": "text",
+          "text": "đẩy nhanh đơn hàng",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "left",
+          "x": 300,
+          "y": 450,
+          "width": 760,
+          "height": 80,
+          "durationSec": 0.85,
+          "action": "handwrite",
+          "startSec": 6.2,
+          "zIndex": 5
+        },
+        {
+          "id": "cont",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/container.svg",
+          "alt": "Minh họa một thùng container",
+          "x": 1180,
+          "y": 360,
+          "width": 340,
+          "height": 255,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 6.67,
+          "zIndex": 6
+        },
+        {
+          "id": "o3",
+          "kind": "text",
+          "text": "3",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 120,
+          "y": 680,
+          "width": 160,
+          "height": 180,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "startSec": 8.75,
+          "zIndex": 7
+        },
+        {
+          "id": "t3",
+          "kind": "text",
+          "text": "điện tử bùng nổ",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "left",
+          "x": 300,
+          "y": 730,
+          "width": 640,
+          "height": 80,
+          "durationSec": 0.78,
+          "action": "handwrite",
+          "startSec": 10.37,
+          "zIndex": 8
+        },
+        {
+          "id": "lap",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/laptop.svg",
+          "alt": "Minh họa máy tính xách tay và điện thoại",
+          "x": 1100,
+          "y": 640,
+          "width": 520,
+          "height": 390,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 11.76,
+          "zIndex": 9
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 290,
+          "y": 793,
+          "width": 600,
+          "height": 48,
+          "points": [
+            {
+              "x": 20,
+              "y": 22
+            },
+            {
+              "x": 300,
+              "y": 28
+            },
+            {
+              "x": 580,
+              "y": 20
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 12.92,
+          "zIndex": 10
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC23.wav",
+      "audioDurationSec": 13.15
+    },
+    {
+      "id": "SC24",
+      "template": "comparison",
+      "visualRecipe": "comparison-build",
+      "durationSec": 12.13,
+      "narration": "Nhưng con số tổng lớn có thể che khuất những điểm yếu. Phần lớn đà tăng đến từ nhóm điện tử, nơi doanh nghiệp vốn đầu tư nước ngoài chiếm tỷ trọng lớn. Trong khi đó, nhiều doanh nghiệp nội trong các ngành truyền thống vẫn đang chật vật giữ đơn hàng.",
+      "sourceIds": [
+        "S07"
+      ],
+      "chapter": "6 · VÌ SAO VẪN TĂNG",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "lap",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/laptop.svg",
+          "alt": "Minh họa máy tính xách tay và điện thoại",
+          "x": 120,
+          "y": 200,
+          "width": 620,
+          "height": 465,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 3.91,
+          "zIndex": 1
+        },
+        {
+          "id": "up",
+          "kind": "path",
+          "x": 340,
+          "y": 620,
+          "width": 300,
+          "height": 160,
+          "points": [
+            {
+              "x": 20,
+              "y": 140
+            },
+            {
+              "x": 140,
+              "y": 100
+            },
+            {
+              "x": 280,
+              "y": 20
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 12,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 2.59,
+          "zIndex": 2
+        },
+        {
+          "id": "l1",
+          "kind": "text",
+          "text": "điện tử: tăng mạnh",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 140,
+          "y": 800,
+          "width": 680,
+          "height": 80,
+          "durationSec": 0.85,
+          "action": "handwrite",
+          "startSec": 5.23,
+          "zIndex": 3
+        },
+        {
+          "id": "div",
+          "kind": "path",
+          "x": 938,
+          "y": 140,
+          "width": 47,
+          "height": 800,
+          "points": [
+            {
+              "x": 22,
+              "y": 20
+            },
+            {
+              "x": 27,
+              "y": 400
+            },
+            {
+              "x": 20,
+              "y": 780
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 6,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 7.2,
+          "zIndex": 4
+        },
+        {
+          "id": "chair",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/chair.svg",
+          "alt": "Minh họa ghế gỗ",
+          "x": 1140,
+          "y": 160,
+          "width": 420,
+          "height": 315,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 9.18,
+          "zIndex": 5
+        },
+        {
+          "id": "shoe",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/sneaker.svg",
+          "alt": "Minh họa giày thể thao",
+          "x": 1440,
+          "y": 380,
+          "width": 420,
+          "height": 315,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 9.73,
+          "zIndex": 6
+        },
+        {
+          "id": "fl",
+          "kind": "path",
+          "x": 1140,
+          "y": 660,
+          "width": 440,
+          "height": 60,
+          "points": [
+            {
+              "x": 20,
+              "y": 20
+            },
+            {
+              "x": 220,
+              "y": 40
+            },
+            {
+              "x": 420,
+              "y": 30
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 10.28,
+          "zIndex": 7
+        },
+        {
+          "id": "l2",
+          "kind": "text",
+          "text": "ngành truyền thống: chật vật",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 1020,
+          "y": 760,
+          "width": 880,
+          "height": 80,
+          "durationSec": 1,
+          "action": "handwrite",
+          "startSec": 10.28,
+          "zIndex": 8
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC24.wav",
+      "audioDurationSec": 11.6
+    },
+    {
+      "id": "SC25",
+      "template": "chapter",
+      "visualRecipe": "collage-build",
+      "durationSec": 11.38,
+      "narration": "Điểm mới nhất là ngày mười bốn tháng mười hai năm hai nghìn không trăm hai mươi sáu. Tại hội nghị G20, Việt Nam và Mỹ ra tuyên bố chung về việc cơ bản hoàn tất đàm phán Hiệp định Thương mại Đối ứng, Công bằng và Cân bằng.",
+      "sourceIds": [
+        "S09",
+        "S10"
+      ],
+      "chapter": "7 · THỎA THUẬN MỚI",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "chap",
+          "kind": "text",
+          "text": "7 · Thỏa thuận mới",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 100,
+          "y": 60,
+          "width": 700,
+          "height": 80,
+          "durationSec": 0.85,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "vn",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/flag-vn.svg",
+          "alt": "Quốc kỳ Việt Nam (vẽ lại cách điệu)",
+          "x": 120,
+          "y": 220,
+          "width": 480,
+          "height": 360,
+          "durationSec": 0.45,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "left",
+          "startSec": 4.75,
+          "zIndex": 2
+        },
+        {
+          "id": "us",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/flag-us.svg",
+          "alt": "Quốc kỳ Hoa Kỳ (vẽ lại cách điệu)",
+          "x": 1320,
+          "y": 220,
+          "width": 480,
+          "height": 360,
+          "durationSec": 0.45,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "startSec": 4.75,
+          "zIndex": 3
+        },
+        {
+          "id": "doc",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/signing.svg",
+          "alt": "Minh họa văn bản đang được ký",
+          "x": 690,
+          "y": 200,
+          "width": 540,
+          "height": 405,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 5.83,
+          "zIndex": 4
+        },
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "14/12/2026 · G20",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "center",
+          "x": 660,
+          "y": 650,
+          "width": 600,
+          "height": 80,
+          "durationSec": 0.8,
+          "action": "handwrite",
+          "startSec": 1.04,
+          "zIndex": 5
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "cơ bản hoàn tất đàm phán",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "center",
+          "x": 460,
+          "y": 760,
+          "width": 1000,
+          "height": 80,
+          "durationSec": 1,
+          "action": "handwrite",
+          "startSec": 6.92,
+          "zIndex": 6
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 540,
+          "y": 828,
+          "width": 840,
+          "height": 48,
+          "points": [
+            {
+              "x": 20,
+              "y": 22
+            },
+            {
+              "x": 420,
+              "y": 28
+            },
+            {
+              "x": 820,
+              "y": 20
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 8.02,
+          "zIndex": 7
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC25.wav",
+      "audioDurationSec": 11.04
+    },
+    {
+      "id": "SC26",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 9.07,
+      "narration": "Theo các bản tin, Việt Nam cam kết xóa bỏ thuế với gần như toàn bộ hàng công nghiệp và nông sản của Mỹ, chấp nhận xe đạt tiêu chuẩn Mỹ, tạo thuận lợi cho thịt và ethanol nhập khẩu, đồng thời tăng cường hợp tác chống trung chuyển.",
+      "sourceIds": [
+        "S09",
+        "S10"
+      ],
+      "chapter": "7 · THỎA THUẬN MỚI",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "us",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/flag-us.svg",
+          "alt": "Quốc kỳ Hoa Kỳ (vẽ lại cách điệu)",
+          "x": 100,
+          "y": 120,
+          "width": 380,
+          "height": 285,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "a",
+          "kind": "path",
+          "x": 460,
+          "y": 260,
+          "width": 340,
+          "height": 60,
+          "points": [
+            {
+              "x": 20,
+              "y": 20
+            },
+            {
+              "x": 180,
+              "y": 40
+            },
+            {
+              "x": 320,
+              "y": 20
+            }
+          ],
+          "strokeColor": "navy",
+          "strokeWidth": 9,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 0.63,
+          "zIndex": 2
+        },
+        {
+          "id": "vn",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/flag-vn.svg",
+          "alt": "Quốc kỳ Việt Nam (vẽ lại cách điệu)",
+          "x": 790,
+          "y": 120,
+          "width": 380,
+          "height": 285,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 0.63,
+          "zIndex": 3
+        },
+        {
+          "id": "h",
+          "kind": "text",
+          "text": "Việt Nam cam kết",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 1220,
+          "y": 200,
+          "width": 640,
+          "height": 80,
+          "durationSec": 0.8,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 4
+        },
+        {
+          "id": "i1",
+          "kind": "text",
+          "text": "· xóa thuế hàng Mỹ",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "left",
+          "x": 160,
+          "y": 520,
+          "width": 760,
+          "height": 80,
+          "durationSec": 0.85,
+          "action": "handwrite",
+          "startSec": 1.32,
+          "zIndex": 5
+        },
+        {
+          "id": "i2",
+          "kind": "text",
+          "text": "· xe tiêu chuẩn Mỹ",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "left",
+          "x": 160,
+          "y": 620,
+          "width": 760,
+          "height": 80,
+          "durationSec": 0.85,
+          "action": "handwrite",
+          "startSec": 4.05,
+          "zIndex": 6
+        },
+        {
+          "id": "i3",
+          "kind": "text",
+          "text": "· thịt, ethanol",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "left",
+          "x": 160,
+          "y": 720,
+          "width": 760,
+          "height": 80,
+          "durationSec": 0.78,
+          "action": "handwrite",
+          "startSec": 5.93,
+          "zIndex": 7
+        },
+        {
+          "id": "i4",
+          "kind": "text",
+          "text": "· chống trung chuyển",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 160,
+          "y": 820,
+          "width": 760,
+          "height": 80,
+          "durationSec": 0.9,
+          "action": "handwrite",
+          "startSec": 7.81,
+          "zIndex": 8
+        },
+        {
+          "id": "gate",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/customs-gate.svg",
+          "alt": "Minh họa trạm hải quan có thanh chắn",
+          "x": 1140,
+          "y": 520,
+          "width": 640,
+          "height": 440,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 8.52,
+          "zIndex": 9
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC26.wav",
+      "audioDurationSec": 11.12
+    },
+    {
+      "id": "SC27",
+      "template": "stat",
+      "visualRecipe": "whiteboard-draw",
+      "durationSec": 13.79,
+      "narration": "Nhưng câu hỏi lớn nhất vẫn chưa có lời đáp: Mỹ sẽ áp thuế bao nhiêu với hàng Việt Nam? Văn bản cuối cùng và biểu thuế chưa được công bố. Thủ tướng cho biết mức thuế sẽ thấp hơn đáng kể so với ba mươi lăm phần trăm, nhưng con số chính thức vẫn còn bỏ ngỏ.",
+      "sourceIds": [
+        "S09",
+        "S10"
+      ],
+      "chapter": "7 · THỎA THUẬN MỚI",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "q",
+          "kind": "text",
+          "text": "Mức thuế cuối cùng?",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 120,
+          "y": 110,
+          "width": 900,
+          "height": 120,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "n35",
+          "kind": "text",
+          "text": "35%",
+          "styleToken": "number",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 160,
+          "y": 360,
+          "width": 520,
+          "height": 180,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "startSec": 6.95,
+          "zIndex": 2
+        },
+        {
+          "id": "x",
+          "kind": "shape",
+          "shape": "line",
+          "x": 150,
+          "y": 440,
+          "width": 500,
+          "height": 10,
+          "strokeColor": "red",
+          "strokeWidth": 14,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 8.53,
+          "zIndex": 3
+        },
+        {
+          "id": "dn",
+          "kind": "path",
+          "x": 680,
+          "y": 380,
+          "width": 340,
+          "height": 260,
+          "points": [
+            {
+              "x": 20,
+              "y": 20
+            },
+            {
+              "x": 180,
+              "y": 140
+            },
+            {
+              "x": 320,
+              "y": 240
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 12,
+          "arrowHead": true,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 8.53,
+          "zIndex": 4
+        },
+        {
+          "id": "low",
+          "kind": "text",
+          "text": "\"thấp hơn đáng kể\"",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1000,
+          "y": 620,
+          "width": 760,
+          "height": 80,
+          "durationSec": 0.85,
+          "action": "handwrite",
+          "startSec": 9.23,
+          "zIndex": 5
+        },
+        {
+          "id": "qm",
+          "kind": "text",
+          "text": "?",
+          "styleToken": "display",
+          "textColor": "red",
+          "align": "left",
+          "x": 1340,
+          "y": 220,
+          "width": 300,
+          "height": 260,
+          "durationSec": 0.8,
+          "action": "pulse",
+          "startSec": 3.11,
+          "zIndex": 6
+        },
+        {
+          "id": "c",
+          "kind": "shape",
+          "shape": "circle",
+          "x": 1300,
+          "y": 200,
+          "width": 380,
+          "height": 300,
+          "strokeColor": "red",
+          "strokeWidth": 7,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 11.23,
+          "zIndex": 7
+        },
+        {
+          "id": "uq",
+          "kind": "path",
+          "x": 110,
+          "y": 213,
+          "width": 800,
+          "height": 48,
+          "points": [
+            {
+              "x": 20,
+              "y": 22
+            },
+            {
+              "x": 400,
+              "y": 28
+            },
+            {
+              "x": 780,
+              "y": 20
+            }
+          ],
+          "strokeColor": "navy",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 0.75,
+          "zIndex": 8
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC27.wav",
+      "audioDurationSec": 12.96
+    },
+    {
+      "id": "SC28",
+      "template": "recap",
+      "visualRecipe": "collage-build",
+      "durationSec": 11.87,
+      "narration": "Tóm lại, thuế Mỹ tác động đến Việt Nam qua ba kênh: giá và sức cạnh tranh so với đối thủ, quy tắc xuất xứ và hàng trung chuyển, và sự bất định về chính sách khiến doanh nghiệp khó lập kế hoạch dài hạn.",
+      "sourceIds": [
+        "S01",
+        "S05",
+        "S08"
+      ],
+      "chapter": "8 · TÓM LẠI",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "chap",
+          "kind": "text",
+          "text": "8 · Tóm lại",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 100,
+          "y": 60,
+          "width": 460,
+          "height": 80,
+          "durationSec": 0.68,
+          "action": "handwrite",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "tag",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/price-tag.svg",
+          "alt": "Minh họa thẻ giá",
+          "x": 100,
+          "y": 220,
+          "width": 460,
+          "height": 345,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 2.93,
+          "zIndex": 2
+        },
+        {
+          "id": "k1",
+          "kind": "text",
+          "text": "giá & cạnh tranh",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 120,
+          "y": 600,
+          "width": 540,
+          "height": 80,
+          "durationSec": 0.8,
+          "action": "handwrite",
+          "startSec": 2.93,
+          "zIndex": 3
+        },
+        {
+          "id": "mag",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/magnifier.svg",
+          "alt": "Minh họa kính lúp",
+          "x": 720,
+          "y": 220,
+          "width": 460,
+          "height": 345,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 5.16,
+          "zIndex": 4
+        },
+        {
+          "id": "k2",
+          "kind": "text",
+          "text": "xuất xứ",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 840,
+          "y": 600,
+          "width": 320,
+          "height": 80,
+          "durationSec": 0.58,
+          "action": "handwrite",
+          "startSec": 5.16,
+          "zIndex": 5
+        },
+        {
+          "id": "gavel",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/gavel.svg",
+          "alt": "Minh họa búa phán quyết của tòa án",
+          "x": 1340,
+          "y": 220,
+          "width": 460,
+          "height": 345,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 7.64,
+          "zIndex": 6
+        },
+        {
+          "id": "k3",
+          "kind": "text",
+          "text": "bất định chính sách",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1280,
+          "y": 600,
+          "width": 620,
+          "height": 80,
+          "durationSec": 0.88,
+          "action": "handwrite",
+          "startSec": 7.64,
+          "zIndex": 7
+        },
+        {
+          "id": "line",
+          "kind": "path",
+          "x": 180,
+          "y": 740,
+          "width": 1540,
+          "height": 60,
+          "points": [
+            {
+              "x": 20,
+              "y": 20
+            },
+            {
+              "x": 780,
+              "y": 40
+            },
+            {
+              "x": 1520,
+              "y": 20
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 7,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.9,
+          "action": "draw-on",
+          "startSec": 10.13,
+          "zIndex": 8
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC28.wav",
+      "audioDurationSec": 10.08
+    },
+    {
+      "id": "SC29",
+      "template": "outro",
+      "visualRecipe": "collage-build",
+      "durationSec": 11,
+      "narration": "Mức thuế cụ thể có thể thay đổi theo từng phán quyết hay từng vòng đàm phán. Điều bền vững hơn là năng lực của chính nền kinh tế: tăng giá trị sản xuất trong nước, minh bạch xuất xứ và không đặt quá nhiều trứng vào một giỏ. Đó mới là tấm khiên tốt nhất trước mọi biến động thuế quan.",
+      "sourceIds": [
+        "S06",
+        "S08"
+      ],
+      "chapter": "8 · TÓM LẠI",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "fac",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/factory.svg",
+          "alt": "Minh họa nhà máy",
+          "x": 100,
+          "y": 280,
+          "width": 620,
+          "height": 465,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 0.2,
+          "zIndex": 1
+        },
+        {
+          "id": "wk",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/worker.svg",
+          "alt": "Minh họa người lao động",
+          "x": 640,
+          "y": 420,
+          "width": 360,
+          "height": 380,
+          "durationSec": 0.45,
+          "action": "pop-in",
+          "fit": "contain",
+          "startSec": 3.6,
+          "zIndex": 2
+        },
+        {
+          "id": "i1",
+          "kind": "text",
+          "text": "giá trị trong nước",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 1080,
+          "y": 220,
+          "width": 720,
+          "height": 80,
+          "durationSec": 0.85,
+          "action": "handwrite",
+          "startSec": 4.93,
+          "zIndex": 3
+        },
+        {
+          "id": "i2",
+          "kind": "text",
+          "text": "minh bạch xuất xứ",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 1080,
+          "y": 340,
+          "width": 720,
+          "height": 80,
+          "durationSec": 0.83,
+          "action": "handwrite",
+          "startSec": 5.93,
+          "zIndex": 4
+        },
+        {
+          "id": "i3",
+          "kind": "text",
+          "text": "đa dạng thị trường",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "left",
+          "x": 1080,
+          "y": 460,
+          "width": 720,
+          "height": 80,
+          "durationSec": 0.85,
+          "action": "handwrite",
+          "startSec": 7.43,
+          "zIndex": 5
+        },
+        {
+          "id": "ship",
+          "kind": "image",
+          "src": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/assets/container-ship.svg",
+          "alt": "Minh họa tàu container chở hàng",
+          "x": 1100,
+          "y": 600,
+          "width": 700,
+          "height": 440,
+          "durationSec": 0.45,
+          "action": "slide-in",
+          "fit": "contain",
+          "entryFrom": "right",
+          "startSec": 8.38,
+          "zIndex": 6
+        },
+        {
+          "id": "end",
+          "kind": "text",
+          "text": "tấm khiên tốt nhất",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "left",
+          "x": 260,
+          "y": 860,
+          "width": 700,
+          "height": 80,
+          "durationSec": 0.85,
+          "action": "handwrite",
+          "startSec": 8.59,
+          "zIndex": 7
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 250,
+          "y": 923,
+          "width": 640,
+          "height": 48,
+          "points": [
+            {
+              "x": 20,
+              "y": 22
+            },
+            {
+              "x": 320,
+              "y": 28
+            },
+            {
+              "x": 620,
+              "y": 20
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "showHand": true,
+          "durationSec": 0.6,
+          "action": "draw-on",
+          "startSec": 9.54,
+          "zIndex": 8
+        }
+      ],
+      "audioPath": "jobs/thue-my-anh-huong-den-viet-nam-nhu-the-nao/audio/scenes/SC29.wav",
+      "audioDurationSec": 13.79
+    }
+  ]
+}

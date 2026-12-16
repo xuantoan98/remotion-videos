@@ -5,3 +5,20 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Python / VieNeu local TTS app (install with scripts/install-vieneu-tts.sh)
+__pycache__/
+providers/vieneu/app/.venv/
+providers/vieneu/app/outputs/
+providers/vieneu/app/uploads/
+
+# Generated media per job (re-create with generate-voiceover / render-video)
+jobs/*/audio/**/*.wav
+jobs/*/audio/**/*.mp3
+jobs/*/delivery/*.mp4
+jobs/*/render/*.mp4
+jobs/*/render/stills/
+public/jobs/*/audio/
+
+# Local Claude Code settings
+.claude/settings.local.json

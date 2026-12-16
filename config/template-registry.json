@@ -1,0 +1,311 @@
+{
+  "registryVersion": 2,
+  "system": "premium-editorial-cutout-handdrawn-layered-animation",
+  "rule": "Content templates describe editorial intent. Visual recipes describe premium editorial ways to tell the story using documentary cutouts, 2D illustration and purposeful hand-drawn annotation. Scenes use approved independent layers. Do not create topic-specific JSX, CSS, fonts, colors or animation code.",
+  "contentTemplates": [
+    {
+      "id": "hook",
+      "purpose": "Open with the central question, contradiction or consequence",
+      "recommendedSeconds": [
+        5,
+        12
+      ]
+    },
+    {
+      "id": "chapter",
+      "purpose": "Introduce a new chapter or major question without a static title-card slide",
+      "recommendedSeconds": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "photo-callout",
+      "purpose": "Explain a person, institution, object or event using cutout imagery and drawn annotations",
+      "recommendedSeconds": [
+        6,
+        14
+      ]
+    },
+    {
+      "id": "timeline",
+      "purpose": "Show dated events through a line that is drawn and populated progressively",
+      "recommendedSeconds": [
+        7,
+        16
+      ]
+    },
+    {
+      "id": "stat",
+      "purpose": "Emphasize a verified metric with drawn emphasis and context",
+      "recommendedSeconds": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "comparison",
+      "purpose": "Compare two cases through visual objects, marks and annotations, not default cards",
+      "recommendedSeconds": [
+        7,
+        14
+      ]
+    },
+    {
+      "id": "cause-effect",
+      "purpose": "Explain a mechanism with connected objects, arrows and sequential drawing",
+      "recommendedSeconds": [
+        7,
+        15
+      ]
+    },
+    {
+      "id": "quote",
+      "purpose": "Show a short sourced quote as handwritten or progressively revealed annotation",
+      "recommendedSeconds": [
+        5,
+        10
+      ]
+    },
+    {
+      "id": "recap",
+      "purpose": "Consolidate key ideas using a concise visual sequence, not a grid of cards",
+      "recommendedSeconds": [
+        6,
+        12
+      ]
+    },
+    {
+      "id": "outro",
+      "purpose": "Close the central question with one final visual metaphor or takeaway",
+      "recommendedSeconds": [
+        5,
+        10
+      ]
+    }
+  ],
+  "visualRecipes": [
+    {
+      "id": "whiteboard-draw",
+      "purpose": "Draw a diagram, relationship or annotation progressively on the clean editorial canvas",
+      "preferredKinds": [
+        "path",
+        "shape",
+        "text"
+      ],
+      "preferredActions": [
+        "draw-on",
+        "handwrite",
+        "pop-in"
+      ],
+      "guidance": "Use consistent hand-drawn SVG linework for maps, arrows, routes, circles, underlines and diagrams. Keep strokes purposeful and visually refined; reveal in narration order."
+    },
+    {
+      "id": "handwrite",
+      "purpose": "Reveal a short handwritten phrase or annotation as if a hand is writing it",
+      "preferredKinds": [
+        "text",
+        "path"
+      ],
+      "preferredActions": [
+        "handwrite",
+        "draw-on"
+      ],
+      "guidance": "Use only short phrases. Keep the writing font consistent. For truly hand-drawn lettering, use an SVG path layer rather than ordinary text."
+    },
+    {
+      "id": "cutout-reveal",
+      "purpose": "Introduce a rights-cleared documentary cutout or approved editorial illustration as a distinct visual subject",
+      "preferredKinds": [
+        "image",
+        "path",
+        "text"
+      ],
+      "preferredActions": [
+        "pop-in",
+        "slide-in",
+        "draw-on"
+      ],
+      "guidance": "Use a clean silhouette and natural scale without default frames/cards. Keep documentary photography factual and generated conceptual art clearly labeled as illustration. Add annotations only when they explain the subject."
+    },
+    {
+      "id": "collage-build",
+      "purpose": "Build a premium editorial collage from a hero visual and a small number of supporting assets",
+      "preferredKinds": [
+        "image",
+        "path",
+        "shape",
+        "text"
+      ],
+      "preferredActions": [
+        "pop-in",
+        "slide-in",
+        "draw-on",
+        "handwrite"
+      ],
+      "guidance": "Combine documentary cutouts, editorial illustrations and hand-drawn annotations only when they serve the scene. Use intentional hierarchy, overlap and negative space. Stagger layer entrances with narration; avoid panel grids and visual clutter."
+    },
+    {
+      "id": "timeline-draw",
+      "purpose": "Draw a chronology and reveal dates/events one at a time",
+      "preferredKinds": [
+        "path",
+        "shape",
+        "text",
+        "image"
+      ],
+      "preferredActions": [
+        "draw-on",
+        "handwrite",
+        "pop-in"
+      ],
+      "guidance": "Draw a clean editorial timeline, then reveal accurate dates/events in sequence. Use documentary or illustrative cutouts only when they add context; keep labels editable."
+    },
+    {
+      "id": "map-draw",
+      "purpose": "Explain geography, trade routes or affected regions with a map and drawn annotations",
+      "preferredKinds": [
+        "image",
+        "path",
+        "shape",
+        "text"
+      ],
+      "preferredActions": [
+        "draw-on",
+        "wipe-reveal",
+        "pop-in"
+      ],
+      "guidance": "Use an accurate sourced map or original schematic. Reveal routes and highlights progressively. Do not invent borders/geography; keep labels editable and linework consistent with the channel."
+    },
+    {
+      "id": "process-build",
+      "purpose": "Explain a mechanism by building connected stages in order",
+      "preferredKinds": [
+        "shape",
+        "path",
+        "text",
+        "image"
+      ],
+      "preferredActions": [
+        "draw-on",
+        "pop-in",
+        "handwrite"
+      ],
+      "guidance": "Explain a mechanism using a few clear illustrated objects and hand-drawn connectors. Prefer a flowing composition to boxed process cards."
+    },
+    {
+      "id": "comparison-build",
+      "purpose": "Compare two entities through visual contrast and annotations",
+      "preferredKinds": [
+        "image",
+        "path",
+        "shape",
+        "text"
+      ],
+      "preferredActions": [
+        "slide-in",
+        "draw-on",
+        "handwrite",
+        "pop-in"
+      ],
+      "guidance": "Introduce subjects in sequence and contrast them with visual evidence and annotations. Avoid equal rounded cards and decorative symmetry."
+    },
+    {
+      "id": "animated-stat",
+      "purpose": "Present a verified number with a count-up and drawn emphasis",
+      "preferredKinds": [
+        "text",
+        "path",
+        "shape",
+        "image"
+      ],
+      "preferredActions": [
+        "counter",
+        "draw-on",
+        "handwrite",
+        "pop-in"
+      ],
+      "guidance": "Count or reveal one key figure, then add unit, period and source context. Never animate an unverified estimate as fact."
+    },
+    {
+      "id": "character-action",
+      "purpose": "Use a cutout character or object to illustrate a simple action or reaction",
+      "preferredKinds": [
+        "image",
+        "path",
+        "text",
+        "shape"
+      ],
+      "preferredActions": [
+        "pop-in",
+        "float",
+        "pulse",
+        "slide-in"
+      ],
+      "guidance": "Use a coherent approved editorial character or object illustration. Keep anatomy, perspective, linework and shading consistent; movement must clarify an action or reaction."
+    }
+  ],
+  "layerRules": {
+    "coordinateSpace": {
+      "width": 1920,
+      "height": 1080,
+      "unit": "pixels"
+    },
+    "maxLayersPerScene": 25,
+    "maxTextCharactersPerLayer": 120,
+    "maxAnimationGapSeconds": 4,
+    "paletteTokens": [
+      "ink",
+      "secondary",
+      "red",
+      "navy",
+      "yellow",
+      "blue",
+      "white",
+      "paper"
+    ],
+    "textStyleTokens": [
+      "display",
+      "headline",
+      "subhead",
+      "body",
+      "label",
+      "handwritten",
+      "number"
+    ],
+    "actions": [
+      "hold",
+      "draw-on",
+      "handwrite",
+      "pop-in",
+      "slide-in",
+      "scale-in",
+      "fade-in",
+      "wipe-reveal",
+      "float",
+      "pulse",
+      "counter"
+    ],
+    "cameraPresets": [
+      "static",
+      "slow-zoom-in",
+      "slow-pan-left",
+      "slow-pan-right"
+    ],
+    "assetRules": [
+      "Use local files under public/ only",
+      "Transparent PNG/WebP is preferred for cutout images",
+      "Use SVG paths for line-art and drawn annotations",
+      "Never bake paragraphs or important labels into an AI-generated raster image",
+      "Do not use generated images as documentary evidence"
+    ]
+  },
+  "globalLimits": {
+    "maxOnScreenWordsPerScene": 24,
+    "maxVisualLayersPerScene": 25,
+    "minAnimatedLayersForLongScene": 2,
+    "longSceneThresholdSeconds": 5,
+    "minimumDistinctVisualActionsPerScene": 1,
+    "maxFadeOnlyScenesConsecutive": 1
+  }
+}

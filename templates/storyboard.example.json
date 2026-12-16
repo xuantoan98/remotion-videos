@@ -1,0 +1,297 @@
+{
+  "project": {
+    "title": "Demo — Tác động của thuế đến thương mại",
+    "language": "vi-VN",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "brandLabel": "GIẢI THÍCH",
+    "targetDurationSec": 29
+  },
+  "scenes": [
+    {
+      "id": "SC01",
+      "template": "hook",
+      "visualRecipe": "collage-build",
+      "durationSec": 10,
+      "narration": "Một quyết định về thuế có thể làm thay đổi hành trình của hàng hóa qua nhiều quốc gia.",
+      "sourceIds": [],
+      "chapter": "MỞ ĐẦU",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "question",
+          "kind": "text",
+          "x": 110,
+          "y": 115,
+          "width": 1040,
+          "height": 210,
+          "startSec": 0.2,
+          "durationSec": 1.8,
+          "zIndex": 2,
+          "text": "Thuế thay đổi,\nhàng hóa đi đâu?",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "action": "handwrite"
+        },
+        {
+          "id": "container-cutout",
+          "kind": "image",
+          "x": 1090,
+          "y": 310,
+          "width": 650,
+          "height": 500,
+          "startSec": 2.2,
+          "durationSec": 0.8,
+          "zIndex": 3,
+          "src": "jobs/_demo/assets/cargo-container.svg",
+          "alt": "Minh họa container hàng hóa",
+          "fit": "contain",
+          "action": "pop-in"
+        },
+        {
+          "id": "underline",
+          "kind": "path",
+          "x": 135,
+          "y": 365,
+          "width": 850,
+          "height": 100,
+          "startSec": 4.1,
+          "durationSec": 1.2,
+          "zIndex": 4,
+          "points": [
+            {
+              "x": 12,
+              "y": 54
+            },
+            {
+              "x": 180,
+              "y": 42
+            },
+            {
+              "x": 390,
+              "y": 57
+            },
+            {
+              "x": 620,
+              "y": 39
+            },
+            {
+              "x": 820,
+              "y": 50
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 10,
+          "action": "draw-on"
+        },
+        {
+          "id": "small-label",
+          "kind": "text",
+          "x": 170,
+          "y": 675,
+          "width": 750,
+          "height": 100,
+          "startSec": 6.1,
+          "durationSec": 1.1,
+          "zIndex": 5,
+          "text": "Một quyết định — nhiều hệ quả",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "action": "handwrite"
+        }
+      ]
+    },
+    {
+      "id": "SC02",
+      "template": "cause-effect",
+      "visualRecipe": "process-build",
+      "durationSec": 9,
+      "narration": "Thuế làm tăng chi phí nhập khẩu. Doanh nghiệp phải cân nhắc giá bán, nhà cung cấp và tuyến vận chuyển.",
+      "sourceIds": [],
+      "chapter": "CƠ CHẾ",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "step-a",
+          "kind": "shape",
+          "x": 150,
+          "y": 300,
+          "width": 280,
+          "height": 210,
+          "startSec": 0.3,
+          "durationSec": 0.9,
+          "zIndex": 1,
+          "shape": "circle",
+          "strokeColor": "red",
+          "strokeWidth": 10,
+          "action": "draw-on"
+        },
+        {
+          "id": "step-a-text",
+          "kind": "text",
+          "x": 170,
+          "y": 365,
+          "width": 240,
+          "height": 90,
+          "startSec": 1.4,
+          "durationSec": 0.8,
+          "zIndex": 2,
+          "text": "Thuế nhập khẩu",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "connector-a",
+          "kind": "path",
+          "x": 440,
+          "y": 350,
+          "width": 340,
+          "height": 110,
+          "startSec": 2.5,
+          "durationSec": 0.9,
+          "zIndex": 3,
+          "points": [
+            {
+              "x": 10,
+              "y": 55
+            },
+            {
+              "x": 150,
+              "y": 55
+            },
+            {
+              "x": 315,
+              "y": 55
+            }
+          ],
+          "strokeColor": "navy",
+          "strokeWidth": 9,
+          "arrowHead": true,
+          "action": "draw-on"
+        },
+        {
+          "id": "step-b",
+          "kind": "text",
+          "x": 820,
+          "y": 340,
+          "width": 850,
+          "height": 160,
+          "startSec": 3.7,
+          "durationSec": 1.3,
+          "zIndex": 4,
+          "text": "Chi phí và lựa chọn\ncủa doanh nghiệp thay đổi",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "action": "handwrite"
+        },
+        {
+          "id": "emphasis-circle",
+          "kind": "shape",
+          "x": 900,
+          "y": 535,
+          "width": 650,
+          "height": 120,
+          "startSec": 6,
+          "durationSec": 1,
+          "zIndex": 5,
+          "shape": "ellipse",
+          "strokeColor": "yellow",
+          "strokeWidth": 12,
+          "action": "draw-on"
+        }
+      ]
+    },
+    {
+      "id": "SC03",
+      "template": "stat",
+      "visualRecipe": "animated-stat",
+      "durationSec": 10,
+      "narration": "Khi đưa ra con số cụ thể, cần nêu rõ đơn vị, giai đoạn và nguồn dữ liệu để người xem hiểu đúng.",
+      "sourceIds": [],
+      "chapter": "DỮ LIỆU",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "number",
+          "kind": "text",
+          "x": 210,
+          "y": 220,
+          "width": 700,
+          "height": 220,
+          "startSec": 0.4,
+          "durationSec": 2.2,
+          "zIndex": 1,
+          "text": "20%",
+          "styleToken": "number",
+          "textColor": "red",
+          "action": "counter"
+        },
+        {
+          "id": "number-underline",
+          "kind": "path",
+          "x": 220,
+          "y": 485,
+          "width": 710,
+          "height": 100,
+          "startSec": 2.8,
+          "durationSec": 1.1,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 8,
+              "y": 54
+            },
+            {
+              "x": 190,
+              "y": 39
+            },
+            {
+              "x": 390,
+              "y": 58
+            },
+            {
+              "x": 680,
+              "y": 42
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 12,
+          "action": "draw-on"
+        },
+        {
+          "id": "context",
+          "kind": "text",
+          "x": 1020,
+          "y": 350,
+          "width": 680,
+          "height": 190,
+          "startSec": 4.5,
+          "durationSec": 1.4,
+          "zIndex": 3,
+          "text": "Chỉ sử dụng sau khi\nđã xác minh dữ liệu",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "action": "handwrite"
+        },
+        {
+          "id": "source-context-note",
+          "kind": "text",
+          "x": 1025,
+          "y": 650,
+          "width": 660,
+          "height": 90,
+          "startSec": 7.4,
+          "durationSec": 1.2,
+          "zIndex": 4,
+          "text": "Đơn vị · giai đoạn · nguồn",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "action": "handwrite"
+        }
+      ]
+    }
+  ]
+}

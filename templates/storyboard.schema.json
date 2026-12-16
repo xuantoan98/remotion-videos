@@ -1,0 +1,507 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/whiteboard-explainer-storyboard.schema.json",
+  "title": "Whiteboard Explainer Storyboard",
+  "description": "A fixed-style Remotion storyboard composed from independently timed visual layers. Do not use slide content blocks or custom styling.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "project",
+    "scenes"
+  ],
+  "properties": {
+    "project": {
+      "$ref": "#/$defs/project"
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/scene"
+      }
+    }
+  },
+  "$defs": {
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title",
+        "language",
+        "width",
+        "height",
+        "fps"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1
+        },
+        "language": {
+          "const": "vi-VN"
+        },
+        "width": {
+          "const": 1920
+        },
+        "height": {
+          "const": 1080
+        },
+        "fps": {
+          "const": 30
+        },
+        "voiceoverPath": {
+          "type": "string",
+          "minLength": 1
+        },
+        "brandLabel": {
+          "type": "string"
+        },
+        "targetDurationSec": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "template",
+        "visualRecipe",
+        "durationSec",
+        "narration",
+        "sourceIds",
+        "layers"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^SC[0-9]{2,3}$"
+        },
+        "template": {
+          "enum": [
+            "hook",
+            "chapter",
+            "photo-callout",
+            "timeline",
+            "stat",
+            "comparison",
+            "cause-effect",
+            "quote",
+            "recap",
+            "outro"
+          ]
+        },
+        "visualRecipe": {
+          "enum": [
+            "whiteboard-draw",
+            "handwrite",
+            "cutout-reveal",
+            "collage-build",
+            "timeline-draw",
+            "map-draw",
+            "process-build",
+            "comparison-build",
+            "animated-stat",
+            "character-action"
+          ]
+        },
+        "durationSec": {
+          "type": "number",
+          "minimum": 2,
+          "maximum": 30
+        },
+        "narration": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "chapter": {
+          "type": "string"
+        },
+        "cameraPreset": {
+          "enum": [
+            "static",
+            "slow-zoom-in",
+            "slow-pan-left",
+            "slow-pan-right"
+          ]
+        },
+        "layers": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 25,
+          "items": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/imageLayer"
+              },
+              {
+                "$ref": "#/$defs/textLayer"
+              },
+              {
+                "$ref": "#/$defs/pathLayer"
+              },
+              {
+                "$ref": "#/$defs/shapeLayer"
+              }
+            ]
+          }
+        },
+        "audioPath": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Path relative to public/ for the WAV segment generated from this scene narration."
+        },
+        "audioDurationSec": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 120,
+          "description": "Measured duration of the scene WAV. Drives the actual scene timeline."
+        }
+      }
+    },
+    "baseLayer": {
+      "type": "object",
+      "required": [
+        "id",
+        "x",
+        "y",
+        "width",
+        "height",
+        "startSec",
+        "durationSec",
+        "kind",
+        "action"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9_-]+$"
+        },
+        "x": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1920
+        },
+        "y": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1080
+        },
+        "width": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1920
+        },
+        "height": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1080
+        },
+        "startSec": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 30
+        },
+        "durationSec": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 30
+        },
+        "zIndex": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "rotation": {
+          "type": "number",
+          "minimum": -360,
+          "maximum": 360
+        },
+        "opacity": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "entryFrom": {
+          "enum": [
+            "left",
+            "right",
+            "top",
+            "bottom"
+          ]
+        }
+      }
+    },
+    "imageLayer": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/baseLayer"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "image"
+            },
+            "src": {
+              "type": "string",
+              "minLength": 1
+            },
+            "alt": {
+              "type": "string",
+              "minLength": 1
+            },
+            "fit": {
+              "enum": [
+                "contain",
+                "cover"
+              ]
+            },
+            "action": {
+              "enum": [
+                "hold",
+                "pop-in",
+                "slide-in",
+                "scale-in",
+                "fade-in",
+                "wipe-reveal",
+                "float",
+                "pulse"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "src",
+            "alt",
+            "action"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "textLayer": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/baseLayer"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "text"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "styleToken": {
+              "enum": [
+                "display",
+                "headline",
+                "subhead",
+                "body",
+                "label",
+                "handwritten",
+                "number"
+              ]
+            },
+            "textColor": {
+              "enum": [
+                "ink",
+                "secondary",
+                "red",
+                "navy",
+                "yellow",
+                "blue",
+                "white",
+                "paper"
+              ]
+            },
+            "align": {
+              "enum": [
+                "left",
+                "center",
+                "right"
+              ]
+            },
+            "action": {
+              "enum": [
+                "hold",
+                "handwrite",
+                "pop-in",
+                "slide-in",
+                "scale-in",
+                "fade-in",
+                "wipe-reveal",
+                "float",
+                "pulse",
+                "counter"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "text",
+            "styleToken",
+            "action"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "pathLayer": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/baseLayer"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "path"
+            },
+            "points": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "x",
+                  "y"
+                ],
+                "properties": {
+                  "x": {
+                    "type": "number",
+                    "minimum": 0
+                  },
+                  "y": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              }
+            },
+            "strokeColor": {
+              "enum": [
+                "ink",
+                "secondary",
+                "red",
+                "navy",
+                "yellow",
+                "blue",
+                "white",
+                "paper"
+              ]
+            },
+            "strokeWidth": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 32
+            },
+            "arrowHead": {
+              "type": "boolean"
+            },
+            "showHand": {
+              "type": "boolean"
+            },
+            "action": {
+              "enum": [
+                "hold",
+                "draw-on",
+                "fade-in"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "points",
+            "action"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    },
+    "shapeLayer": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/baseLayer"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "const": "shape"
+            },
+            "shape": {
+              "enum": [
+                "circle",
+                "ellipse",
+                "rectangle",
+                "line"
+              ]
+            },
+            "fillColor": {
+              "enum": [
+                "ink",
+                "secondary",
+                "red",
+                "navy",
+                "yellow",
+                "blue",
+                "white",
+                "paper"
+              ]
+            },
+            "strokeColor": {
+              "enum": [
+                "ink",
+                "secondary",
+                "red",
+                "navy",
+                "yellow",
+                "blue",
+                "white",
+                "paper"
+              ]
+            },
+            "strokeWidth": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 32
+            },
+            "showHand": {
+              "type": "boolean"
+            },
+            "action": {
+              "enum": [
+                "hold",
+                "draw-on",
+                "pop-in",
+                "scale-in",
+                "fade-in",
+                "pulse"
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "shape",
+            "action"
+          ]
+        }
+      ],
+      "unevaluatedProperties": false
+    }
+  }
+}

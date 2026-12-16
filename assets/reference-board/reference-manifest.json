@@ -1,0 +1,334 @@
+{
+  "board_name": "Premium Editorial Cutout + Hand-drawn Reference Board",
+  "board_version": "1.0",
+  "curated_reference_count": 16,
+  "category_counts": {
+    "documentary-cutout": 4,
+    "editorial-illustration": 4,
+    "hand-drawn-annotation": 4,
+    "mixed-media-collage": 4
+  },
+  "owner_approval": "The project owner delegated selection of the full reference set. These references are approved for style-study only, not for use as production assets.",
+  "global_rights_note": "Third-party thumbnails are hotlinked from their original hosts. Copyright/licensing was not cleared for reuse. Do not download, reproduce, or include these works in published videos unless their respective terms permit it. Use them to learn general visual principles only.",
+  "references": [
+    {
+      "id": "REF-DOC-01",
+      "category": "documentary-cutout",
+      "title": "Walking human cutouts",
+      "publisher": "Rawpixel",
+      "source_page": "https://www.rawpixel.com/image/15295389/png-diverse-people-walking-element-set-transparent-background",
+      "image_url": "https://images.rawpixel.com/image_png_social_landscape/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTA3L2FyLXNldC0yMzA3MjQtbW4tMDQtMDAzLTEucG5n.png",
+      "rights_status": "Not verified; reference-only. Do not place in production without checking the current license.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "high",
+      "learn": [
+        "Clean subject isolation and readable silhouettes",
+        "Natural full-body poses that support motion",
+        "Consistent photographic treatment across a set"
+      ],
+      "avoid": [
+        "Do not use stock cutout packs as a substitute for topical, source-verified documentary photos",
+        "Do not use a checkerboard preview as the actual alpha background"
+      ]
+    },
+    {
+      "id": "REF-DOC-02",
+      "category": "documentary-cutout",
+      "title": "Cut-out people package",
+      "publisher": "Studio Esinam",
+      "source_page": "https://www.studioesinam.com/products/cut-out-people-package-mix",
+      "image_url": "https://cdn.shopify.com/s/files/1/2251/9453/products/studio_esinam_cut_out_people_mix_shop_1024x1024.jpg?v=1540382911",
+      "rights_status": "Commercial product; license/usage not verified. Reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "high",
+      "learn": [
+        "Varied scale, pose and orientation in human cutouts",
+        "How a small set of subjects can populate a scene",
+        "Importance of a clean, uncluttered presentation"
+      ],
+      "avoid": [
+        "Do not reuse the packaged people in published videos without a valid license",
+        "Do not fill a scene with people only for decoration"
+      ]
+    },
+    {
+      "id": "REF-DOC-03",
+      "category": "documentary-cutout",
+      "title": "Casual people photographic cutouts",
+      "publisher": "Rawpixel",
+      "source_page": "https://www.rawpixel.com/image/6524925/casual-people-png-sticker-transparent-background",
+      "image_url": "https://images.rawpixel.com/image_png_600/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIyLTA0L3JtNTMwLXM5My1zMzUtczM5LXMyMS1zMTgtYWRqLTAwN18xLnBuZw.png",
+      "rights_status": "Not verified; reference-only. Check the specific asset license before reuse.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "medium",
+      "learn": [
+        "Natural lighting and clothing detail in isolated subjects",
+        "Consistent subject scale when several people share a scene"
+      ],
+      "avoid": [
+        "Avoid generic stock-photo poses when a specific real person or event is being explained"
+      ]
+    },
+    {
+      "id": "REF-DOC-04",
+      "category": "documentary-cutout",
+      "title": "Photographer and seated subject cutout",
+      "publisher": "PNGitem",
+      "source_page": "https://www.pngitem.com/middle/ihThohR_download-photographer-transparent-background-people-png-for-architecture/",
+      "image_url": "https://www.pngitem.com/pimgs/m/191-1910214_download-photographer-transparent-background-people-png-for-architecture.png",
+      "rights_status": "License/redistribution terms not verified; reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "medium",
+      "learn": [
+        "Two isolated subjects can create an action and relationship",
+        "Pose direction and eye-line can guide the viewer"
+      ],
+      "avoid": [
+        "Do not use unrelated people/poses when the scene needs documentary accuracy"
+      ]
+    },
+    {
+      "id": "REF-ILL-01",
+      "category": "editorial-illustration",
+      "title": "Industrial editorial illustration",
+      "publisher": "Behance project",
+      "source_page": "https://www.behance.net/gallery/240912611/EDITORIAL-ILLUSTRATION-2025",
+      "image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/fs_webp/59ed54240912611.694967a17423d.jpg",
+      "rights_status": "Creator rights apply; reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "high",
+      "learn": [
+        "Rich but controlled industrial detail",
+        "A clear visual metaphor supported by small contextual actions",
+        "Coherent muted palette and deliberate hierarchy"
+      ],
+      "avoid": [
+        "Do not copy the exact isometric scene or warning-sign motif",
+        "Do not make every scene this dense"
+      ]
+    },
+    {
+      "id": "REF-ILL-02",
+      "category": "editorial-illustration",
+      "title": "Workplace transformation editorial drawing",
+      "publisher": "Maria Martin / Kombinat Rotweiss",
+      "source_page": "https://kombinatrotweiss.de/en/slides/maria-martin/editorial",
+      "image_url": "https://kombinatrotweiss.de/storage/artists/maria%20martin/editorial/maria-martin-wettbewerb-editorial-arbeitswelt-transformation-wirtschaft-arbeitspaltz-digitalisierung-14022017-1644755484EOifo.jpg",
+      "rights_status": "Creator rights apply; reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "high",
+      "learn": [
+        "Organic hand-drawn figures and expressive poses",
+        "How people and industrial objects can share one illustration",
+        "Use of linework to connect abstract concepts"
+      ],
+      "avoid": [
+        "Do not reproduce the exact drawing or its handwritten wording"
+      ]
+    },
+    {
+      "id": "REF-ILL-03",
+      "category": "editorial-illustration",
+      "title": "Port and global trade illustration",
+      "publisher": "IEP / Università Bocconi",
+      "source_page": "https://iep.unibocconi.eu/geopolitics-and-globalisation-new-paradigm-more-trade-less-welfare",
+      "image_url": "https://iep.unibocconi.eu/sites/default/files/styles/image_compression/public/media/images/Screenshot%202024-04-23%20alle%2009.16.41.png?itok=1owiPCyJ",
+      "rights_status": "Publisher/creator rights apply; reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "high",
+      "learn": [
+        "Strong ship silhouette and port infrastructure recognition",
+        "Restrained use of red, dark ink and pale background",
+        "Large-scale subject hierarchy suitable for a video frame"
+      ],
+      "avoid": [
+        "Do not directly copy the palette or exact port composition"
+      ]
+    },
+    {
+      "id": "REF-ILL-04",
+      "category": "editorial-illustration",
+      "title": "Trade policy visual metaphor",
+      "publisher": "The Kathmandu Post",
+      "source_page": "https://kathmandupost.com/columns/2024/08/16/protectionism-for-developing-economies",
+      "image_url": "https://assets-api.kathmandupost.com/thumb.php?height=601&src=https%3A%2F%2Fassets-cdn.kathmandupost.com%2Fuploads%2Fsource%2Fnews%2F2024%2Fthird-party%2FUntitled2-1723772002.jpg&w=900",
+      "rights_status": "Publisher/creator rights apply; reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "medium",
+      "learn": [
+        "A hand, globe and ship can explain abstract trade relationships",
+        "Simple metaphor can communicate quickly"
+      ],
+      "avoid": [
+        "Do not adopt the flat corporate vector finish as the channel’s main illustration style"
+      ]
+    },
+    {
+      "id": "REF-ANN-01",
+      "category": "hand-drawn-annotation",
+      "title": "Editorial markup strokes",
+      "publisher": "CoolLanding / Veithly",
+      "source_page": "https://veithly.github.io/CoolLanding/",
+      "image_url": "https://veithly.github.io/CoolLanding/assets/editorial-marks-cut.png",
+      "rights_status": "Repository/site terms not verified; reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "high",
+      "learn": [
+        "Consistent stroke width, arrows, circles and underlines",
+        "Annotations should direct attention, not decorate randomly"
+      ],
+      "avoid": [
+        "Do not use the exact red marks as production artwork without permission",
+        "Avoid handwritten placeholder words as filler"
+      ]
+    },
+    {
+      "id": "REF-ANN-02",
+      "category": "hand-drawn-annotation",
+      "title": "Hand-drawn navigation map",
+      "publisher": "PBLWorks",
+      "source_page": "https://my.pblworks.org/node/11545",
+      "image_url": "https://my.pblworks.org/sites/default/files/images/navigation-map-888019476_2073x1451.jpeg",
+      "rights_status": "Publisher/creator rights apply; reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "high",
+      "learn": [
+        "Map path can be a single continuous drawing action",
+        "Simple route and landmarks are readable at a glance"
+      ],
+      "avoid": [
+        "Do not copy map labels or use an inaccurate geographic outline"
+      ]
+    },
+    {
+      "id": "REF-ANN-03",
+      "category": "hand-drawn-annotation",
+      "title": "Hand drawing in motion-design frames",
+      "publisher": "EPIC Agency",
+      "source_page": "https://www.epic.net/en/article/motion-design/",
+      "image_url": "https://cms.epic.net/thumbor/olRZV8QAJKrJneSvPFhtUDvgoFA%3D/fit-in/1024x/--/uploads/2024/03/Frame-10.png",
+      "rights_status": "Publisher/creator rights apply; reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "medium",
+      "learn": [
+        "The drawing hand must be visually connected to the path being revealed",
+        "A scene can be built through a sequence of small drawing actions"
+      ],
+      "avoid": [
+        "Do not copy the simple stock whiteboard character style as the channel’s premium illustration style"
+      ]
+    },
+    {
+      "id": "REF-ANN-04",
+      "category": "hand-drawn-annotation",
+      "title": "Hand-drawn financial journey illustration",
+      "publisher": "Behance project / Hưng Art",
+      "source_page": "https://www.behance.net/gallery/114859415/TLE-Group-Artwork-Digital-Art-Hand-Drawn-Watercolor",
+      "image_url": "https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/a56726114859415.60431c190fb8e.jpg",
+      "rights_status": "Creator rights apply; reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "high",
+      "learn": [
+        "Continuous line can connect otherwise separate subjects",
+        "Line density and object scale can create hierarchy"
+      ],
+      "avoid": [
+        "Do not use monochrome sketch as the default for every scene"
+      ]
+    },
+    {
+      "id": "REF-COL-01",
+      "category": "mixed-media-collage",
+      "title": "Geometric photographic editorial collage",
+      "publisher": "Matthew Hancock / Pinterest pin",
+      "source_page": "https://www.pinterest.com/pin/design-for-innovation-matthew-hancock--605945324878517326/",
+      "image_url": "https://i.pinimg.com/originals/79/97/85/79978503bf8d80ea3a36f54bc7e97028.png",
+      "rights_status": "Original creator rights apply; Pinterest is a discovery link. Reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "high",
+      "learn": [
+        "Asymmetric layout and purposeful overlap",
+        "Photo cutouts can interact with simple diagrams and geometric marks",
+        "Muted palette with one strong accent"
+      ],
+      "avoid": [
+        "Do not copy the exact geometric arrangement or use design elements as decoration without meaning"
+      ]
+    },
+    {
+      "id": "REF-COL-02",
+      "category": "mixed-media-collage",
+      "title": "Photographic cutout collage with graphic marks",
+      "publisher": "Selman Hosgör / Inspiration Grid",
+      "source_page": "https://theinspirationgrid.com/mesmerizing-collage-artworks-by-selman-hosgor/",
+      "image_url": "https://inspgr.id/app/uploads/2023/10/art-selman-hosgor-2023-17-1256x1536.jpg",
+      "rights_status": "Artist rights apply; reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "high",
+      "learn": [
+        "Photographic figures can be layered with large graphic shapes",
+        "Contrasting scales create rhythm and depth",
+        "One visual system can unify multiple subjects"
+      ],
+      "avoid": [
+        "Avoid overly decorative abstract marks that do not explain the narration"
+      ]
+    },
+    {
+      "id": "REF-COL-03",
+      "category": "mixed-media-collage",
+      "title": "Newspaper photographic cutout collage",
+      "publisher": "PixelBuddha",
+      "source_page": "https://pixelbuddha.net/effects/1852-retro-newspaper-collage-photo-effect",
+      "image_url": "https://pixelbuddha.net/storage/67656/conversions/retro-newspaper-collage-photo-effect-by-pixelbuddha-image-for-gallery-x2-1-medium.jpg",
+      "rights_status": "Commercial effect; license not verified. Reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "medium",
+      "learn": [
+        "Cutout edges and paper fragments create tactile depth",
+        "Photography can be integrated with editorial graphic layers"
+      ],
+      "avoid": [
+        "Do not use heavy grunge/newspaper texture as the default treatment"
+      ]
+    },
+    {
+      "id": "REF-COL-04",
+      "category": "mixed-media-collage",
+      "title": "Layered portrait and paper silhouette collage",
+      "publisher": "Studio Capace",
+      "source_page": "https://www.studiocapace.cl/master-consultoria-en-imagen-personal/",
+      "image_url": "https://4f75f8f708.clvaw-cdnwnd.com/55600b29b9db9b508729145652bee2fc/200000055-9434394345/Boss.png?ph=4f75f8f708",
+      "rights_status": "Creator rights apply; reference-only.",
+      "approval_status": "approved-for-style-reference-only",
+      "relevance": "medium",
+      "learn": [
+        "Controlled overlap between photographic portrait and graphic silhouette",
+        "Clear foreground/background separation"
+      ],
+      "avoid": [
+        "Avoid fashion-editorial subject matter when it does not serve the explainer topic"
+      ]
+    }
+  ],
+  "target_video_anchors": [
+    {
+      "id": "TARGET-01",
+      "file": "target-style-15.jpg",
+      "timecode": "00:15",
+      "description": "Hai nhân vật/tư liệu thật, cờ và tài liệu được ghép trên nền sáng. Dùng làm chuẩn tham chiếu gần nhất cho cách xử lý ảnh tách nền trong video mẫu."
+    },
+    {
+      "id": "TARGET-02",
+      "file": "target-style-80.jpg",
+      "timecode": "01:20",
+      "description": "Ảnh chủ thể, cờ quốc gia, tàu hàng, mũi tên và chữ chú thích được đặt thành một tổ hợp trực quan."
+    },
+    {
+      "id": "TARGET-03",
+      "file": "target-style-250.jpg",
+      "timecode": "04:10",
+      "description": "Calendar, cờ và mũi tên đơn giản hóa thông tin thời gian và quan hệ giữa các quốc gia."
+    }
+  ]
+}

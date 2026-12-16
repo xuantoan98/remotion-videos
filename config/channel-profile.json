@@ -1,0 +1,111 @@
+{
+  "channel": {
+    "language": "vi-VN",
+    "audience": "Người Việt phổ thông, không giả định có kiến thức chuyên ngành",
+    "tone": [
+      "rõ ràng",
+      "giải thích",
+      "trung lập",
+      "gần gũi"
+    ],
+    "default_duration_minutes": {
+      "min": 8,
+      "max": 12
+    },
+    "speaking_rate_words_per_minute": {
+      "min": 125,
+      "max": 145
+    }
+  },
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "aspect_ratio": "16:9",
+    "container": "mp4",
+    "codec": "h264"
+  },
+  "visual_style": {
+    "identity": "premium-editorial-cutout-handdrawn",
+    "background": "#FFFFFF",
+    "palette": {
+      "ink": "#171717",
+      "secondary": "#334155",
+      "red": "#D62828",
+      "navy": "#172554",
+      "yellow": "#F4C542",
+      "blue": "#2563EB",
+      "white": "#FFFFFF",
+      "paper": "#FFFFFF"
+    },
+    "primary_font_family": "Arial, Noto Sans, sans-serif",
+    "handwriting_font_family": "Kalam, Comic Sans MS, Segoe Print, cursive",
+    "line_style": "consistent organic hand-drawn strokes with controlled imperfections and restrained annotation",
+    "composition": "layered editorial collage on a clean white canvas; one hero visual with supporting cutouts and annotations; no default cards or slide grids",
+    "visual_change_guideline_seconds": {
+      "min": 2,
+      "max": 4
+    },
+    "typical_layers_per_scene": {
+      "min": 3,
+      "max": 8
+    },
+    "max_visual_layers_per_scene": 25,
+    "allow_per_video_style_overrides": true,
+    "template_system": "fixed-visual-recipe-layered",
+    "description": "Premium editorial explainer combining documentary cutouts, 2D editorial illustration and purposeful hand-drawn annotation.",
+    "asset_families": [
+      "documentary_cutout",
+      "editorial_2d_illustration",
+      "hand_drawn_annotation",
+      "source_backed_vector_data"
+    ],
+    "quality_tier": "premium",
+    "asset_production_mode": "hybrid",
+    "reference_board": "assets/reference-board/",
+    "default_style_id": "premium-editorial-cutout-handdrawn",
+    "style_note": "The user may provide a style name. Use the default if omitted; preserve the fixed channel palette and engine constraints."
+  },
+  "voice": {
+    "provider": "vieneu-local-app",
+    "voice_id": "",
+    "format": "wav",
+    "config": "config/tts.json",
+    "note": "Uses the bundled VieNeu-TTS-v2 app through its local HTTP API. Configure config/tts.json and start the local TTS service before generation. Leave voice_id empty to use the default voice."
+  },
+  "assets": {
+    "preferred_visuals": [
+      "rights_cleared_documentary_photo_cutout",
+      "premium_editorial_2d_illustration",
+      "original_svg_annotation_and_data_visual",
+      "approved_reusable_asset"
+    ],
+    "prefer_transparent_background": true,
+    "require_source_ledger": true,
+    "allow_generated_illustrations": true,
+    "allow_generated_fake_documentary_photos": false,
+    "do_not_bake_text_into_raster_images": true,
+    "require_visual_brief": false,
+    "require_visual_review": false,
+    "require_asset_provenance": true,
+    "approved_only_for_render": false,
+    "preview_requires_existing_files": true,
+    "strict_review_is_optional": true,
+    "note": "Keep brief/review notes short. Preview requires real local files and safe paths. Pending metadata warns; explicit rejected/prohibited assets block. Strict audit is optional before publication."
+  },
+  "delivery": {
+    "preview_required": true,
+    "final_filename": "final.mp4",
+    "include_script": true,
+    "include_storyboard": true,
+    "include_source_ledger": true,
+    "include_asset_manifest": true
+  },
+  "engine": {
+    "composition_id": "ExplainerVideo",
+    "engine_path": "engine/src",
+    "job_data_pattern": "jobs/<slug>/storyboard/video.json",
+    "runtime_assets_root": "public/jobs/<slug>/assets",
+    "protected": true
+  }
+}

@@ -1,0 +1,123 @@
+export type PaletteToken = 'ink' | 'secondary' | 'red' | 'navy' | 'yellow' | 'blue' | 'white' | 'paper';
+
+/** Editorial intent: this does not impose a slide layout. */
+export type TemplateId =
+  | 'hook'
+  | 'chapter'
+  | 'photo-callout'
+  | 'timeline'
+  | 'stat'
+  | 'comparison'
+  | 'cause-effect'
+  | 'quote'
+  | 'recap'
+  | 'outro';
+
+/** Reusable whiteboard/cutout visual language. */
+export type VisualRecipe =
+  | 'whiteboard-draw'
+  | 'handwrite'
+  | 'cutout-reveal'
+  | 'collage-build'
+  | 'timeline-draw'
+  | 'map-draw'
+  | 'process-build'
+  | 'comparison-build'
+  | 'animated-stat'
+  | 'character-action';
+
+export type CameraPreset = 'static' | 'slow-zoom-in' | 'slow-pan-left' | 'slow-pan-right';
+export type LayerAction =
+  | 'hold'
+  | 'draw-on'
+  | 'handwrite'
+  | 'pop-in'
+  | 'slide-in'
+  | 'scale-in'
+  | 'fade-in'
+  | 'wipe-reveal'
+  | 'float'
+  | 'pulse'
+  | 'counter';
+export type EntryDirection = 'left' | 'right' | 'top' | 'bottom';
+export type TextStyleToken = 'display' | 'headline' | 'subhead' | 'body' | 'label' | 'handwritten' | 'number';
+
+export type Point = { x: number; y: number };
+
+export type VisualLayerBase = {
+  id: string;
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+  startSec: number;
+  durationSec: number;
+  zIndex?: number;
+  rotation?: number;
+  opacity?: number;
+  entryFrom?: EntryDirection;
+};
+
+export type ImageLayer = VisualLayerBase & {
+  kind: 'image';
+  src: string;
+  alt: string;
+  fit?: 'contain' | 'cover';
+  action: Extract<LayerAction, 'hold' | 'pop-in' | 'slide-in' | 'scale-in' | 'fade-in' | 'wipe-reveal' | 'float' | 'pulse'>;
+};
+
+export type TextLayer = VisualLayerBase & {
+  kind: 'text';
+  text: string;
+  styleToken: TextStyleToken;
+  textColor?: PaletteToken;
+  align?: 'left' | 'center' | 'right';
+  action: Extract<LayerAction, 'hold' | 'handwrite' | 'pop-in' | 'slide-in' | 'scale-in' | 'fade-in' | 'wipe-reveal' | 'float' | 'pulse' | 'counter'>;
+};
+
+export type PathLayer = VisualLayerBase & {
+  kind: 'path';
+  points: Point[];
+  strokeColor?: PaletteToken;
+  strokeWidth?: number;
+  arrowHead?: boolean;
+  showHand?: boolean;
+  action: 'hold' | 'draw-on' | 'fade-in';
+};
+
+export type ShapeLayer = VisualLayerBase & {
+  kind: 'shape';
+  shape: 'circle' | 'ellipse' | 'rectangle' | 'line';
+  fillColor?: PaletteToken;
+  strokeColor?: PaletteToken;
+  strokeWidth?: number;
+  showHand?: boolean;
+  action: 'hold' | 'draw-on' | 'pop-in' | 'scale-in' | 'fade-in' | 'pulse';
+};
+
+export type VisualLayer = ImageLayer | TextLayer | PathLayer | ShapeLayer;
+
+export type VideoScene = {
+  id: string;
+  template: TemplateId;
+  visualRecipe: VisualRecipe;
+  durationSec: number;
+  narration: string;
+  sourceIds: string[];
+  chapter?: string;
+  cameraPreset?: CameraPreset;
+  layers: VisualLayer[];
+};
+
+export type VideoProject = {
+  title: string;
+  language: 'vi-VN';
+  width: 1920;
+  height: 1080;
+  fps: 30;
+  voiceoverPath?: string;
+  brandLabel?: string;
+  targetDurationSec?: number;
+};
+
+export type ExplainerVideoProps = { project: VideoProject; scenes: VideoScene[] };
