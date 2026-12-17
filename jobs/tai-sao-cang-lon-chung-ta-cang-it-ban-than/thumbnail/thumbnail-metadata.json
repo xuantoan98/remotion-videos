@@ -1,0 +1,22 @@
+{
+  "job": "tai-sao-cang-lon-chung-ta-cang-it-ban-than",
+  "platform": "facebook-reels (profile: shorts)",
+  "width": 2160,
+  "height": 3840,
+  "selected_concept": "A",
+  "overlay_text": "Gọi ai bây giờ?",
+  "fonts": ["Noto Sans (OFL)", "Sriracha (OFL, concept B)"],
+  "libraries": ["roughjs 4.6.6 (MIT)", "perfect-freehand 1.2.3 (MIT)"],
+  "third_party_assets": [
+    { "asset": "Open Peeps characters", "creator": "Pablo Stanley via @dicebear/open-peeps", "license": "CC0 1.0" }
+  ],
+  "job_assets": ["phone-blank-rough.svg", "coffee-cup-rough.svg (không dùng trong bản chọn)"],
+  "outputs": {
+    "final_png": "thumbnail/thumbnail-final.png",
+    "final_jpg": "thumbnail/thumbnail-final.jpg",
+    "preview_small": "thumbnail/thumbnail-preview-small.jpg",
+    "variants": ["thumbnail/thumbnail-a.png", "thumbnail/thumbnail-b.png", "thumbnail/thumbnail-c.png"],
+    "build": "thumbnail/build/build-thumbnails.mjs"
+  },
+  "image_generation_provider": "none (vẽ bằng SVG + Rough.js, không dùng API trả phí)"
+}
