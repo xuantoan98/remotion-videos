@@ -1,0 +1,67 @@
+{
+  "job_slug": "cai-chet-khong-ai-doan-truoc-cua-de-che-nokia",
+  "video_title": "Cái chết không ai đoán trước của Đế chế Nokia",
+  "platform": "youtube",
+  "width": 3840,
+  "height": 2160,
+  "aspect_ratio": "16:9",
+  "selected_concept": "A",
+  "variants": {
+    "A": {
+      "route": "subject-stakes",
+      "file": "thumbnail-a.png",
+      "text": "Thủ phạm không phải iPhone",
+      "source_ids": [
+        "N08",
+        "N09"
+      ]
+    },
+    "B": {
+      "route": "scale-contrast",
+      "file": "thumbnail-b.png",
+      "text": "49% → 3,5% · 2007 · 2012 · thị phần smartphone",
+      "source_ids": [
+        "N07"
+      ]
+    },
+    "C": {
+      "route": "map-evidence-metaphor",
+      "file": "thumbnail-c.png",
+      "text": "Căn bệnh bên trong",
+      "source_ids": [
+        "N09"
+      ]
+    }
+  },
+  "outputs": {
+    "final_png": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/thumbnail/thumbnail-final.png",
+    "final_jpg": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/thumbnail/thumbnail-final.jpg",
+    "preview_small": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/thumbnail/thumbnail-preview-small.jpg",
+    "art_dir": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/thumbnail/art/"
+  },
+  "artwork_provider": "Job's original SVG assets roughened with scripts/roughen-svg.mjs (svg2roughjs/Rough.js) + Rough.js backgrounds + perfect-freehand marker strokes + one Open Peeps character via @dicebear/open-peeps; composed in HTML, rendered with headless Google Chrome",
+  "image_generation_model": null,
+  "typography": "Noto Sans Bold, HTML text layer (editable in build/thumbnail-*.html)",
+  "third_party_assets": [
+    {
+      "file": "thumbnail/art/manager-peep.svg",
+      "used_in": [
+        "C"
+      ],
+      "source": "Open Peeps by Pablo Stanley (openpeeps.com), generated with @dicebear/open-peeps 9.x",
+      "license": "Artwork CC0 1.0; DiceBear code MIT",
+      "attribution_required": false
+    }
+  ],
+  "rights": "Project-original SVG art + CC0 Open Peeps character; no logos, photos or paid/AI-generated images",
+  "build_script": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/thumbnail/build/build-thumbnails.mjs",
+  "version": "v2-hand-drawn",
+  "previous_version": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/thumbnail/v1-svg-flat/",
+  "libraries": {
+    "roughjs": "4.6.6 MIT",
+    "svg2roughjs": "3.2.3 MIT",
+    "perfect-freehand": "1.2.3 MIT",
+    "@dicebear/core": "9.x MIT",
+    "@dicebear/open-peeps": "9.x MIT (art CC0)"
+  }
+}
