@@ -8,6 +8,8 @@ Người dùng chỉ cần cung cấp:
 - Chủ đề.
 - Phong cách hình ảnh (tùy chọn; mặc định: `premium-editorial-cutout-handdrawn`).
 
+- Định dạng (tùy chọn; mặc định `youtube-long`). Khi người dùng nhắc tới Facebook, Reels, video dọc/9:16 hoặc kênh tâm lý/hành vi, dùng `facebook-reels` và tuân theo `docs/facebook-reels-content-rule.md` cùng `.claude/skills/explainer-video/references/facebook-reels.md`: 9:16, 45–90 giây, có phụ đề, cấu trúc hook (0–2 giây) → story → explanation → takeaway, chủ đề thuộc ba series của kênh và không trùng video đã làm.
+
 Nếu không chỉ định phong cách, dùng giá trị mặc định từ `config/channel-profile.json`. Chỉ dùng các style/preset đã được định nghĩa sẵn trong dự án; không được tự tạo design system mới cho mỗi video.
 
 ## Cấu trúc dự án được bảo vệ
@@ -22,8 +24,8 @@ Nếu không chỉ định phong cách, dùng giá trị mặc định từ `con
 
 Khi người dùng yêu cầu làm video, hãy thực hiện tất cả các bước sau mà không cần prompt riêng:
 
-1. Tạo job bằng `node scripts/create-job.mjs "<topic>" --style "<style>"`.
-2. Nghiên cứu chủ đề và viết lời dẫn (narration) tiếng Việt súc tích kèm ghi chú nguồn. Viết hook và phần kết trước theo `.claude/skills/explainer-video/references/hook-and-ending.md`: 5 giây đầu là cú sốc từ sự thật mạnh nhất, hook ≤ 30 giây có lời hứa; phần kết trả lời câu hỏi ở hook, có câu hỏi cho người xem và lời chào kết kênh, cảnh `outro` cuối dài 5–10 giây.
+1. Tạo job bằng `node scripts/create-job.mjs "<topic>" --style "<style>"` (thêm `--format facebook-reels` cho Reels).
+2. Nghiên cứu chủ đề và viết lời dẫn (narration) tiếng Việt súc tích kèm ghi chú nguồn. Viết hook và phần kết trước theo `.claude/skills/explainer-video/references/hook-and-ending.md`: 5 giây đầu là cú sốc từ sự thật mạnh nhất, hook ≤ 30 giây có lời hứa; phần kết trả lời câu hỏi ở hook, có câu hỏi cho người xem và lời chào kết kênh, cảnh `outro` cuối dài 5–10 giây. (Với `facebook-reels`, dùng cấu trúc bốn nhịp trong `facebook-reels.md` thay cho quy tắc này.)
 3. Tạo storyboard nhiều layer sử dụng các content template, visual recipe và action đã đăng ký.
 4. Chạy skill Visual Art bên trong: quyết định loại hình ảnh, tạo/tìm nguồn asset, lưu các file thực tế và ghi lại metadata khả dụng. Không được tạm dừng sau khi lập kế hoạch.
 5. Kiểm tra (validate) storyboard và asset. Tự động sửa lỗi khi có thể.

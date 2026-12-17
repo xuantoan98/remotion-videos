@@ -1,5 +1,25 @@
 # Nhật ký thay đổi
 
+## Chưa phát hành — Định dạng Facebook Reels
+
+- Thêm định dạng `facebook-reels` theo `docs/facebook-reels-content-rule.md`:
+  - khung 1080×1920 (9:16), 45–90 giây, phụ đề bắt buộc;
+  - bốn nhịp hook → story → explanation → takeaway;
+  - ba series nội dung.
+  Thông số nằm ở `config/channel-profile.json → formats`. Mặc định vẫn là `youtube-long`.
+- Engine:
+  - `project.width`/`height` nhận 1920×1080 hoặc 1080×1920;
+  - thêm `project.format`, `project.captions` và `scene.beat`;
+  - thêm `Captions.tsx`, tạo phụ đề tự động từ `scene.narration` (tách theo dấu câu, tối đa 8 từ, cân bằng hai dòng, thời gian ước lượng theo số từ);
+  - trên khung dọc, chữ nhỏ được phóng to để đọc được trên điện thoại.
+  Video 16:9 cũ render không đổi.
+- `create-job.mjs --format facebook-reels`: tạo storyboard dọc và mục brief Reels.
+- `scripts/list-topics.mjs`: liệt kê series, hook và thông điệp của các job đã làm để tránh trùng chủ đề.
+- `validate-storyboard.mjs` kiểm tra theo định dạng:
+  - Reels: kích thước, phụ đề, thứ tự nhịp, hook ≤ 2,5 s, tổng 45–90 s, vùng an toàn UI, nguồn ở phần giải thích;
+  - kiểm tra hook/phần kết dài vẫn áp dụng cho `youtube-long`.
+- Skill `explainer-video`, CLAUDE.md và schema storyboard cập nhật theo.
+
 ## Chưa phát hành — Vẽ tay miễn phí + font tiếng Việt đóng gói sẵn
 
 - Engine: áp font chính **Noto Sans** (variable, OFL) làm font gốc của composition. Trước đây engine không khai báo font chính nên chữ rơi về font mặc định có chân trên máy không có Arial.

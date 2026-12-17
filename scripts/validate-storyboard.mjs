@@ -71,20 +71,34 @@ const minAnimatedLayersForLongScene = limits.minAnimatedLayersForLongScene ?? 2;
 const longSceneThresholdSeconds = limits.longSceneThresholdSeconds ?? 5;
 const maxAnimationGapSeconds = limits.maxAnimationGapSeconds ?? 4;
 
+let channelProfile = {};
+try { channelProfile = JSON.parse(fs.readFileSync(path.join(root, 'config/channel-profile.json'), 'utf8')); } catch { /* format rules optional */ }
+const formatId = isObject(data.project) && data.project.format ? data.project.format : 'youtube-long';
+const formatSpec = channelProfile.formats?.[formatId];
+const isReels = formatId === 'facebook-reels';
+const canvasW = isObject(data.project) && Number.isFinite(data.project.width) ? data.project.width : 1920;
+const canvasH = isObject(data.project) && Number.isFinite(data.project.height) ? data.project.height : 1080;
+const beats = new Set(['hook', 'story', 'explanation', 'takeaway']);
+
 onlyKeys(data, ['project', 'scenes'], 'root');
 if (!isObject(data.project)) fail('project is required');
 else {
-  onlyKeys(data.project, ['title', 'language', 'width', 'height', 'fps', 'voiceoverPath', 'brandLabel', 'targetDurationSec'], 'project');
+  onlyKeys(data.project, ['title', 'language', 'width', 'height', 'fps', 'format', 'captions', 'voiceoverPath', 'brandLabel', 'targetDurationSec'], 'project');
   if (!isText(data.project.title)) fail('project.title must be a non-empty string');
   if (data.project.language !== 'vi-VN') fail('project.language must be vi-VN');
-  if (data.project.width !== 1920 || data.project.height !== 1080 || data.project.fps !== 30) fail('project output must be 1920x1080 at 30 fps');
+  if (channelProfile.formats && !formatSpec) fail(`project.format '${formatId}' is not registered in config/channel-profile.json`);
+  const expectedW = formatSpec?.width ?? 1920;
+  const expectedH = formatSpec?.height ?? 1080;
+  if (data.project.width !== expectedW || data.project.height !== expectedH || data.project.fps !== 30) fail(`project output for ${formatId} must be ${expectedW}x${expectedH} at 30 fps`);
+  if (data.project.captions !== undefined && typeof data.project.captions !== 'boolean') fail('project.captions must be boolean');
+  if (formatSpec?.captions && data.project.captions !== true) fail(`${formatId} requires burned-in subtitles: set project.captions to true`);
   if (data.project.targetDurationSec !== undefined && (!Number.isFinite(data.project.targetDurationSec) || data.project.targetDurationSec <= 0)) fail('project.targetDurationSec must be a positive number');
   if (data.project.voiceoverPath !== undefined) safePublicFile(data.project.voiceoverPath, 'project.voiceoverPath');
   if (data.project.brandLabel !== undefined && typeof data.project.brandLabel !== 'string') fail('project.brandLabel must be a string');
 }
 
 if (!Array.isArray(data.scenes) || data.scenes.length === 0) fail('scenes must be a non-empty array');
-const sceneKeys = ['id', 'template', 'visualRecipe', 'durationSec', 'audioPath', 'audioDurationSec', 'narration', 'sourceIds', 'chapter', 'cameraPreset', 'layers'];
+const sceneKeys = ['id', 'template', 'beat', 'visualRecipe', 'durationSec', 'audioPath', 'audioDurationSec', 'narration', 'sourceIds', 'chapter', 'cameraPreset', 'layers'];
 const seenSceneIds = new Set();
 let totalSeconds = 0;
 let fadeOnlyStreak = 0;
@@ -101,6 +115,8 @@ for (const [sceneIndex, scene] of (Array.isArray(data.scenes) ? data.scenes : []
     seenSceneIds.add(scene.id);
   }
   if (!contentTemplates.has(scene.template)) fail(`${label}.template '${scene.template}' is not registered`);
+  if (scene.beat !== undefined && !beats.has(scene.beat)) fail(`${label}.beat must be hook, story, explanation or takeaway`);
+  if (isReels && scene.beat === undefined) fail(`${label}.beat is required for facebook-reels (hook → story → explanation → takeaway)`);
   if (!visualRecipes.has(scene.visualRecipe)) fail(`${label}.visualRecipe '${scene.visualRecipe}' is not registered`);
   if (!Number.isFinite(scene.durationSec) || scene.durationSec < 2 || scene.durationSec > 30) fail(`${label}.durationSec must be between 2 and 30 seconds`);
   else totalSeconds += Number.isFinite(scene.audioDurationSec) && scene.audioDurationSec > 0 ? scene.audioDurationSec : scene.durationSec;
@@ -155,10 +171,18 @@ for (const [sceneIndex, scene] of (Array.isArray(data.scenes) ? data.scenes : []
     for (const key of ['x', 'y', 'width', 'height', 'startSec', 'durationSec']) {
       if (!Number.isFinite(layer[key])) fail(`${layerLabel}.${key} must be a number`);
     }
-    if (Number.isFinite(layer.x) && (layer.x < 0 || layer.x > 1920)) fail(`${layerLabel}.x must be between 0 and 1920`);
-    if (Number.isFinite(layer.y) && (layer.y < 0 || layer.y > 1080)) fail(`${layerLabel}.y must be between 0 and 1080`);
-    if (Number.isFinite(layer.width) && (layer.width <= 0 || layer.width > 1920 || layer.x + layer.width > 1920)) fail(`${layerLabel}.width must fit inside the 1920px canvas`);
-    if (Number.isFinite(layer.height) && (layer.height <= 0 || layer.height > 1080 || layer.y + layer.height > 1080)) fail(`${layerLabel}.height must fit inside the 1080px canvas`);
+    if (Number.isFinite(layer.x) && (layer.x < 0 || layer.x > canvasW)) fail(`${layerLabel}.x must be between 0 and ${canvasW}`);
+    if (Number.isFinite(layer.y) && (layer.y < 0 || layer.y > canvasH)) fail(`${layerLabel}.y must be between 0 and ${canvasH}`);
+    if (Number.isFinite(layer.width) && (layer.width <= 0 || layer.width > canvasW || layer.x + layer.width > canvasW)) fail(`${layerLabel}.width must fit inside the ${canvasW}px canvas`);
+    if (Number.isFinite(layer.height) && (layer.height <= 0 || layer.height > canvasH || layer.y + layer.height > canvasH)) fail(`${layerLabel}.height must fit inside the ${canvasH}px canvas`);
+    const safe = formatSpec?.safe_zone;
+    if (safe && kind === 'text' && [layer.x, layer.y, layer.width, layer.height].every(Number.isFinite)) {
+      const bottom = layer.y + layer.height;
+      if (layer.y < safe.top) warn(`${layerLabel} text starts at y=${layer.y}, inside the top UI zone (< ${safe.top}px).`);
+      if (bottom > safe.caption_band[0]) warn(`${layerLabel} text reaches y=${bottom}, into the subtitle band / bottom UI (≥ ${safe.caption_band[0]}px); move key text higher.`);
+      // Reels action buttons (like/comment/share) sit in the lower half of the right edge.
+      if (bottom > canvasH * 0.55 && layer.x + layer.width > canvasW - safe.right_ui_margin) warn(`${layerLabel} text reaches the right-hand action buttons (> ${canvasW - safe.right_ui_margin}px in the lower half).`);
+    }
     if (Number.isFinite(layer.startSec) && layer.startSec < 0) fail(`${layerLabel}.startSec cannot be negative`);
     if (Number.isFinite(layer.durationSec) && layer.durationSec <= 0) fail(`${layerLabel}.durationSec must be positive`);
     if (Number.isFinite(layer.startSec) && Number.isFinite(layer.durationSec) && Number.isFinite(scene.durationSec) && layer.startSec + layer.durationSec > scene.durationSec + 0.05) {
@@ -256,7 +280,7 @@ for (const [sceneIndex, scene] of (Array.isArray(data.scenes) ? data.scenes : []
 
 // ── Hook and ending structure (see .claude/skills/explainer-video/references/hook-and-ending.md) ──
 // Structural rules apply to real videos (5+ scenes); the 1-scene job template is exempt.
-if (Array.isArray(data.scenes) && data.scenes.length >= 5 && data.scenes.every(isObject)) {
+if (!isReels && Array.isArray(data.scenes) && data.scenes.length >= 5 && data.scenes.every(isObject)) {
   const scenes = data.scenes;
   const sec = (scene) => (Number.isFinite(scene.audioDurationSec) && scene.audioDurationSec > 0 ? scene.audioDurationSec : scene.durationSec) || 0;
   const templateRange = (id) => (registry.contentTemplates || []).find((t) => t.id === id)?.recommendedSeconds || null;
@@ -287,6 +311,29 @@ if (Array.isArray(data.scenes) && data.scenes.length >= 5 && data.scenes.every(i
   if (ending.length && !/\?/.test(endingText)) warn('Ending has no question for the viewer; ask one that applies the lesson to their own life or work.');
   if (ending.length && !/(theo dõi|đăng ký|hẹn gặp|cảm ơn bạn đã xem)/i.test(endingText)) warn('Ending has no channel sign-off (e.g. invite viewers to follow the channel).');
   if (ending.some((s) => Array.isArray(s.sourceIds) && s.sourceIds.length)) warn('Ending scenes cite sources; the ending should answer and conclude, not introduce new facts.');
+}
+
+// ── Facebook Reels structure (see .claude/skills/explainer-video/references/facebook-reels.md) ──
+if (isReels && Array.isArray(data.scenes) && data.scenes.length >= 4 && data.scenes.every(isObject)) {
+  const scenes = data.scenes;
+  const sec = (scene) => (Number.isFinite(scene.audioDurationSec) && scene.audioDurationSec > 0 ? scene.audioDurationSec : scene.durationSec) || 0;
+  const order = ['hook', 'story', 'explanation', 'takeaway'];
+  const seq = scenes.map((s) => order.indexOf(s.beat));
+  if (seq[0] !== 0) fail(`${scenes[0].id} must be the hook beat (question or curious situation in the first 2 seconds).`);
+  if (seq[seq.length - 1] !== 3) fail(`The last scene (${scenes[scenes.length - 1].id}) must be the takeaway beat.`);
+  for (let i = 1; i < seq.length; i++) if (seq[i] >= 0 && seq[i - 1] >= 0 && seq[i] < seq[i - 1]) fail(`${scenes[i].id}: beats must run hook → story → explanation → takeaway (found '${scenes[i].beat}' after '${scenes[i - 1].beat}').`);
+  for (const beat of order) if (!scenes.some((s) => s.beat === beat)) fail(`Missing '${beat}' beat; every Reel needs hook → story → explanation → takeaway.`);
+  if (scenes.filter((s) => s.beat === 'hook').length > 1) warn('More than one hook scene; the hook is a single 0–2 s question or situation.');
+  const hookMax = formatSpec?.hook_max_seconds ?? 2.5;
+  if (sec(scenes[0]) > hookMax + 0.5) warn(`${scenes[0].id} (hook) lasts ${sec(scenes[0]).toFixed(1)}s; the question/situation must land within ~2 s (≤ ${hookMax}s).`);
+  const hookFirstVisual = Math.min(...(scenes[0].layers || []).filter((l) => l?.action && l.action !== 'hold').map((l) => l.startSec ?? 99));
+  if (hookFirstVisual > 0.3) warn(`${scenes[0].id} shows its first visual at ${hookFirstVisual.toFixed(1)}s; start drawing at 0 s.`);
+  const totalReel = scenes.reduce((a, s) => a + sec(s), 0);
+  const range = formatSpec?.duration_seconds;
+  if (range && (totalReel < range.min || totalReel > range.max)) warn(`Reel lasts ${totalReel.toFixed(1)}s; target ${range.min}–${range.max}s.`);
+  const takeaway = scenes.filter((s) => s.beat === 'takeaway');
+  if (takeaway.some((s) => Array.isArray(s.sourceIds) && s.sourceIds.length)) warn('Takeaway scenes cite sources; the takeaway should conclude, not add new facts.');
+  if (!scenes.filter((s) => s.beat === 'explanation').some((s) => Array.isArray(s.sourceIds) && s.sourceIds.length)) warn('No explanation scene cites a source; psychology/science/finance claims must be verified (rule §5.3).');
 }
 
 const sceneAudioCount = Array.isArray(data.scenes) ?data.scenes.filter((scene) => Boolean(scene?.audioPath && scene?.audioDurationSec)).length : 0;

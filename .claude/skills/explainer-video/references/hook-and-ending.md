@@ -1,5 +1,7 @@
 # Hook và phần kết — quy tắc bắt buộc
 
+> Áp dụng cho định dạng `youtube-long`. Reels (`facebook-reels`) dùng `facebook-reels.md`.
+
 Hai phần quyết định người xem có ở lại và có nhớ video hay không. Viết chúng **trước** các chương giữa, sau khi đã có source ledger, và điền vào `01-brief.md` (mục "Hook & phần kết") trước khi dựng storyboard.
 
 ## 1. Chuẩn bị từ nghiên cứu

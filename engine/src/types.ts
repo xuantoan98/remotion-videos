@@ -109,17 +109,29 @@ export type VideoScene = {
   audioDurationSec?: number;
   narration: string;
   sourceIds: string[];
+  /** Story beat for short-form formats (facebook-reels): hook → story → explanation → takeaway. */
+  beat?: StoryBeat;
   chapter?: string;
   cameraPreset?: CameraPreset;
   layers: VisualLayer[];
 };
 
+export type StoryBeat = 'hook' | 'story' | 'explanation' | 'takeaway';
+
+/** Registered output formats; see config/channel-profile.json → formats. */
+export type VideoFormat = 'youtube-long' | 'facebook-reels';
+
 export type VideoProject = {
   title: string;
   language: 'vi-VN';
-  width: 1920;
-  height: 1080;
+  /** 1920x1080 for youtube-long, 1080x1920 for facebook-reels. */
+  width: 1920 | 1080;
+  height: 1080 | 1920;
   fps: 30;
+  /** Defaults to youtube-long when omitted (older jobs). */
+  format?: VideoFormat;
+  /** Burn in subtitles generated from each scene's narration. */
+  captions?: boolean;
   voiceoverPath?: string;
   brandLabel?: string;
   targetDurationSec?: number;

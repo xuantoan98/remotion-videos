@@ -16,17 +16,22 @@ Biến chủ đề thành một file MP4 đã render. Không được dừng l�
 
 Đọc `CLAUDE.md`, `config/channel-profile.json`, `config/template-registry.json`, `docs/style-bible.md`, `assets/reference-board/README.md`, `assets/reference-board/reference-manifest.json` và `.claude/skills/explainer-visual-art/SKILL.md`. Chỉ đọc các tài liệu khác khi một vấn đề cụ thể đòi hỏi. Không được nạp toàn bộ tài liệu của dự án vào context.
 
+## Chọn định dạng
+
+- `youtube-long` (mặc định): 16:9, 8–12 phút, hook và phần kết theo `references/hook-and-ending.md`.
+- `facebook-reels`: dùng khi người dùng nhắc tới Facebook, Reels, video dọc/9:16, hoặc kênh tâm lý/hành vi. Video 9:16, 45–90 giây, có phụ đề, cấu trúc hook → story → explanation → takeaway. **Đọc `docs/facebook-reels-content-rule.md` và `references/facebook-reels.md`.** Hai file này thay cho `hook-and-ending.md` và thay các bước 4–5 bên dưới. Chủ đề phải thuộc một trong ba series và không trùng video đã làm (`node scripts/list-topics.mjs --format facebook-reels`).
+
 ## Quy trình
 
-1. Phân tích chủ đề và style tùy chọn. Dùng giá trị mặc định của kênh cho ngôn ngữ, khán giả, tỉ lệ khung hình và thời lượng.
-2. Tạo job bằng `node scripts/create-job.mjs "<topic>" --style "<style>"`. Dùng slug mà lệnh in ra.
+1. Phân tích chủ đề, style và định dạng. Dùng giá trị của định dạng trong `config/channel-profile.json → formats` cho tỉ lệ khung hình, thời lượng và phụ đề.
+2. Tạo job bằng `node scripts/create-job.mjs "<topic>" --style "<style>" [--format facebook-reels]`. Dùng slug mà lệnh in ra.
 3. Chỉ nghiên cứu những nhận định cần thiết cho câu chuyện. Ưu tiên nguồn gốc/nguồn có thẩm quyền. Lưu các nguồn quan trọng vào `research/source-ledger.csv`; không viết bài luận nghiên cứu.
 4. Viết hook và phần kết **trước** các chương giữa, theo `references/hook-and-ending.md`: điền mục "Hook & phần kết" trong `01-brief.md` (câu hỏi trọng tâm, lời giải thích phổ biến, sự thật mạnh nhất, câu trả lời ngắn). Hook ≤ 30 giây: cú sốc trong 5 giây đầu từ sự thật mạnh nhất → lật niềm tin → manh mối cụ thể → lời hứa. Phần kết: trả lời đúng câu hỏi ở hook (lặp lại hình ảnh của hook) → ẩn dụ cuối → câu hỏi cho người xem → chào kết kênh; cảnh `outro` cuối dài 5–10 giây.
 5. Viết voiceover các chương giữa bằng tiếng Việt tự nhiên, 3–5 ý chính.
 6. Tạo storyboard JSON bằng các template, visual recipe và action có sẵn. Giữ các cảnh sinh động về mặt hình ảnh, nhưng tránh dùng quá nhiều layer.
 7. Thực thi `.claude/skills/explainer-visual-art/SKILL.md` nội bộ trong một lượt liên tục: lên kế hoạch asset ngắn gọn, tạo/tìm nguồn các file thật, kiểm tra chúng bằng mắt và cập nhật manifest. Không được dừng lại chờ phê duyệt, trừ khi một thao tác trả phí, một provider bị thiếu hoặc một hình ảnh thực tế thật sự mơ hồ đòi hỏi ý kiến của người dùng.
 8. **Tuyệt đối không đưa đường dẫn ảnh vào storyboard cho đến khi file cục bộ tương ứng đã tồn tại.** Nếu việc tạo/tìm nguồn thất bại, dùng một SVG/path/shape đã đăng ký phù hợp, hoặc bỏ layer ảnh đó và thiết kế lại cảnh.
-9. Chạy `node scripts/validate-storyboard.mjs jobs/<slug>/storyboard/video.json` và `node scripts/validate-assets.mjs <slug>`. Sửa lỗi. Có thể báo cáo các cảnh báo nhưng chúng không nên chặn bản preview, **trừ cảnh báo về hook/phần kết: phải sửa trước khi tạo giọng đọc** (sửa sau phải tạo lại giọng).
+9. Chạy `node scripts/validate-storyboard.mjs jobs/<slug>/storyboard/video.json` và `node scripts/validate-assets.mjs <slug>`. Sửa lỗi. Có thể báo cáo các cảnh báo nhưng chúng không nên chặn bản preview, **trừ cảnh báo về hook/phần kết (hoặc cấu trúc/thời lượng Reels): phải sửa trước khi tạo giọng đọc** (sửa sau phải tạo lại giọng).
 10. Giọng đọc là mặc định, không cần người dùng yêu cầu riêng. Kiểm tra VieNeu bằng `http://127.0.0.1:8787/api/health` (theo `config/tts.json`):
    - **Đang chạy:** thực thi `node scripts/generate-voiceover.mjs <slug>` (một đoạn WAV cho mỗi cảnh, ghi `audioPath`/`audioDurationSec` vào storyboard), rồi render bằng `node scripts/render-video.mjs <slug>`.
    - **Không chạy:** render bản không tiếng bằng `node scripts/render-video.mjs <slug>`. Không được cài đặt, khởi động hay sửa app VieNeu.
@@ -50,4 +55,4 @@ Mặc định: Premium Editorial Cutout + Hand-drawn. Dùng cutout tư liệu th
 
 ## Thumbnail tùy chọn
 
-Sau khi render video thành công, hãy cho người dùng biết họ có thể tạo thumbnail để đăng tải bằng `/explainer-thumbnail <job-slug> [youtube|shorts]`. Không được tự động chạy nó trừ khi được yêu cầu.
+Sau khi render video `youtube-long` thành công, hãy cho người dùng biết họ có thể tạo thumbnail để đăng tải bằng `/explainer-thumbnail <job-slug> [youtube|shorts]`. Không được tự động chạy nó trừ khi được yêu cầu.
