@@ -2,7 +2,8 @@ import React from 'react';
 import { AbsoluteFill, Audio, Sequence, staticFile } from 'remotion';
 import type { ExplainerVideoProps } from './types';
 import { SceneRenderer } from './SceneRenderer';
-import { getSceneSequenceDurationFrames } from './timing';
+import { getEffectiveSceneDurationSec, getSceneSequenceDurationFrames } from './timing';
+import { SceneCaptions } from './Captions';
 import { ensureChannelFonts, PRIMARY_FONT_STACK } from './fonts';
 
 export const ExplainerVideo: React.FC<ExplainerVideoProps> = ({ project, scenes }) => {
@@ -16,6 +17,7 @@ export const ExplainerVideo: React.FC<ExplainerVideoProps> = ({ project, scenes 
     return (
       <Sequence key={scene.id} from={from} durationInFrames={durationInFrames} name={`${scene.id} · ${scene.visualRecipe}`}>
         <SceneRenderer scene={scene} />
+        {project.captions ? <SceneCaptions narration={scene.narration} durationSec={getEffectiveSceneDurationSec(scene)} /> : null}
         {hasSceneAudio && scene.audioPath ? <Audio src={staticFile(scene.audioPath)} /> : null}
       </Sequence>
     );

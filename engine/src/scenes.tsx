@@ -1,5 +1,5 @@
 import React from 'react';
-import { Img, interpolate, staticFile, spring } from 'remotion';
+import { Img, interpolate, staticFile, spring, useVideoConfig } from 'remotion';
 import type {
   ImageLayer,
   PaletteToken,
@@ -32,6 +32,25 @@ const TEXT_STYLES: Record<TextLayer['styleToken'], React.CSSProperties> = {
   handwritten: { fontSize: 55, lineHeight: 1.12, fontWeight: 400, fontFamily: HANDWRITING_FONT_STACK },
   number: { fontSize: 158, lineHeight: 0.95, fontWeight: 900, letterSpacing: -5 },
 };
+
+/**
+ * Vertical (9:16) videos are watched full-screen on phones: small tokens are enlarged so
+ * annotations stay readable. Display/number are already large relative to a 1080px width.
+ */
+const VERTICAL_TEXT_SCALE: Record<TextLayer['styleToken'], number> = {
+  display: 1, number: 1, headline: 1.2, subhead: 1.3, body: 1.4, label: 1.4, handwritten: 1.6,
+};
+
+function getTextStyle(token: TextLayer['styleToken'], isVertical: boolean): React.CSSProperties {
+  const base = TEXT_STYLES[token];
+  if (!isVertical) return base;
+  const k = VERTICAL_TEXT_SCALE[token];
+  return {
+    ...base,
+    fontSize: Number(base.fontSize) * k,
+    letterSpacing: base.letterSpacing !== undefined ? Number(base.letterSpacing) * k : undefined,
+  };
+}
 
 const clamp01 = (value: number) => Math.max(0, Math.min(1, value));
 const assetSrc = (src: string) => staticFile(src.replace(/^\//, ''));
@@ -200,12 +219,13 @@ function formatCounterValue(value: string, progress: number) {
 }
 
 const TextVisual: React.FC<{ layer: TextLayer; frame: number; fps: number }> = ({ layer, frame, fps }) => {
+  const { width: canvasWidth, height: canvasHeight } = useVideoConfig();
   const timing = getProgress(frame, fps, layer.startSec, layer.durationSec);
   if (!timing.visible) return null;
   const motion = getEntryStyle(layer, timing.localFrame, timing.durationFrames, fps);
   const isHandwrite = layer.action === 'handwrite';
   const text = layer.action === 'counter' ? formatCounterValue(layer.text, timing.progress) : layer.text;
-  const textStyle = TEXT_STYLES[layer.styleToken];
+  const textStyle = getTextStyle(layer.styleToken, canvasHeight > canvasWidth);
   const handLeft = Math.max(-20, Math.min(layer.width - 22, timing.progress * layer.width - 12));
 
   return (
