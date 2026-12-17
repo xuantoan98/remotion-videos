@@ -26,7 +26,7 @@ Claude map file này sang `storyboard/video.json`: `id`, `beat`, `narration` và
 
 ---
 
-## Phase 1: Hợp đồng và cấu hình (chưa gọi API)
+## Phase 1: Hợp đồng và cấu hình (chưa gọi API) — ✅ xong
 **Mục tiêu:** có beat sheet dùng ngay được, kể cả khi chỉ có Claude.
 - `templates/beat-sheet.schema.json`
 - `scripts/validate-beat-sheet.mjs`: kiểm tra trường bắt buộc, `sceneId` duy nhất, `beat` hợp lệ theo format, `sourceIds` phải có trong `research/source-ledger.csv`, độ dài narration.
@@ -35,7 +35,9 @@ Claude map file này sang `storyboard/video.json`: `id`, `beat`, `narration` và
 
 **Hoàn thành khi:** validator chạy được trên một beat sheet mẫu tạo từ một job cũ (chỉ đọc, không ghi đè job).
 
-## Phase 2: Provider adapter (mock)
+## Phase 2: Provider adapter (mock) — ✅ xong
+Đã làm: `scripts/lib/llm/vai-provider.mjs`, `scripts/lib/llm/router.mjs` (định tuyến + fallback Claude), `scripts/lib/llm/mock-vai-server.mjs`, `scripts/test-llm.mjs` (23 test với mock, chạy `node scripts/test-llm.mjs`). Health check không retry để fallback nhanh.
+
 - `scripts/lib/llm/vai-provider.mjs` cung cấp `healthCheck()`, `generateText()`, `generateStructuredOutput(schema)`.
   - Định dạng request đặt trong config (`requestFormat: "openai-chat"` là giả định **UNVERIFIED**), để đổi sang API thật mà không phải sửa code.
   - Timeout; retry tối đa 2 lần cho lỗi tạm thời (408/429/5xx/network); không retry 400/401/403.
