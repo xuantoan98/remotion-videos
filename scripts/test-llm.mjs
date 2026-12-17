@@ -530,3 +530,17 @@ test('CLI: invented number is sent back; if VAI keeps it, the task falls back to
   r = await cli(['scriptWriting', cliJob, '--routing', cliRouting]);
   assert.equal(r.code, 2, 'unsupported numbers are never kept');
 });
+
+test('truncated replies (finish_reason length) are flagged: text header warns, JSON gets a correction round', async () => {
+  fresh(); setupCliJob();
+  mock.enqueue({ json: { data: [] } }, { content: '### 2. Dữ kiện\n- Ánh đèn [SRC-A]\n- bị cắt giữa chừ', finishReason: 'length' });
+  const r = await cli(['contentAnalysis', cliJob, '--routing', cliRouting]);
+  assert.equal(r.code, 0, r.stderr);
+  assert.equal(r.result.truncated, true);
+  assert.match(fs.readFileSync(path.join(cliDir, 'research/vai-analysis.md'), 'utf8'), /TRUNCATED/);
+  fresh();
+  mock.enqueue({ content: JSON.stringify(goodSheet), finishReason: 'length' }, { content: JSON.stringify(goodSheet) });
+  const s2 = await vai().generateStructuredOutput({ task: 'storyboard', prompt: 'x', validate });
+  assert.equal(s2.corrections, 1);
+  assert.match(mock.requests[1].body.messages.at(-1).content, /cut off/);
+});

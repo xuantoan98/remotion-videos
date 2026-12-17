@@ -42,6 +42,8 @@ export const REQUEST_FORMATS = {
       const u = body.usage || {};
       return {
         text,
+        // 'length' = the reply hit max_tokens and is cut off (VAI-1.3 spends output tokens on reasoning).
+        truncated: body.choices[0].finish_reason === 'length',
         usage: {
           promptTokens: u.prompt_tokens ?? null,
           completionTokens: u.completion_tokens ?? null,
@@ -188,7 +190,7 @@ export function createVaiProvider({ config = {}, env = process.env, logFile, fet
     try {
       const { value, attempts } = await withRetry(async () => format.parseResponse(await callOnce('POST', config.chatPath || '/chat/completions', body)));
       const latencyMs = Date.now() - started;
-      appendLog(logFile, { ts: new Date().toISOString(), provider: 'vai', model, task, status: 'ok', attempts, latencyMs, promptChars, ...value.usage });
+      appendLog(logFile, { ts: new Date().toISOString(), provider: 'vai', model, task, status: value.truncated ? 'truncated' : 'ok', attempts, latencyMs, promptChars, ...value.usage });
       return { ...value, latencyMs, attempts };
     } catch (err) {
       appendLog(logFile, { ts: new Date().toISOString(), provider: 'vai', model, task, status: 'error', code: err.code, httpStatus: err.status, attempts: err.attempts ?? 1, latencyMs: Date.now() - started, promptChars });
@@ -240,6 +242,7 @@ export function createVaiProvider({ config = {}, env = process.env, logFile, fet
         data = extractJson(res.text);
         lastData = data;
         lastProblems = validate ? (validate(data)?.errors ?? []) : [];
+        if (res.truncated) lastProblems.unshift('Output was cut off (max tokens). Return a shorter, complete JSON object.');
       } catch (err) {
         lastProblems = [`Output is ${err.message}. Return only one JSON object, no prose and no code fences.`];
       }

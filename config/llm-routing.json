@@ -35,7 +35,7 @@
       "maxRetries": 2,
       "maxJsonCorrections": 2,
       "temperature": 0.6,
-      "maxOutputTokens": 4096,
+      "maxOutputTokens": 12000,
       "verifiedNote": "Verified 2026-12-17 with a real request: OpenAI-compatible chat completions at https://viettelai.vn/model-as-a-service/v1 (source: platform.viettelai.vn model page, tab Tích hợp), Bearer auth, model id 'VAI-1.3', GET /models works as health check. Context window 512K; supports stream, function calling, JSON schema. Completion tokens include reasoning tokens."
     }
   }

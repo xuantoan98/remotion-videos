@@ -27,7 +27,7 @@ export async function startMockVai() {
     else if (item.content !== undefined) {
       payload = JSON.stringify({
         id: `mock-${requests.length}`,
-        choices: [{ index: 0, message: { role: 'assistant', content: item.content }, finish_reason: 'stop' }],
+        choices: [{ index: 0, message: { role: 'assistant', content: item.content }, finish_reason: item.finishReason ?? 'stop' }],
         usage: { prompt_tokens: 100, completion_tokens: 50, total_tokens: 150 },
       });
     } else payload = JSON.stringify({ error: { message: `mock status ${status}` } });
