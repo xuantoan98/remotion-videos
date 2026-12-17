@@ -1,0 +1,138 @@
+// Validation core for jobs/<slug>/script/beat-sheet.json (see templates/beat-sheet.schema.json).
+// Pure function: no file writes. Reused by scripts/validate-beat-sheet.mjs and the LLM provider
+// correction loop, which sends `errors` back to the model.
+import fs from 'node:fs';
+import path from 'node:path';
+
+// Measured from existing jobs' per-scene VieNeu audio (≈ 4.4 Vietnamese syllables per second).
+export const WORDS_PER_SECOND = 4.4;
+
+const isObject = (v) => v !== null && typeof v === 'object' && !Array.isArray(v);
+const isText = (v) => typeof v === 'string' && v.trim().length > 0;
+const words = (s) => (isText(s) ? s.trim().split(/\s+/).length : 0);
+export const estimateSeconds = (narration) => words(narration) / WORDS_PER_SECOND;
+
+/** Read the source_id column of a source-ledger.csv (RFC 4180 quoting). */
+export function readLedgerIds(file) {
+  if (!file || !fs.existsSync(file)) return null;
+  const text = fs.readFileSync(file, 'utf8').replace(/^﻿/, '');
+  const rows = [];
+  let row = [], field = '', quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) {
+      if (c === '"' && text[i + 1] === '"') { field += '"'; i++; }
+      else if (c === '"') quoted = false;
+      else field += c;
+    } else if (c === '"') quoted = true;
+    else if (c === ',') { row.push(field); field = ''; }
+    else if (c === '\n' || c === '\r') {
+      if (c === '\r' && text[i + 1] === '\n') i++;
+      row.push(field); rows.push(row); row = []; field = '';
+    } else field += c;
+  }
+  if (field || row.length) { row.push(field); rows.push(row); }
+  const header = rows.shift() || [];
+  const col = header.findIndex((h) => h.trim() === 'source_id');
+  if (col < 0) return null;
+  return new Set(rows.map((r) => (r[col] || '').trim()).filter(Boolean));
+}
+
+/**
+ * @param {unknown} data parsed beat sheet
+ * @param {{ registry?: object, channelProfile?: object, ledgerIds?: Set<string>|null }} ctx
+ * @returns {{ errors: string[], warnings: string[], stats: object }}
+ */
+export function validateBeatSheet(data, ctx = {}) {
+  const errors = [];
+  const warnings = [];
+  const fail = (m) => errors.push(m);
+  const warn = (m) => warnings.push(m);
+  const { registry = {}, channelProfile = {}, ledgerIds = null } = ctx;
+  const templateIds = new Set((registry.contentTemplates || []).map((t) => t.id));
+  const recipeIds = new Set((registry.visualRecipes || []).map((r) => r.id));
+  const maxWords = registry.globalLimits?.maxOnScreenWordsPerScene ?? 24;
+  const beats = ['hook', 'story', 'explanation', 'takeaway'];
+
+  if (!isObject(data)) return { errors: ['beat sheet must be a JSON object'], warnings, stats: {} };
+  for (const k of Object.keys(data)) if (!['topic', 'format', 'centralQuestion', 'provider', 'scenes'].includes(k)) fail(`${k} is not allowed at top level`);
+  if (!isText(data.topic)) fail('topic must be a non-empty string');
+  const format = data.format;
+  if (!['youtube-long', 'facebook-reels'].includes(format)) fail(`format must be youtube-long or facebook-reels (got ${JSON.stringify(format)})`);
+  if (data.provider !== undefined && !['vai', 'claude'].includes(data.provider)) fail('provider must be vai or claude');
+  const isReels = format === 'facebook-reels';
+  if (!Array.isArray(data.scenes) || data.scenes.length === 0) {
+    fail('scenes must be a non-empty array');
+    return { errors, warnings, stats: {} };
+  }
+  if (ledgerIds === null) warn('No research/source-ledger.csv found; sourceIds were not checked against sources.');
+
+  const seen = new Set();
+  const sceneKeys = ['sceneId', 'beat', 'suggestedTemplate', 'suggestedRecipe', 'narration', 'onScreenText', 'visualIntent', 'sourceIds'];
+  let totalSec = 0;
+  data.scenes.forEach((s, i) => {
+    const label = `scenes[${i}]${isObject(s) && isText(s.sceneId) ? ` (${s.sceneId})` : ''}`;
+    if (!isObject(s)) { fail(`${label} must be an object`); return; }
+    for (const k of Object.keys(s)) if (!sceneKeys.includes(k)) fail(`${label}.${k} is not allowed; layout, timing and audio fields belong to the storyboard`);
+    if (!isText(s.sceneId) || !/^SC\d{2,3}$/.test(s.sceneId)) fail(`${label}.sceneId must look like SC01`);
+    else if (seen.has(s.sceneId)) fail(`${label}.sceneId duplicates ${s.sceneId}`);
+    else seen.add(s.sceneId);
+    if (s.beat !== undefined && !beats.includes(s.beat)) fail(`${label}.beat must be one of ${beats.join(', ')}`);
+    if (isReels && s.beat === undefined) fail(`${label}.beat is required for facebook-reels`);
+    if (s.suggestedTemplate !== undefined && !templateIds.has(s.suggestedTemplate)) fail(`${label}.suggestedTemplate '${s.suggestedTemplate}' is not a registered content template (${[...templateIds].join(', ')})`);
+    if (s.suggestedRecipe !== undefined && !recipeIds.has(s.suggestedRecipe)) fail(`${label}.suggestedRecipe '${s.suggestedRecipe}' is not a registered visual recipe (${[...recipeIds].join(', ')})`);
+    if (!isText(s.narration)) fail(`${label}.narration must be non-empty spoken Vietnamese text`);
+    else {
+      const sec = estimateSeconds(s.narration);
+      totalSec += sec;
+      if (/[<>{}\[\]]|https?:\/\//.test(s.narration)) fail(`${label}.narration contains markup, brackets or URLs; it is read aloud verbatim by TTS`);
+      if (!isReels && (sec < 3 || sec > 18)) warn(`${label}.narration ≈ ${sec.toFixed(1)}s; keep one idea per scene (about 5–15 s).`);
+    }
+    if (s.onScreenText !== undefined && typeof s.onScreenText !== 'string') fail(`${label}.onScreenText must be a string`);
+    else if (words(s.onScreenText) > maxWords) warn(`${label}.onScreenText has ${words(s.onScreenText)} words (target ≤ ${maxWords}).`);
+    if (!isText(s.visualIntent)) fail(`${label}.visualIntent must describe what the scene shows`);
+    if (!Array.isArray(s.sourceIds) || s.sourceIds.some((v) => typeof v !== 'string')) fail(`${label}.sourceIds must be an array of strings (use [] when the scene states no facts)`);
+    else if (ledgerIds) for (const id of s.sourceIds) if (!ledgerIds.has(id)) fail(`${label}.sourceIds '${id}' is not in research/source-ledger.csv; never invent sources`);
+  });
+
+  const scenes = data.scenes.filter(isObject);
+  const cites = (s) => Array.isArray(s.sourceIds) && s.sourceIds.length > 0;
+  if (isReels && scenes.length >= 1) {
+    const seq = scenes.map((s) => beats.indexOf(s.beat));
+    if (seq[0] !== 0) fail(`${scenes[0].sceneId} must be the hook beat.`);
+    if (seq[seq.length - 1] !== 3) fail(`The last scene (${scenes[scenes.length - 1].sceneId}) must be the takeaway beat.`);
+    for (let i = 1; i < seq.length; i++) if (seq[i] >= 0 && seq[i - 1] >= 0 && seq[i] < seq[i - 1]) fail(`${scenes[i].sceneId}: beats must run hook → story → explanation → takeaway.`);
+    for (const b of beats) if (!scenes.some((s) => s.beat === b)) fail(`Missing '${b}' beat.`);
+    const hookMax = channelProfile.formats?.['facebook-reels']?.hook_max_seconds ?? 2.5;
+    const hook = scenes.find((s) => s.beat === 'hook');
+    if (hook && estimateSeconds(hook.narration) > hookMax + 1) warn(`Hook narration ≈ ${estimateSeconds(hook.narration).toFixed(1)}s; the hook should land in 0–${hookMax}s.`);
+    if (!scenes.filter((s) => s.beat === 'explanation').some(cites)) warn('No explanation scene cites a source; claims must be backed by the ledger.');
+    if (scenes.filter((s) => s.beat === 'takeaway').some(cites)) warn('Takeaway cites sources; it should conclude, not add facts.');
+  }
+  if (!isReels && scenes.length >= 5) {
+    if (scenes[0].suggestedTemplate !== undefined && scenes[0].suggestedTemplate !== 'hook') fail(`${scenes[0].sceneId} must be the hook (suggestedTemplate 'hook').`);
+    const last = scenes[scenes.length - 1];
+    if (last.suggestedTemplate !== undefined && last.suggestedTemplate !== 'outro') fail(`${last.sceneId} must be the outro (suggestedTemplate 'outro').`);
+    const endText = last.narration || '';
+    if (!/\?/.test(endText)) warn('Last scene has no question for the viewer.');
+    if (!/(theo dõi|đăng ký|hẹn gặp|cảm ơn bạn đã xem)/i.test(endText)) warn('Last scene has no channel sign-off.');
+    if (cites(last)) warn('Last scene cites sources; the ending should conclude, not add facts.');
+  }
+
+  const range = channelProfile.formats?.[format]?.duration_seconds;
+  if (range && (totalSec < range.min * 0.85 || totalSec > range.max * 1.15)) {
+    warn(`Estimated narration ≈ ${Math.round(totalSec)}s; ${format} targets ${range.min}–${range.max}s.`);
+  }
+  return { errors, warnings, stats: { scenes: data.scenes.length, estimatedSec: Math.round(totalSec) } };
+}
+
+/** Load registry + channel profile + ledger for a beat sheet stored at jobs/<slug>/script/beat-sheet.json. */
+export function loadContext(beatSheetPath, { root = process.cwd(), ledger } = {}) {
+  const readJson = (p) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return {}; } };
+  const ledgerPath = ledger ?? path.resolve(path.dirname(beatSheetPath), '..', 'research', 'source-ledger.csv');
+  return {
+    registry: readJson(path.join(root, 'config/template-registry.json')),
+    channelProfile: readJson(path.join(root, 'config/channel-profile.json')),
+    ledgerIds: readLedgerIds(ledgerPath),
+  };
+}

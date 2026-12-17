@@ -1,0 +1,76 @@
+# Kế hoạch tích hợp Viettel VAI-1.3
+
+Branch: `feat/vai-llm-integration`
+
+## Nguyên tắc
+- Claude vẫn là orchestrator. VAI-1.3 chỉ sinh **nội dung ngữ nghĩa tiếng Việt**: phân tích nguồn, lời dẫn, beat, chữ trên màn hình, ý đồ hình ảnh.
+- Phần kỹ thuật của storyboard vẫn do Claude làm: layout, timing, `visualRecipe`, `action`, `styleToken`, `audioPath`.
+- Không sửa: TTS VieNeu, audio sync, engine Remotion, skill Visual Art, Reference Board, skill thumbnail, các job cũ, schema storyboard.
+- Khi VAI tắt hoặc lỗi, quy trình giữ nguyên như hiện nay: Claude tự làm. Không thêm adapter Claude API, vì Claude đã là agent và không phát sinh chi phí.
+- Chưa có tài liệu API, nên mọi phần gọi API được đánh dấu **UNVERIFIED** và cấu hình qua file config. Không được tuyên bố "tích hợp thành công" khi chưa có request thật.
+
+## Hợp đồng trung gian: `beat-sheet.json`
+Đây là điểm nối duy nhất giữa VAI và storyboard. Tôi chọn JSON phẳng, ít trường để model dễ sinh đúng.
+
+```json
+{
+  "topic": "...", "format": "facebook-reels|youtube-long",
+  "scenes": [
+    { "sceneId": "SC01", "beat": "hook|story|explanation|takeaway|outro|...",
+      "narration": "...", "onScreenText": "...", "visualIntent": "...",
+      "sourceIds": ["..."] }
+  ]
+}
+```
+Claude map file này sang `storyboard/video.json`: `id`, `beat`, `narration` và `sourceIds` giữ nguyên, còn template, recipe và layer do Claude chọn. Vì vậy hợp đồng audio sync (`scene.narration` là văn bản được đọc) không đổi.
+
+---
+
+## Phase 1: Hợp đồng và cấu hình (chưa gọi API)
+**Mục tiêu:** có beat sheet dùng ngay được, kể cả khi chỉ có Claude.
+- `templates/beat-sheet.schema.json`
+- `scripts/validate-beat-sheet.mjs`: kiểm tra trường bắt buộc, `sceneId` duy nhất, `beat` hợp lệ theo format, `sourceIds` phải có trong `research/source-ledger.csv`, độ dài narration.
+- `config/llm-routing.json`: `enabled: false` (mặc định), các tác vụ `contentAnalysis`, `scriptWriting`, `storyboard` (= beat sheet), `visualBrief` trỏ tới `vai`; `codeAndRender` và `qualityReview` trỏ tới `claude`.
+- `.env.example`: `VAI_API_KEY`, `VAI_BASE_URL`, `VAI_MODEL`.
+
+**Hoàn thành khi:** validator chạy được trên một beat sheet mẫu tạo từ một job cũ (chỉ đọc, không ghi đè job).
+
+## Phase 2: Provider adapter (mock)
+- `scripts/lib/llm/vai-provider.mjs` cung cấp `healthCheck()`, `generateText()`, `generateStructuredOutput(schema)`.
+  - Định dạng request đặt trong config (`requestFormat: "openai-chat"` là giả định **UNVERIFIED**), để đổi sang API thật mà không phải sửa code.
+  - Timeout; retry tối đa 2 lần cho lỗi tạm thời (408/429/5xx/network); không retry 400/401/403.
+  - Trích JSON từ output; nếu sai thì sửa tối đa 2 lần, gửi kèm lỗi validator.
+  - Ghi log usage vào `jobs/<slug>/logs/llm-usage.jsonl` (gồm provider, tác vụ, thời gian, token, trạng thái). Không ghi khóa API.
+- `scripts/lib/llm/mock-vai-server.mjs`: server cục bộ giả lập các trường hợp ok, timeout, 500, 401 và JSON hỏng.
+
+**Hoàn thành khi:** test với mock pass cho các trường hợp timeout, retry, lỗi vĩnh viễn và JSON hỏng.
+
+## Phase 3: CLI tác vụ và prompt
+- `scripts/llm-task.mjs <task> <slug>`:
+  - `contentAnalysis`: đọc `research/` và ghi `research/vai-analysis.md`.
+  - `scriptWriting`: ghi `script/beat-sheet.json`, sau đó chạy validate.
+  - `visualBrief`: ghi `visual/vai-visual-intent.md`.
+- Mã thoát: `0` là ok, `2` nghĩa là VAI tắt hoặc không khả dụng (agent tự làm), `1` là lỗi khác.
+- Prompt đặt trong `prompts/vai/*.md`, chứa quy tắc kênh, hook/ending và Reels; cấm thêm sự thật không có `sourceId`.
+
+**Hoàn thành khi:** chạy được với mock server và báo đúng fallback khi `enabled: false`.
+
+## Phase 4: Nối vào skill
+- Cập nhật `SKILL.md` của `explainer-video` (và chỉ thêm một dòng vào CLAUDE.md):
+  - Nếu `llm-routing.enabled` và `healthCheck` ok, gọi `llm-task.mjs`. Claude kiểm tra lại sự thật dựa trên nguồn rồi map beat sheet sang storyboard.
+  - Nếu không, giữ quy trình cũ.
+
+**Hoàn thành khi:** quy trình với `enabled: false` giống hệt bản trên `master`.
+
+## Phase 5: Test hồi quy
+- Bộ test với mock (`scripts/test-llm.mjs`), gồm test 3–6 trong yêu cầu.
+- Hồi quy audio sync: chạy `validate-storyboard.mjs` trên các job cũ và xác nhận không có thay đổi nào trong `engine/`, `providers/` và `scripts/generate-voiceover.mjs`. Không render lại job cũ.
+
+## Phase 6: API thật (đang chặn, chờ tài liệu và token)
+- Xác minh URL gốc, kiểu xác thực, model ID, định dạng, giới hạn; chỉnh config và adapter.
+- Test 1 (kết nối) và 2 (viết lời dẫn tiếng Việt) bằng request thật.
+- So sánh A/B Claude và VAI trên cùng chủ đề và nguồn: chất lượng, độ chính xác sự thật, văn tiếng Việt, tỷ lệ đúng schema, thời gian phản hồi, token và chi phí. Ghi vào `docs/vai-ab-results.md`.
+- Hướng dẫn migration và bật `enabled: true`.
+
+## Mỗi phase một commit
+Thứ tự: 1 → 2 → 3 → 4 → 5. Phase 6 làm khi có tài liệu. Các file job và roughen-svg đang thay đổi sẵn trong working tree không được commit vào branch này.

@@ -1,0 +1,39 @@
+{
+  "version": "0.1.0",
+  "enabled": false,
+  "note": "Routes content-generation tasks to an LLM provider. 'claude' = the Claude Code agent does the task itself (current workflow, no API call). 'vai' = call Viettel VAI-1.3 through scripts/llm-task.mjs, then Claude checks facts and maps the output into the storyboard. When enabled is false, or VAI's health check fails, every task falls back to 'claude'. Switch a task by editing this file; no code change needed.",
+  "tasks": {
+    "contentAnalysis": "vai",
+    "scriptWriting": "vai",
+    "storyboard": "vai",
+    "visualBrief": "vai",
+    "codeAndRender": "claude",
+    "qualityReview": "claude"
+  },
+  "taskOutputs": {
+    "contentAnalysis": "research/vai-analysis.md",
+    "scriptWriting": "script/beat-sheet.json",
+    "storyboard": "script/beat-sheet.json",
+    "visualBrief": "visual/vai-visual-intent.md"
+  },
+  "claudeOnly": ["codeAndRender", "qualityReview"],
+  "providers": {
+    "vai": {
+      "verified": false,
+      "unverifiedNote": "No public API documentation for VAI-1.3 Model Hub yet. Request format, endpoint path and auth header below are ASSUMPTIONS and must be confirmed against the official docs before enabling.",
+      "baseUrlEnv": "VAI_BASE_URL",
+      "apiKeyEnv": "VAI_API_KEY",
+      "modelEnv": "VAI_MODEL",
+      "requestFormat": "openai-chat",
+      "chatPath": "/chat/completions",
+      "healthPath": "/models",
+      "authHeader": "Authorization",
+      "authScheme": "Bearer",
+      "timeoutMs": 60000,
+      "maxRetries": 2,
+      "maxJsonCorrections": 2,
+      "temperature": 0.6,
+      "maxOutputTokens": 4096
+    }
+  }
+}
