@@ -126,6 +126,39 @@ export function validateBeatSheet(data, ctx = {}) {
   return { errors, warnings, stats: { scenes: data.scenes.length, estimatedSec: Math.round(totalSec) } };
 }
 
+/**
+ * Check that storyboard/video.json carries the beat sheet's semantic fields unchanged:
+ * same scene IDs in the same order, narration identical after trim (the TTS text and the
+ * key of the per-scene audio cache), beat and sourceIds identical.
+ * @returns {{ errors: string[], warnings: string[] }}
+ */
+export function compareWithStoryboard(sheet, storyboard) {
+  const errors = [];
+  const warnings = [];
+  const a = Array.isArray(sheet?.scenes) ? sheet.scenes : [];
+  const b = Array.isArray(storyboard?.scenes) ? storyboard.scenes : [];
+  const ids = (list, key) => list.map((s) => s?.[key]).join(', ');
+  if (ids(a, 'sceneId') !== ids(b, 'id')) {
+    errors.push(`Scene IDs differ: beat sheet [${ids(a, 'sceneId')}] vs storyboard [${ids(b, 'id')}]`);
+  }
+  const byId = new Map(b.map((s) => [s?.id, s]));
+  for (const s of a) {
+    const t = byId.get(s?.sceneId);
+    if (!t) continue;
+    const sn = String(s.narration ?? '').trim();
+    const tn = String(t.narration ?? '').trim();
+    if (sn !== tn) {
+      errors.push(sn.normalize('NFC') === tn.normalize('NFC')
+        ? `${s.sceneId}: narration differs only in Unicode normalization; normalize both to NFC`
+        : `${s.sceneId}: storyboard narration is not the beat sheet narration verbatim`);
+    }
+    if ((s.beat ?? null) !== (t.beat ?? null)) errors.push(`${s.sceneId}: beat '${s.beat}' vs storyboard '${t.beat}'`);
+    if (JSON.stringify(s.sourceIds ?? []) !== JSON.stringify(t.sourceIds ?? [])) errors.push(`${s.sceneId}: sourceIds differ from the storyboard`);
+    if (s.suggestedTemplate && t.template && s.suggestedTemplate !== t.template) warnings.push(`${s.sceneId}: template '${t.template}' replaces suggested '${s.suggestedTemplate}'`);
+  }
+  return { errors, warnings };
+}
+
 /** Load registry + channel profile + ledger for a beat sheet stored at jobs/<slug>/script/beat-sheet.json. */
 export function loadContext(beatSheetPath, { root = process.cwd(), ledger } = {}) {
   const readJson = (p) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return {}; } };

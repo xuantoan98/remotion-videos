@@ -131,7 +131,14 @@ function unknownSources(text) {
 function writeOutput({ text, data, model, origin }) {
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
   if (isStructured) {
-    const sheet = { ...data, provider: 'vai' };
+    // NFC so Vietnamese diacritics compare and hash the same as Claude-written narration.
+    const nfc = (v) => (typeof v === 'string' ? v.normalize('NFC') : v);
+    const sheet = {
+      ...data,
+      provider: 'vai',
+      scenes: data.scenes.map((s) => ({ ...s, narration: nfc(s.narration), onScreenText: nfc(s.onScreenText), visualIntent: nfc(s.visualIntent) })),
+    };
+    for (const s of sheet.scenes) if (s.onScreenText === undefined) delete s.onScreenText;
     fs.writeFileSync(outPath, `${JSON.stringify(sheet, null, 2)}\n`, 'utf8');
     const check = validate(sheet);
     return { warnings: check.warnings, stats: check.stats };

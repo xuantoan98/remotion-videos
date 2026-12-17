@@ -68,7 +68,9 @@ Claude map file này sang `storyboard/video.json`: `id`, `beat`, `narration` và
 
 **Hoàn thành khi:** quy trình với `enabled: false` giống hệt bản trên `master`.
 
-## Phase 5: Test hồi quy
+## Phase 5: Test hồi quy — ✅ xong
+Đã làm: `validate-beat-sheet.mjs --against-storyboard` (narration chép nguyên văn, ID, beat, sourceIds), narration VAI được chuẩn hoá NFC, 5 test hồi quy (tổng 36), `docs/vai-integration.md` (tài liệu và hướng dẫn bật), `docs/vai-test-results.md`.
+
 - Bộ test với mock (`scripts/test-llm.mjs`), gồm test 3–6 trong yêu cầu.
 - Hồi quy audio sync: chạy `validate-storyboard.mjs` trên các job cũ và xác nhận không có thay đổi nào trong `engine/`, `providers/` và `scripts/generate-voiceover.mjs`. Không render lại job cũ.
 

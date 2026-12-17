@@ -40,6 +40,7 @@ Dòng cuối stdout là `LLM_TASK_RESULT {json}`.
 - `onScreenText` → layer chữ (`kind: text`), tách dòng và đặt vị trí theo vùng an toàn.
 - `visualIntent` → hero visual và yếu tố phụ; layer, toạ độ, thời gian, action, styleToken do bạn đặt như cũ.
 - Không thêm trường nào khác từ beat sheet vào storyboard.
+- Sau khi dựng storyboard, chạy `node scripts/validate-beat-sheet.mjs jobs/<slug>/script/beat-sheet.json --against-storyboard`. Lệnh báo lỗi nếu ID cảnh, narration, beat hoặc sourceIds lệch giữa hai file. Nếu bạn sửa narration trong storyboard, sửa cả beat sheet cho khớp.
 
 Visual brief của VAI chỉ là gợi ý; quyết định asset cuối cùng theo skill Visual Art.
 

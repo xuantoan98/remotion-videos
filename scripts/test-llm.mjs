@@ -356,3 +356,82 @@ test('CLI: visualBrief needs a beat sheet; works once it exists', async () => {
   assert.equal(r.code, 0, r.stderr);
   assert.match(mock.requests.at(-1).body.messages[1].content, /SC05/);
 });
+
+// ── 8. Audio-sync regression (read-only over real jobs) ───────────────────────
+import crypto from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+import { compareWithStoryboard } from './lib/beat-sheet.mjs';
+
+const sha = (text) => crypto.createHash('sha256').update(text.trim(), 'utf8').digest('hex');
+const realJobs = fs.readdirSync('jobs').filter((j) => !j.startsWith('_') && fs.existsSync(path.join('jobs', j, 'storyboard/video.json')));
+const sheetFrom = (sb) => ({
+  topic: sb.project?.title || 'x', format: sb.project?.format || 'youtube-long',
+  scenes: sb.scenes.map((s) => ({ sceneId: s.id, ...(s.beat ? { beat: s.beat } : {}), narration: s.narration, visualIntent: 'x', sourceIds: s.sourceIds || [] })),
+});
+
+test('protected paths are identical to master (TTS, audio sync, engine, render, visual art, thumbnail, reference board)', (t) => {
+  let out;
+  try {
+    out = execFileSync('git', ['diff', '--name-only', 'master', '--', 'engine', 'src', 'providers', 'config/tts.json', 'config/channel-profile.json', 'config/template-registry.json', 'templates/storyboard.schema.json',
+      'scripts/generate-voiceover.mjs', 'scripts/render-video.mjs', 'scripts/sync-engine.mjs', 'scripts/validate-storyboard.mjs', 'scripts/validate-assets.mjs', 'scripts/lib/wav-duration.mjs',
+      '.claude/skills/explainer-visual-art', '.claude/skills/explainer-thumbnail', 'assets/reference-board'], { encoding: 'utf8' });
+  } catch { t.skip('git or master branch not available'); return; }
+  assert.equal(out.trim(), '', `changed protected files:\n${out}`);
+});
+
+test(`beat sheet round-trip keeps every per-scene audio cache key (${realJobs.length} jobs)`, () => {
+  let checkedSegments = 0;
+  for (const job of realJobs) {
+    const sb = JSON.parse(fs.readFileSync(path.join('jobs', job, 'storyboard/video.json'), 'utf8'));
+    const sheet = sheetFrom(sb);
+    assert.deepEqual(compareWithStoryboard(sheet, sb).errors, [], job);
+    // Apply the beat sheet back onto a copy, as the orchestrator does, and compare TTS keys.
+    const applied = structuredClone(sb);
+    const byId = new Map(sheet.scenes.map((s) => [s.sceneId, s]));
+    for (const s of applied.scenes) s.narration = byId.get(s.id).narration;
+    const manifestPath = path.join('jobs', job, 'audio/scene-audio-manifest.json');
+    if (!fs.existsSync(manifestPath)) continue;
+    const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+    const keys = new Map((manifest.segments || []).map((seg) => [seg.sceneId, seg.scriptSha256]));
+    for (const s of applied.scenes) {
+      if (!keys.has(s.id)) continue;
+      assert.equal(sha(s.narration), keys.get(s.id), `${job} ${s.id}: narration hash changed → TTS would regenerate / drift`);
+      checkedSegments++;
+    }
+    // audioPath / audioDurationSec untouched by the semantic round-trip.
+    assert.deepEqual(applied.scenes.map((s) => [s.audioPath, s.audioDurationSec]), sb.scenes.map((s) => [s.audioPath, s.audioDurationSec]));
+  }
+  assert.ok(checkedSegments > 0, 'at least one job with per-scene audio was checked');
+});
+
+test('compareWithStoryboard catches edited narration, NFC-only drift, reordered scenes and changed sources', () => {
+  const sb = JSON.parse(fs.readFileSync(path.join('jobs', realJobs[0], 'storyboard/video.json'), 'utf8'));
+  let sheet = sheetFrom(sb);
+  sheet.scenes[0].narration += ' thêm chữ';
+  assert.match(compareWithStoryboard(sheet, sb).errors.join('\n'), /not the beat sheet narration verbatim/);
+  sheet = sheetFrom(sb);
+  const nfd = structuredClone(sb); nfd.scenes[0].narration = nfd.scenes[0].narration.normalize('NFD');
+  if (nfd.scenes[0].narration !== sb.scenes[0].narration) assert.match(compareWithStoryboard(sheet, nfd).errors.join('\n'), /Unicode normalization/);
+  sheet = sheetFrom(sb); sheet.scenes.reverse();
+  assert.match(compareWithStoryboard(sheet, sb).errors.join('\n'), /Scene IDs differ/);
+  sheet = sheetFrom(sb); sheet.scenes[1].sourceIds = ['X'];
+  assert.match(compareWithStoryboard(sheet, sb).errors.join('\n'), /sourceIds differ/);
+});
+
+test('validate-storyboard still passes on every real job (unchanged validator)', async () => {
+  for (const job of realJobs) {
+    const code = await new Promise((resolve) => execFile(process.execPath, ['scripts/validate-storyboard.mjs', path.join('jobs', job, 'storyboard/video.json')], (err) => resolve(err ? err.code : 0)));
+    assert.equal(code, 0, `${job} storyboard no longer validates`);
+  }
+});
+
+test('llm-task writes VAI narration in NFC', async () => {
+  fresh(); setupCliJob();
+  const sheet = structuredClone(goodSheet);
+  sheet.scenes[0].narration = sheet.scenes[0].narration.normalize('NFD');
+  mock.enqueue({ json: { data: [] } }, { content: JSON.stringify(sheet) });
+  const r = await cli(['scriptWriting', cliJob, '--routing', cliRouting]);
+  assert.equal(r.code, 0, r.stderr);
+  const written = JSON.parse(fs.readFileSync(path.join(cliDir, 'script/beat-sheet.json'), 'utf8'));
+  assert.equal(written.scenes[0].narration, goodSheet.scenes[0].narration.normalize('NFC'));
+});
