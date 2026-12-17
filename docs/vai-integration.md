@@ -1,6 +1,6 @@
 # Tích hợp Viettel VAI-1.3
 
-Trạng thái: **chưa xác minh với API thật.** Toàn bộ phần gọi API đã được kiểm tra bằng server giả lập. Định dạng request hiện là giả định (OpenAI chat) cho tới khi có tài liệu chính thức. Mặc định `enabled: false`, quy trình làm video giữ nguyên.
+Trạng thái: **đã xác minh với API thật (2026-12-17).** VAI-1.3 Model Hub tương thích OpenAI chat: `https://viettelai.vn/model-as-a-service/v1`, model `VAI-1.3`, header `Authorization: Bearer`. Mặc định `enabled: false`, quy trình làm video giữ nguyên cho tới khi bạn bật.
 
 ## Phân vai
 

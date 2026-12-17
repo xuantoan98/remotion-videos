@@ -1,8 +1,8 @@
 // Viettel VAI-1.3 provider adapter.
 //
-// UNVERIFIED: there is no public API documentation for VAI-1.3 Model Hub yet. The wire format is
-// isolated in REQUEST_FORMATS and selected by config/llm-routing.json (providers.vai.requestFormat),
-// so the real format can be added without touching retry, timeout, JSON or logging logic.
+// VERIFIED 2026-12-17: VAI-1.3 Model Hub is OpenAI-compatible (POST {base}/chat/completions, Bearer auth,
+// model 'VAI-1.3'). The wire format stays isolated in REQUEST_FORMATS (providers.vai.requestFormat)
+// so other formats can be added without touching retry, timeout, JSON or logging logic.
 //
 // Interface (shared by any future provider):
 //   healthCheck()                                   -> { ok, reason?, latencyMs }
@@ -29,7 +29,7 @@ export class LlmError extends Error {
 
 // ── Wire formats ──────────────────────────────────────────────────────────────
 export const REQUEST_FORMATS = {
-  // ASSUMPTION: OpenAI-style chat completions. Confirm against the VAI Model Hub docs.
+  // OpenAI-style chat completions — verified against VAI Model Hub on 2026-12-17.
   'openai-chat': {
     buildRequest({ model, messages, temperature, maxOutputTokens, json }) {
       const body = { model, messages, temperature, max_tokens: maxOutputTokens };

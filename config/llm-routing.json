@@ -16,11 +16,13 @@
     "storyboard": "script/beat-sheet.json",
     "visualBrief": "visual/vai-visual-intent.md"
   },
-  "claudeOnly": ["codeAndRender", "qualityReview"],
+  "claudeOnly": [
+    "codeAndRender",
+    "qualityReview"
+  ],
   "providers": {
     "vai": {
-      "verified": false,
-      "unverifiedNote": "No public API documentation for VAI-1.3 Model Hub yet. Request format, endpoint path and auth header below are ASSUMPTIONS and must be confirmed against the official docs before enabling.",
+      "verified": true,
       "baseUrlEnv": "VAI_BASE_URL",
       "apiKeyEnv": "VAI_API_KEY",
       "modelEnv": "VAI_MODEL",
@@ -33,7 +35,8 @@
       "maxRetries": 2,
       "maxJsonCorrections": 2,
       "temperature": 0.6,
-      "maxOutputTokens": 4096
+      "maxOutputTokens": 4096,
+      "verifiedNote": "Verified 2026-12-17 with a real request: OpenAI-compatible chat completions at https://viettelai.vn/model-as-a-service/v1 (source: platform.viettelai.vn model page, tab Tích hợp), Bearer auth, model id 'VAI-1.3', GET /models works as health check. Context window 512K; supports stream, function calling, JSON schema. Completion tokens include reasoning tokens."
     }
   }
 }
