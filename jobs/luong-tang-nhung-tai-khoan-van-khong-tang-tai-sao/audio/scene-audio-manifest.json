@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "provider": "VieNeu-TTS-v2 local app",
+  "generatedAt": "2026-12-17T09:57:54.457Z",
+  "mode": "standard",
+  "emotion": "storytelling",
+  "voiceId": null,
+  "syncMode": "per-scene",
+  "complete": true,
+  "totalAudioSeconds": 59.28,
+  "segments": [
+    {
+      "sceneId": "SC01",
+      "outputFile": "audio/scenes/SC01.wav",
+      "durationSeconds": 1.92,
+      "scriptSha256": "1dbc899cf2e3243691336496d2731d555f3e767afd5c7b57fcd83a609a1c5763",
+      "settingsSha256": "217a26cb2c6e02e9d1b6c68c394a3173673f5a794c4be65e5c53d45f0aec6756",
+      "reused": false
+    },
+    {
+      "sceneId": "SC02",
+      "outputFile": "audio/scenes/SC02.wav",
+      "durationSeconds": 4.88,
+      "scriptSha256": "7799ceb6b14a5729900bffba1c6e71d6321d6335c18d458a99b23afe2ee8ecd0",
+      "settingsSha256": "217a26cb2c6e02e9d1b6c68c394a3173673f5a794c4be65e5c53d45f0aec6756",
+      "reused": false
+    },
+    {
+      "sceneId": "SC03",
+      "outputFile": "audio/scenes/SC03.wav",
+      "durationSeconds": 6.48,
+      "scriptSha256": "381f8b2323ae09bc3148309de79fa3ee8a64a24bc02fc5d63a2bba6febe64c4a",
+      "settingsSha256": "217a26cb2c6e02e9d1b6c68c394a3173673f5a794c4be65e5c53d45f0aec6756",
+      "reused": false
+    },
+    {
+      "sceneId": "SC04",
+      "outputFile": "audio/scenes/SC04.wav",
+      "durationSeconds": 6.4,
+      "scriptSha256": "8b8df77cfe61d751f2336bbcb644287752ebb0e38fa78dc61ff65bdf6091e48e",
+      "settingsSha256": "217a26cb2c6e02e9d1b6c68c394a3173673f5a794c4be65e5c53d45f0aec6756",
+      "reused": false
+    },
+    {
+      "sceneId": "SC05",
+      "outputFile": "audio/scenes/SC05.wav",
+      "durationSeconds": 6.16,
+      "scriptSha256": "8776cf85be0b51f32a668953e646321011df9439bb46fafe20fd3110f59c7798",
+      "settingsSha256": "217a26cb2c6e02e9d1b6c68c394a3173673f5a794c4be65e5c53d45f0aec6756",
+      "reused": false
+    },
+    {
+      "sceneId": "SC06",
+      "outputFile": "audio/scenes/SC06.wav",
+      "durationSeconds": 6.72,
+      "scriptSha256": "073dc4dc09119b5091f0e0f2b3e7f8f9a2e6a688f29057c8dad829b8dadce4a0",
+      "settingsSha256": "217a26cb2c6e02e9d1b6c68c394a3173673f5a794c4be65e5c53d45f0aec6756",
+      "reused": false
+    },
+    {
+      "sceneId": "SC07",
+      "outputFile": "audio/scenes/SC07.wav",
+      "durationSeconds": 6.96,
+      "scriptSha256": "5cdcb4515451467773e5d6baddbccec85ecd1a77d6b8b3c47cfd5dee813ca487",
+      "settingsSha256": "217a26cb2c6e02e9d1b6c68c394a3173673f5a794c4be65e5c53d45f0aec6756",
+      "reused": false
+    },
+    {
+      "sceneId": "SC08",
+      "outputFile": "audio/scenes/SC08.wav",
+      "durationSeconds": 6.64,
+      "scriptSha256": "566bac2c3412c850c0a25342caff66705e9fc0e302fcaf750ea0c3bda84b51da",
+      "settingsSha256": "217a26cb2c6e02e9d1b6c68c394a3173673f5a794c4be65e5c53d45f0aec6756",
+      "reused": false
+    },
+    {
+      "sceneId": "SC09",
+      "outputFile": "audio/scenes/SC09.wav",
+      "durationSeconds": 7.2,
+      "scriptSha256": "9e2a3b7dedb5ddbbc5b2f0b608483d493ef033555cd2fc86fe526051bbc4b367",
+      "settingsSha256": "217a26cb2c6e02e9d1b6c68c394a3173673f5a794c4be65e5c53d45f0aec6756",
+      "reused": false
+    },
+    {
+      "sceneId": "SC10",
+      "outputFile": "audio/scenes/SC10.wav",
+      "durationSeconds": 5.92,
+      "scriptSha256": "6b986e762d2e0ecff42653d4aaf5d70ecffc0f9c924575bea3c6cd4fc22bc29f",
+      "settingsSha256": "217a26cb2c6e02e9d1b6c68c394a3173673f5a794c4be65e5c53d45f0aec6756",
+      "reused": false
+    }
+  ]
+}
