@@ -51,6 +51,8 @@ Chọn phương tiện trung thực nhất cho chủ thể. Không được dùn
 - Dùng nét vẽ hữu cơ tiết chế và đổ bóng/chất liệu (texture) tinh tế. Tránh gradient quá mức, 3D bóng bẩy, anime, chibi và phong cách hoạt hình trẻ con.
 - Giữ mức độ chi tiết của minh họa phù hợp với kích thước hiển thị trên màn hình. Không nên tạo các chi tiết trang trí li ti sẽ biến mất ở 1080p.
 - Tạo các chủ thể riêng lẻ hoặc nhóm nhỏ thống nhất trên nền trong suốt/đơn giản bất cứ khi nào có thể.
+- Minh họa SVG tự vẽ phải được hoàn thiện bằng `scripts/roughen-svg.mjs` (viền run tay + gạch bóng kiểu bút dạ) để không trông như icon phẳng.
+- Người không định danh dùng nhân vật Open Peeps (CC0) qua `scripts/make-peep.mjs`, quần áo theo token palette; không tự vẽ hình người bằng hình khối cơ bản. Không dùng để mô tả người thật có tên.
 
 ### Chú thích vẽ tay
 - Dùng một họ nhất quán về hình dạng nét, đầu nét (end cap), độ dày nét và đường cong không hoàn hảo nhưng có kiểm soát.
@@ -95,6 +97,7 @@ Không được đưa vào bảng màu riêng cho từng video hoặc ghi mã m�
 - Chỉ dùng các typography token đã đăng ký hiện có.
 - Chữ hiển thị/tiêu đề chính phải luôn dễ đọc ở 1080p.
 - Chữ viết tay dành cho chú thích ngắn, không dành cho đoạn văn.
+- Font chính của kênh là **Noto Sans** (variable, weight 100–900, SIL OFL 1.1) và font viết tay là **Sriracha** (SIL OFL 1.1), cả hai đóng gói tại `public/fonts/` và được engine nạp sẵn (`engine/src/fonts.ts`). Font thay thế phải hỗ trợ đầy đủ tiếng Việt (ơ, ư và đủ năm dấu); Kalam trước đây không đạt điều kiện này.
 - Không được yêu cầu công cụ tạo ảnh render chữ quan trọng. Thêm chữ dưới dạng layer Remotion có thể chỉnh sửa.
 - Giữ tên riêng, ngày tháng, con số, đơn vị tiền tệ và đơn vị đo có thể chỉnh sửa và đã được kiểm chứng.
 

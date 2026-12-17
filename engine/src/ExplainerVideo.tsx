@@ -3,8 +3,10 @@ import { AbsoluteFill, Audio, Sequence, staticFile } from 'remotion';
 import type { ExplainerVideoProps } from './types';
 import { SceneRenderer } from './SceneRenderer';
 import { getSceneSequenceDurationFrames } from './timing';
+import { ensureChannelFonts, PRIMARY_FONT_STACK } from './fonts';
 
 export const ExplainerVideo: React.FC<ExplainerVideoProps> = ({ project, scenes }) => {
+  ensureChannelFonts();
   let cursor = 0;
   const hasSceneAudio = scenes.length > 0 && scenes.every((scene) => Boolean(scene.audioPath && scene.audioDurationSec));
   const sequences = scenes.map((scene, index) => {
@@ -20,7 +22,7 @@ export const ExplainerVideo: React.FC<ExplainerVideoProps> = ({ project, scenes 
   });
 
   return (
-    <AbsoluteFill style={{ backgroundColor: '#FFFFFF' }}>
+    <AbsoluteFill style={{ backgroundColor: '#FFFFFF', fontFamily: PRIMARY_FONT_STACK }}>
       {sequences}
       {!hasSceneAudio && project.voiceoverPath ? <Audio src={staticFile(project.voiceoverPath)} /> : null}
     </AbsoluteFill>

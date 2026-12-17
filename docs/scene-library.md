@@ -8,7 +8,7 @@ Một content template gắn nhãn mục đích biên tập. Nó không render m
 
 | Template ID | Dùng cho | Cách xử lý hình ảnh điển hình |
 |---|---|---|
-| `hook` | Câu hỏi trọng tâm, mâu thuẫn hoặc hệ quả | Một chủ thể cutout, câu hỏi viết tay ngắn và một dấu nhấn mạnh được vẽ |
+| `hook` | Cú sốc từ sự thật mạnh nhất (0–5 s), lật niềm tin phổ biến, manh mối cụ thể, lời hứa; tổng ≤ 30 s, là cảnh đầu tiên | Hero visual xuất hiện ngay trong giây đầu với counter/pop-in/draw-on; bố cục lật niềm tin sẽ được lặp lại ở phần kết |
 | `chapter` | Giới thiệu một phần mới của câu chuyện | Một biểu tượng/đối tượng được vẽ hoặc hiện ra; nhãn chương xuất hiện dưới dạng chú thích ngắn |
 | `photo-callout` | Giải thích một người, tổ chức, đồ vật hoặc sự kiện | Ảnh cutout cùng vòng tròn, mũi tên vẽ tay và một hoặc hai ghi chú |
 | `timeline` | Trình tự thời gian | Một đường được vẽ; các layer ngày tháng và sự kiện xuất hiện theo thứ tự |
@@ -17,7 +17,7 @@ Một content template gắn nhãn mục đích biên tập. Nó không render m
 | `cause-effect` | Một cơ chế hoặc chuỗi nhân quả | Các đối tượng và nút được dựng theo thứ tự và nối với nhau bằng mũi tên được vẽ |
 | `quote` | Một phát ngôn ngắn có nguồn | Cụm từ viết tay ngắn hoặc hiện chữ dần dần, kèm ảnh chân dung/tài liệu cutout nếu hữu ích |
 | `recap` | Tổng hợp các ý quan trọng | Ba hoặc bốn biểu tượng/đối tượng hình ảnh lần lượt hiện ra, mỗi cái có một nhãn ngắn |
-| `outro` | Trả lời câu hỏi trọng tâm và kết thúc | Một ẩn dụ hình ảnh cuối cùng, câu đúc kết và lời chào kết kênh tiết chế |
+| `outro` | Trả lời câu hỏi ở hook, ẩn dụ cuối, câu hỏi cho người xem, chào kết kênh; là cảnh cuối, dài 5–10 s | Lặp lại bố cục hình của hook rồi sửa nó; một ẩn dụ hình ảnh cuối cùng; lời chào kết kênh tiết chế |
 
 ## 2. Visual recipe
 

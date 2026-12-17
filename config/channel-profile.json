@@ -38,8 +38,8 @@
       "white": "#FFFFFF",
       "paper": "#FFFFFF"
     },
-    "primary_font_family": "Arial, Noto Sans, sans-serif",
-    "handwriting_font_family": "Kalam, Comic Sans MS, Segoe Print, cursive",
+    "primary_font_family": "Noto Sans, Arial, sans-serif",
+    "handwriting_font_family": "Sriracha, Comic Sans MS, Segoe Print, cursive",
     "line_style": "consistent organic hand-drawn strokes with controlled imperfections and restrained annotation",
     "composition": "layered editorial collage on a clean white canvas; one hero visual with supporting cutouts and annotations; no default cards or slide grids",
     "visual_change_guideline_seconds": {

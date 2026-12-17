@@ -1,5 +1,15 @@
 # Nhật ký thay đổi
 
+## Chưa phát hành — Vẽ tay miễn phí + font tiếng Việt đóng gói sẵn
+
+- Engine: áp font chính **Noto Sans** (variable, OFL) làm font gốc của composition. Trước đây engine không khai báo font chính nên chữ rơi về font mặc định có chân trên máy không có Arial.
+- Engine: thay font viết tay Kalam (thiếu 51/58 ký tự tiếng Việt có dấu) bằng **Sriracha** (SIL OFL 1.1), đóng gói tại `public/fonts/` và nạp qua `engine/src/fonts.ts` với `delayRender`, nên render không phụ thuộc font cài trên máy. `handwritten` dùng weight 400 để tránh in đậm giả.
+- Quy trình kịch bản: thêm `.claude/skills/explainer-video/references/hook-and-ending.md` (hook ≤ 30 s mở bằng sự thật mạnh nhất + lời hứa; phần kết trả lời câu hỏi ở hook, câu hỏi cho người xem, chào kết kênh). Skill `explainer-video`, CLAUDE.md, scene library, quality gates và brief mẫu cập nhật theo.
+- `validate-storyboard.mjs` (video ≥ 5 cảnh): lỗi nếu cảnh đầu không phải `hook` hoặc cảnh cuối không phải `outro`; cảnh báo khi hook > 30 s, cảnh đầu mở bằng năm mà không có xung đột, outro cuối ngắn hơn khuyến nghị, phần kết < 15 s, thiếu câu hỏi cho người xem, thiếu lời chào kết kênh, hoặc phần kết trích nguồn mới.
+- Thêm `scripts/roughen-svg.mjs` (svg2roughjs/Rough.js): biến SVG minh họa thành nét vẽ tay + gạch bóng kiểu bút dạ.
+- Thêm `scripts/make-peep.mjs` (@dicebear/open-peeps, artwork CC0): nhân vật vẽ tay cho người không định danh, màu áo theo palette của kênh.
+- Skill `explainer-visual-art`/`explainer-thumbnail`, style bible và hướng dẫn manifest cập nhật theo bộ công cụ vẽ tay; dự án không dùng API tạo ảnh trả phí.
+
 ## v0.5.1 — Sản xuất một lượt được đơn giản hóa
 
 - Rút gọn đầu vào của người dùng thành chủ đề + phong cách hình ảnh tùy chọn.

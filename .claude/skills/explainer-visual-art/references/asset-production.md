@@ -17,7 +17,7 @@ Chạy phần này nội bộ như một phần của `explainer-video`. Không 
 
 ## Nếu không có provider tạo ảnh nào khả dụng
 
-Không được dừng lại sau khi viết prompt. Dùng một SVG/path/shape đã đăng ký phù hợp cho khái niệm đơn giản. Với đối tượng tư liệu, chỉ dùng ảnh nguồn khi xuất xứ và bối cảnh sử dụng của nó tương đối rõ ràng. Nếu không thể có được một ảnh bắt buộc, hãy thiết kế lại ý hình ảnh đó mà không có đường dẫn ảnh hỏng và báo cáo hạn chế này.
+Không được dừng lại sau khi viết prompt. Dùng một SVG/path/shape đã đăng ký phù hợp cho khái niệm đơn giản. Minh họa SVG tự vẽ phải qua bước hoàn thiện vẽ tay `scripts/roughen-svg.mjs`; người không định danh dùng `scripts/make-peep.mjs` (Open Peeps, CC0). Xem `hand-drawn-toolkit.md`. Với đối tượng tư liệu, chỉ dùng ảnh nguồn khi xuất xứ và bối cảnh sử dụng của nó tương đối rõ ràng. Nếu không thể có được một ảnh bắt buộc, hãy thiết kế lại ý hình ảnh đó mà không có đường dẫn ảnh hỏng và báo cáo hạn chế này.
 
 ## Quy tắc
 
