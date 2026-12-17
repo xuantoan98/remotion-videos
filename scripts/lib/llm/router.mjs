@@ -11,7 +11,7 @@ export const KNOWN_TASKS = ['contentAnalysis', 'scriptWriting', 'storyboard', 'v
 
 export function loadRouting(root = process.cwd(), file = 'config/llm-routing.json') {
   try {
-    return JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
+    return JSON.parse(fs.readFileSync(path.resolve(root, file), 'utf8'));
   } catch {
     return { enabled: false, tasks: {}, providers: {} };
   }

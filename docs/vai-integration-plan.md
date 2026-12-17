@@ -47,7 +47,9 @@ Claude map file này sang `storyboard/video.json`: `id`, `beat`, `narration` và
 
 **Hoàn thành khi:** test với mock pass cho các trường hợp timeout, retry, lỗi vĩnh viễn và JSON hỏng.
 
-## Phase 3: CLI tác vụ và prompt
+## Phase 3: CLI tác vụ và prompt — ✅ xong
+Đã làm: `scripts/llm-task.mjs`, `prompts/vai/{system,content-analysis,beat-sheet,visual-brief}.md`, 8 test CLI (tổng 31 test). Thêm hai chế độ dùng được khi chưa có API: `--dry-run` ghi prompt ra `jobs/<slug>/logs/prompts/<task>.md` để dán vào giao diện web VAI, và `--from-file <reply>` nhập câu trả lời đã dán về, có validate. File có sẵn không bị ghi đè nếu thiếu `--overwrite`. `jobs/*/logs/` được gitignore.
+
 - `scripts/llm-task.mjs <task> <slug>`:
   - `contentAnalysis`: đọc `research/` và ghi `research/vai-analysis.md`.
   - `scriptWriting`: ghi `script/beat-sheet.json`, sau đó chạy validate.

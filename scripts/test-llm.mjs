@@ -242,3 +242,117 @@ test('fallback to Claude when VAI is down, unauthorised or unconfigured', async 
 test('unknown task name is rejected', () => {
   assert.throws(() => configuredProvider(loadRouting(), 'renderMagic'), /Unknown task/);
 });
+
+// ── 7. llm-task CLI (temporary job, removed afterwards; existing jobs untouched) ──
+import { execFile } from 'node:child_process';
+const cliJob = `_vai-cli-test-${process.pid}`;
+const cliDir = path.join('jobs', cliJob);
+const cliRouting = path.join(tmp, 'routing.json');
+function setupCliJob() {
+  fs.rmSync(cliDir, { recursive: true, force: true });
+  fs.mkdirSync(path.join(cliDir, 'research'), { recursive: true });
+  fs.mkdirSync(path.join(cliDir, 'storyboard'), { recursive: true });
+  fs.writeFileSync(path.join(cliDir, '01-brief.md'), '# Video Brief\n- **Topic:** Vì sao ta sợ bị đánh giá\n');
+  fs.writeFileSync(path.join(cliDir, 'research/source-ledger.csv'), 'source_id,claim_or_question\nSRC-A,"Hiệu ứng ánh đèn sân khấu"\nSRC-B,"Né tránh duy trì nỗi sợ"\n');
+  fs.writeFileSync(path.join(cliDir, 'storyboard/video.json'), JSON.stringify({ project: { title: 'Vì sao ta sợ bị đánh giá', format: 'facebook-reels' }, scenes: [] }));
+  fs.writeFileSync(cliRouting, JSON.stringify({ ...loadRouting(), enabled: true, providers: { vai: { ...config, timeoutMs: 300 } } }));
+}
+after(() => fs.rmSync(cliDir, { recursive: true, force: true }));
+const cli = (argv, extraEnv = env) => new Promise((resolve) => {
+  execFile(process.execPath, ['scripts/llm-task.mjs', ...argv], { env: { ...process.env, VAI_BASE_URL: '', VAI_API_KEY: '', VAI_MODEL: '', ...extraEnv } }, (err, stdout, stderr) => {
+    const line = stdout.trim().split('\n').reverse().find((l) => l.startsWith('LLM_TASK_RESULT '));
+    resolve({ code: err ? err.code : 0, result: line ? JSON.parse(line.slice(16)) : null, stdout, stderr });
+  });
+});
+
+test('CLI: repo default routing (disabled) → exit 2 fallback, no request', async () => {
+  fresh(); setupCliJob();
+  const r = await cli(['scriptWriting', cliJob]);
+  assert.equal(r.code, 2);
+  assert.equal(r.result.status, 'fallback');
+  assert.equal(r.result.reason, 'llm-routing disabled');
+  assert.equal(mock.requests.length, 0);
+});
+
+test('CLI: Claude-only task → exit 2', async () => {
+  setupCliJob();
+  const r = await cli(['codeAndRender', cliJob, '--routing', cliRouting]);
+  assert.equal(r.code, 2);
+  assert.equal(r.result.reason, 'task is Claude-only');
+});
+
+test('CLI: --dry-run writes the full prompt, no request', async () => {
+  fresh(); setupCliJob();
+  const r = await cli(['scriptWriting', cliJob, '--dry-run']);
+  assert.equal(r.code, 0);
+  const p = fs.readFileSync(path.join(cliDir, 'logs/prompts/scriptWriting.md'), 'utf8');
+  assert.match(p, /SRC-A/);
+  assert.match(p, /character-action/);
+  assert.match(p, /hook → story → explanation → takeaway/);
+  assert.doesNotMatch(p, /\{\{\w+\}\}/, 'all placeholders filled');
+  assert.equal(mock.requests.length, 0);
+});
+
+test('CLI: beat sheet via mock VAI with one correction round, then refuses overwrite', async () => {
+  fresh(); setupCliJob();
+  const bad = structuredClone(goodSheet); bad.scenes[2].sourceIds = ['BIA-DAT'];
+  mock.enqueue({ json: { data: [] } }, { content: JSON.stringify(bad) }, { content: JSON.stringify(goodSheet) });
+  const r = await cli(['scriptWriting', cliJob, '--routing', cliRouting]);
+  assert.equal(r.code, 0, r.stderr);
+  assert.equal(r.result.status, 'ok');
+  assert.equal(r.result.corrections, 1);
+  const sheet = JSON.parse(fs.readFileSync(path.join(cliDir, 'script/beat-sheet.json'), 'utf8'));
+  assert.equal(sheet.provider, 'vai');
+  assert.equal(sheet.scenes.length, 5);
+  const usage = fs.readFileSync(path.join(cliDir, 'logs/llm-usage.jsonl'), 'utf8');
+  assert.match(usage, /"task":"scriptWriting"/);
+  const again = await cli(['scriptWriting', cliJob, '--routing', cliRouting]);
+  assert.equal(again.code, 1);
+  assert.match(again.result.reason, /already exists/);
+});
+
+test('CLI: text task flags source IDs that are not in the ledger', async () => {
+  fresh(); setupCliJob();
+  mock.enqueue({ json: { data: [] } }, { content: '### 2. Dữ kiện\n- Ánh đèn sân khấu [SRC-A]\n- Con số bịa [FAKE-99]' });
+  const r = await cli(['contentAnalysis', cliJob, '--routing', cliRouting]);
+  assert.equal(r.code, 0, r.stderr);
+  assert.deepEqual(r.result.unknownSourceIds, ['FAKE-99']);
+  assert.match(fs.readFileSync(path.join(cliDir, 'research/vai-analysis.md'), 'utf8'), /WARNING: cites source IDs not in the ledger: FAKE-99/);
+});
+
+test('CLI: VAI fails mid-task (401 after healthy) → exit 2 fallback, no output file', async () => {
+  fresh(); setupCliJob();
+  mock.enqueue({ json: { data: [] } }, { status: 401 });
+  const r = await cli(['scriptWriting', cliJob, '--routing', cliRouting]);
+  assert.equal(r.code, 2);
+  assert.match(r.result.reason, /VAI failed \(auth\)/);
+  assert.ok(!fs.existsSync(path.join(cliDir, 'script/beat-sheet.json')));
+});
+
+test('CLI: --from-file imports a reply pasted from the VAI web UI, validated', async () => {
+  fresh(); setupCliJob();
+  const reply = path.join(tmp, 'reply.txt');
+  fs.writeFileSync(reply, 'Đây là beat sheet:\n```json\n' + JSON.stringify(goodSheet) + '\n```');
+  const r = await cli(['storyboard', cliJob, '--from-file', reply]);
+  assert.equal(r.code, 0, r.stderr);
+  assert.equal(r.result.origin, 'manual import');
+  const badReply = path.join(tmp, 'bad.txt');
+  const bad = structuredClone(goodSheet); bad.scenes[0].x = 1;
+  fs.writeFileSync(badReply, JSON.stringify(bad));
+  const r2 = await cli(['storyboard', cliJob, '--from-file', badReply, '--overwrite']);
+  assert.equal(r2.code, 1);
+  assert.equal(r2.result.status, 'invalid_output');
+  assert.equal(mock.requests.length, 0);
+});
+
+test('CLI: visualBrief needs a beat sheet; works once it exists', async () => {
+  fresh(); setupCliJob();
+  let r = await cli(['visualBrief', cliJob, '--routing', cliRouting]);
+  assert.equal(r.code, 1);
+  fs.mkdirSync(path.join(cliDir, 'script'), { recursive: true });
+  fs.writeFileSync(path.join(cliDir, 'script/beat-sheet.json'), JSON.stringify(goodSheet));
+  mock.enqueue({ json: { data: [] } }, { content: '### SC01 — Người ngập ngừng\n- **Hình chính:** nhân vật' });
+  r = await cli(['visualBrief', cliJob, '--routing', cliRouting]);
+  assert.equal(r.code, 0, r.stderr);
+  assert.match(mock.requests.at(-1).body.messages[1].content, /SC05/);
+});

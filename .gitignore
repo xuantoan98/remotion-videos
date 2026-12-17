@@ -22,3 +22,6 @@ public/jobs/*/audio/
 
 # Local Claude Code settings
 .claude/settings.local.json
+
+# LLM usage logs and dry-run prompts per job (scripts/llm-task.mjs)
+jobs/*/logs/
