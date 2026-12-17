@@ -38,6 +38,15 @@ const goodSheet = {
   ],
 };
 
+// Lengthen story/explanation so the fixture also passes strict mode (Reels 45–90 s ≈ 198–396 syllables).
+const EXTRA = {
+  SC02: ' Cả buổi họp, Minh chỉ gật đầu theo người khác. Đến lúc ra về, một đồng nghiệp nói đúng ý tưởng ấy và được sếp khen, còn Minh thì tiếc nuối mãi trên đường về nhà.',
+  SC03: ' Khi mặc một chiếc áo gây ngượng, người ta đoán rằng một nửa căn phòng sẽ nhớ chiếc áo đó, nhưng thực tế số người để ý ít hơn rất nhiều so với điều họ tưởng tượng.',
+  SC04: ' Mỗi lần im lặng, ta tự nhủ rằng mình vừa tránh được một tình huống xấu hổ. Nhưng chính vì không bao giờ thử, ta cũng không bao giờ biết rằng điều đáng sợ ấy thường không xảy ra.',
+  SC05: ' Không cần một bài phát biểu hoàn hảo, chỉ cần một câu hỏi ngắn trong cuộc họp tới.',
+};
+for (const sc of goodSheet.scenes) if (EXTRA[sc.sceneId]) sc.narration += EXTRA[sc.sceneId];
+
 // ── 1. Config & health ────────────────────────────────────────────────────────
 test('health check reports missing env without any request', async () => {
   fresh();
@@ -173,12 +182,19 @@ test('structured output: invented source and bad recipe are sent back as validat
   assert.equal(logLines().filter((l) => l.status === 'invalid_output').length, 1);
 });
 
+test('structured output: stops early when the same problems repeat', async () => {
+  fresh();
+  mock.enqueue({ content: '{"topic":1}' }, { content: '{"topic":1}' }, { content: JSON.stringify(goodSheet) });
+  await assert.rejects(vai().generateStructuredOutput({ task: 'storyboard', prompt: 'x', validate }), (e) => e.code === 'invalid_output' && e.details.corrections === 1);
+  assert.equal(mock.requests.length, 2);
+});
+
 test('structured output: fails with invalid_output after 2 corrections (3 requests)', async () => {
   fresh();
   mock.enqueue({ content: 'xin lỗi' }, { content: '{"topic":1}' }, { content: '[]' }, { content: JSON.stringify(goodSheet) });
   await assert.rejects(
     vai().generateStructuredOutput({ task: 'storyboard', prompt: 'beat sheet', validate }),
-    (e) => e.code === 'invalid_output' && Array.isArray(e.details),
+    (e) => e.code === 'invalid_output' && Array.isArray(e.details.problems) && e.details.attempts === 3,
   );
   assert.equal(mock.requests.length, 3);
 });
@@ -434,4 +450,83 @@ test('llm-task writes VAI narration in NFC', async () => {
   assert.equal(r.code, 0, r.stderr);
   const written = JSON.parse(fs.readFileSync(path.join(cliDir, 'script/beat-sheet.json'), 'utf8'));
   assert.equal(written.scenes[0].narration, goodSheet.scenes[0].narration.normalize('NFC'));
+});
+
+// ── 9. Strict length / beat checks for VAI output ─────────────────────────────
+test('strict mode: short Reels narration and sourced story scene are errors; default mode only warns', () => {
+  const short = structuredClone(goodSheet);
+  for (const sc of short.scenes) sc.narration = sc.narration.split(/[.?]/)[0] + '.';
+  short.scenes[1].sourceIds = ['SRC-A'];
+  const lenient = validateBeatSheet(short, ctx);
+  assert.deepEqual(lenient.errors, []);
+  assert.ok(lenient.warnings.some((w) => w.startsWith('[length]')));
+  assert.ok(lenient.warnings.some((w) => w.startsWith('[beat]')));
+  const strict = validateBeatSheet(short, { ...ctx, strict: true });
+  assert.ok(strict.errors.some((e) => /^\[length\].*Viết thêm khoảng \d+ âm tiết/.test(e)), strict.errors.join('\n'));
+  assert.ok(strict.errors.some((e) => e.startsWith('[beat] SC02')));
+  assert.deepEqual(validateBeatSheet(goodSheet, { ...ctx, strict: true }).errors, [], 'fixture passes strict mode');
+});
+
+test('CLI: too-short VAI narration triggers a correction round with the length error', async () => {
+  fresh(); setupCliJob();
+  const short = structuredClone(goodSheet);
+  for (const sc of short.scenes) sc.narration = sc.narration.split(/[.?]/)[0] + '.';
+  mock.enqueue({ json: { data: [] } }, { content: JSON.stringify(short) }, { content: JSON.stringify(goodSheet) });
+  const r = await cli(['scriptWriting', cliJob, '--routing', cliRouting]);
+  assert.equal(r.code, 0, r.stderr);
+  assert.equal(r.result.corrections, 1);
+  assert.match(mock.requests[2].body.messages.at(-1).content, /\[length\]/);
+});
+
+test('CLI: still short and unchanged → stop early, sheet kept with softIssues (exit 0), not thrown away', async () => {
+  fresh(); setupCliJob();
+  const short = structuredClone(goodSheet);
+  for (const sc of short.scenes) sc.narration = sc.narration.split(/[.?]/)[0] + '.';
+  mock.enqueue({ json: { data: [] } }, ...[1, 2, 3].map(() => ({ content: JSON.stringify(short) })));
+  const r = await cli(['scriptWriting', cliJob, '--routing', cliRouting]);
+  assert.equal(r.code, 0, r.stderr);
+  assert.equal(r.result.corrections, 1, 'stops early when the reply does not change');
+  assert.equal(mock.requests.length, 3, 'health + 2 generations, no third round');
+  assert.ok(r.result.softIssues.every((e) => e.startsWith('[length]') || e.startsWith('[beat]')));
+  assert.ok(fs.existsSync(path.join(cliDir, 'script/beat-sheet.json')));
+});
+
+test('CLI: hard errors after 2 corrections still fall back (exit 2)', async () => {
+  fresh(); setupCliJob();
+  const bad = structuredClone(goodSheet); bad.scenes[2].sourceIds = ['BIA-DAT'];
+  mock.enqueue({ json: { data: [] } }, ...[1, 2, 3].map(() => ({ content: JSON.stringify(bad) })));
+  const r = await cli(['scriptWriting', cliJob, '--routing', cliRouting]);
+  assert.equal(r.code, 2);
+  assert.ok(!fs.existsSync(path.join(cliDir, 'script/beat-sheet.json')));
+});
+
+test('[fact]: numbers not in the cited ledger rows are errors for VAI, warnings otherwise; [tts] flags symbols', () => {
+  const rows = new Map([['SRC-A', 'SRC-A | Người mặc áo đoán khoảng 50% người trong phòng nhớ | 2000'], ['SRC-B', 'SRC-B | Né tránh duy trì nỗi sợ']]);
+  const c = { ...ctx, ledgerRows: rows };
+  const sheet = structuredClone(goodSheet);
+  sheet.scenes[2].narration += ' Họ đoán 50%, nhưng thực tế chỉ khoảng 25%, theo nghiên cứu năm 2000.';
+  sheet.scenes[3].narration = sheet.scenes[3].narration.replace('Và', 'Watson & Friend nói rằng');
+  const strict = validateBeatSheet(sheet, { ...c, strict: true });
+  const fact = strict.errors.filter((e) => e.startsWith('[fact]'));
+  assert.equal(fact.length, 1);
+  assert.match(fact[0], /SC03: con số 25 không có/);
+  assert.ok(strict.errors.some((e) => e.startsWith('[tts] SC04')));
+  const lenient = validateBeatSheet(sheet, c);
+  assert.ok(!lenient.errors.some((e) => /^\[(fact|tts)\]/.test(e)));
+  assert.ok(lenient.warnings.some((w) => w.startsWith('[fact]')));
+});
+
+test('CLI: invented number is sent back; if VAI keeps it, the task falls back to Claude', async () => {
+  fresh(); setupCliJob();
+  fs.writeFileSync(path.join(cliDir, 'research/source-ledger.csv'), 'source_id,claim_or_question\nSRC-A,"Ánh đèn sân khấu: đoán 50%, thực tế ít hơn nhiều"\nSRC-B,"Né tránh duy trì nỗi sợ"\n');
+  const bad = structuredClone(goodSheet);
+  bad.scenes[2].narration += ' Thực tế chỉ khoảng 10%.';
+  mock.enqueue({ json: { data: [] } }, { content: JSON.stringify(bad) }, { content: JSON.stringify(goodSheet) });
+  let r = await cli(['scriptWriting', cliJob, '--routing', cliRouting]);
+  assert.equal(r.code, 0, r.stderr);
+  assert.match(mock.requests[2].body.messages.at(-1).content, /\[fact\] SC03: con số 10/);
+  fresh(); fs.rmSync(path.join(cliDir, 'script'), { recursive: true, force: true });
+  mock.enqueue({ json: { data: [] } }, { content: JSON.stringify(bad) }, { content: JSON.stringify(bad) });
+  r = await cli(['scriptWriting', cliJob, '--routing', cliRouting]);
+  assert.equal(r.code, 2, 'unsupported numbers are never kept');
 });

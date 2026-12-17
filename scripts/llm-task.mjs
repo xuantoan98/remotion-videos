@@ -97,6 +97,14 @@ const vars = {
   recipes: list(registry.visualRecipes),
   targetSeconds: String(targetSeconds),
   targetSyllables: String(Math.round(targetSeconds * WORDS_PER_SECOND)),
+  minSyllables: String(Math.round(range.min * WORDS_PER_SECOND) + 10),
+  maxSyllables: String(Math.round(range.max * WORDS_PER_SECOND) - 10),
+  lengthPlan: isReels
+    ? '- Gợi ý phân bổ: hook ≤ 10 âm tiết; story 2–3 cảnh, tổng 60–100 âm tiết; explanation 3–4 cảnh, tổng 100–150 âm tiết; takeaway 1–2 cảnh, tổng 30–50 âm tiết.'
+    : '- Gợi ý phân bổ: hook ≤ 30 giây; 3–5 chương, mỗi chương nhiều cảnh 5–15 giây; phần kết 20–40 giây.',
+  storyRule: isReels
+    ? 'Cảnh story là tình huống đời thường, KHÔNG nêu nguồn (sourceIds rỗng). Định nghĩa khái niệm, nghiên cứu, cơ chế đều thuộc explanation.'
+    : 'Cảnh nào nêu dữ kiện thì phải có sourceIds.',
   beatRule: isReels
     ? 'Mọi cảnh có `beat`; thứ tự hook → story → explanation → takeaway; đúng 1 cảnh hook (≤ 10 âm tiết); cảnh cuối là takeaway.'
     : 'Cảnh đầu có suggestedTemplate "hook" (5 giây đầu là cú sốc từ dữ kiện mạnh nhất); cảnh cuối có suggestedTemplate "outro" (5–10 giây) gồm câu hỏi cho người xem và lời chào kết kênh; `beat` có thể bỏ trống.',
@@ -120,7 +128,10 @@ if (flag('--dry-run')) {
 const outPath = jobFile(outRel);
 if (fs.existsSync(outPath) && !flag('--overwrite')) finish(1, { status: 'error', reason: `jobs/${slug}/${outRel} already exists; pass --overwrite to replace it` });
 
+// VAI output is checked in strict mode: length and story-citation issues trigger a correction round.
 const validate = (data) => validateBeatSheet(data, loadContext(outPath));
+const validateStrict = (data) => validateBeatSheet(data, { ...loadContext(outPath), strict: true });
+const isSoft = (e) => /^\[(length|beat|tts)\]/.test(e); // [fact] (unsupported numbers) is never soft
 
 function unknownSources(text) {
   if (!ledgerIds) return [];
@@ -181,7 +192,7 @@ if (route.provider !== 'vai') finish(2, { status: 'fallback', provider: 'claude'
 
 try {
   if (isStructured) {
-    const r = await route.client.generateStructuredOutput({ task, system, prompt, validate });
+    const r = await route.client.generateStructuredOutput({ task, system, prompt, validate: validateStrict });
     const info = writeOutput({ data: r.data, model: route.client.model, origin: 'api' });
     finish(0, { status: 'ok', provider: 'vai', model: route.client.model, output: `jobs/${slug}/${outRel}`, corrections: r.corrections, attempts: r.attempts, latencyMs: r.latencyMs, usage: r.usage, ...info });
   }
@@ -189,6 +200,12 @@ try {
   const info = writeOutput({ text: r.text, model: route.client.model, origin: 'api' });
   finish(0, { status: 'ok', provider: 'vai', model: route.client.model, output: `jobs/${slug}/${outRel}`, attempts: r.attempts, latencyMs: r.latencyMs, usage: r.usage, ...info });
 } catch (err) {
-  if (err instanceof LlmError) finish(2, { status: 'fallback', provider: 'claude', reason: `VAI failed (${err.code}): ${err.message}`, details: err.code === 'invalid_output' ? err.details : undefined });
+  // Corrections exhausted but only soft issues (length/beat) remain: keep the sheet, report them.
+  const d = err instanceof LlmError && err.code === 'invalid_output' ? err.details : null;
+  if (d?.lastData && d.problems.every(isSoft) && validate(d.lastData).errors.length === 0) {
+    const info = writeOutput({ data: d.lastData, model: route.client.model, origin: 'api' });
+    finish(0, { status: 'ok', provider: 'vai', model: route.client.model, output: `jobs/${slug}/${outRel}`, corrections: d.corrections, attempts: d.attempts, latencyMs: d.latencyMs, usage: d.usage, softIssues: d.problems, ...info });
+  }
+  if (err instanceof LlmError) finish(2, { status: 'fallback', provider: 'claude', reason: `VAI failed (${err.code}): ${err.message}`, details: d ? d.problems : undefined });
   throw err;
 }

@@ -12,8 +12,8 @@ const isText = (v) => typeof v === 'string' && v.trim().length > 0;
 const words = (s) => (isText(s) ? s.trim().split(/\s+/).length : 0);
 export const estimateSeconds = (narration) => words(narration) / WORDS_PER_SECOND;
 
-/** Read the source_id column of a source-ledger.csv (RFC 4180 quoting). */
-export function readLedgerIds(file) {
+/** Read a source-ledger.csv (RFC 4180 quoting) into Map<source_id, whole row text>. */
+export function readLedgerRows(file) {
   if (!file || !fs.existsSync(file)) return null;
   const text = fs.readFileSync(file, 'utf8').replace(/^﻿/, '');
   const rows = [];
@@ -35,12 +35,27 @@ export function readLedgerIds(file) {
   const header = rows.shift() || [];
   const col = header.findIndex((h) => h.trim() === 'source_id');
   if (col < 0) return null;
-  return new Set(rows.map((r) => (r[col] || '').trim()).filter(Boolean));
+  const map = new Map();
+  for (const r of rows) { const id = (r[col] || '').trim(); if (id) map.set(id, r.join(' | ')); }
+  return map;
 }
+
+/** Read the source_id column of a source-ledger.csv. */
+export function readLedgerIds(file) {
+  const rows = readLedgerRows(file);
+  return rows ? new Set(rows.keys()) : null;
+}
+
+/** Numbers (digits) spoken in narration, e.g. "25%", "1.000", "2000". */
+const numbersIn = (text) => [...String(text).matchAll(/\d+(?:[.,]\d+)*/g)].map((m) => m[0]);
+const normNum = (n) => n.replace(/[.,](?=\d{3}\b)/g, '').replace(',', '.');
 
 /**
  * @param {unknown} data parsed beat sheet
- * @param {{ registry?: object, channelProfile?: object, ledgerIds?: Set<string>|null }} ctx
+ * @param {{ registry?: object, channelProfile?: object, ledgerIds?: Set<string>|null, strict?: boolean }} ctx
+ *   strict: for LLM-generated sheets. Narration length outside the format range and Reels story
+ *   scenes that cite sources become errors (prefixed "[length]" / "[beat]") so the correction loop
+ *   asks the model to fix them. Claude-written sheets use the default (warnings only).
  * @returns {{ errors: string[], warnings: string[], stats: object }}
  */
 export function validateBeatSheet(data, ctx = {}) {
@@ -48,7 +63,8 @@ export function validateBeatSheet(data, ctx = {}) {
   const warnings = [];
   const fail = (m) => errors.push(m);
   const warn = (m) => warnings.push(m);
-  const { registry = {}, channelProfile = {}, ledgerIds = null } = ctx;
+  const { registry = {}, channelProfile = {}, ledgerIds = null, ledgerRows = null, strict = false } = ctx;
+  const soft = (m) => (strict ? fail(m) : warn(m));
   const templateIds = new Set((registry.contentTemplates || []).map((t) => t.id));
   const recipeIds = new Set((registry.visualRecipes || []).map((r) => r.id));
   const maxWords = registry.globalLimits?.maxOnScreenWordsPerScene ?? 24;
@@ -83,6 +99,13 @@ export function validateBeatSheet(data, ctx = {}) {
     if (s.suggestedRecipe !== undefined && !recipeIds.has(s.suggestedRecipe)) fail(`${label}.suggestedRecipe '${s.suggestedRecipe}' is not a registered visual recipe (${[...recipeIds].join(', ')})`);
     if (!isText(s.narration)) fail(`${label}.narration must be non-empty spoken Vietnamese text`);
     else {
+      if (/[&@#*_~|]/.test(s.narration)) soft(`[tts] ${s.sceneId}: lời dẫn có ký hiệu ${[...new Set(s.narration.match(/[&@#*_~|]/g))].join(' ')}; TTS đọc nguyên văn, hãy viết bằng chữ (ví dụ "và").`);
+      if (ledgerRows) {
+        const cited = (Array.isArray(s.sourceIds) ? s.sourceIds : []).map((id) => ledgerRows.get(id) || '').join(' ');
+        const citedNums = new Set(numbersIn(cited).map(normNum));
+        const unsupported = numbersIn(s.narration).filter((n) => !citedNums.has(normNum(n)));
+        if (unsupported.length) (strict ? fail : warn)(`[fact] ${s.sceneId}: con số ${[...new Set(unsupported)].join(', ')} không có trong các dòng nguồn đã trích (${(s.sourceIds || []).join(', ') || 'không có sourceIds'}). Chỉ dùng số liệu có trong bảng nguồn; nếu nguồn không nêu số, diễn đạt bằng lời ("ít hơn nhiều").`);
+      }
       const sec = estimateSeconds(s.narration);
       totalSec += sec;
       if (/[<>{}\[\]]|https?:\/\//.test(s.narration)) fail(`${label}.narration contains markup, brackets or URLs; it is read aloud verbatim by TTS`);
@@ -108,6 +131,7 @@ export function validateBeatSheet(data, ctx = {}) {
     if (hook && estimateSeconds(hook.narration) > hookMax + 1) warn(`Hook narration ≈ ${estimateSeconds(hook.narration).toFixed(1)}s; the hook should land in 0–${hookMax}s.`);
     if (!scenes.filter((s) => s.beat === 'explanation').some(cites)) warn('No explanation scene cites a source; claims must be backed by the ledger.');
     if (scenes.filter((s) => s.beat === 'takeaway').some(cites)) warn('Takeaway cites sources; it should conclude, not add facts.');
+    for (const s of scenes.filter((x) => x.beat === 'story' && cites(x))) soft(`[beat] ${s.sceneId} là cảnh story nhưng có sourceIds. Story là tình huống đời thường, không nêu dữ kiện: chuyển định nghĩa/nghiên cứu sang cảnh explanation.`);
   }
   if (!isReels && scenes.length >= 5) {
     if (scenes[0].suggestedTemplate !== undefined && scenes[0].suggestedTemplate !== 'hook') fail(`${scenes[0].sceneId} must be the hook (suggestedTemplate 'hook').`);
@@ -120,8 +144,13 @@ export function validateBeatSheet(data, ctx = {}) {
   }
 
   const range = channelProfile.formats?.[format]?.duration_seconds;
-  if (range && (totalSec < range.min * 0.85 || totalSec > range.max * 1.15)) {
-    warn(`Estimated narration ≈ ${Math.round(totalSec)}s; ${format} targets ${range.min}–${range.max}s.`);
+  if (range) {
+    const syll = Math.round(totalSec * WORDS_PER_SECOND);
+    const minS = Math.round(range.min * WORDS_PER_SECOND);
+    const maxS = Math.round(range.max * WORDS_PER_SECOND);
+    const msg = `[length] Tổng lời dẫn ≈ ${Math.round(totalSec)} giây (≈ ${syll} âm tiết); ${format} cần ${range.min}–${range.max} giây, tức ${minS}–${maxS} âm tiết.`;
+    if (strict && (totalSec < range.min || totalSec > range.max)) fail(`${msg} ${totalSec < range.min ? `Viết thêm khoảng ${minS - syll + 40} âm tiết: thêm chi tiết cụ thể vào các cảnh story và explanation, hoặc thêm một cảnh explanation; giữ hook ngắn. Không thêm dữ kiện ngoài bảng nguồn.` : 'Rút ngắn lời dẫn.'}`);
+    else if (totalSec < range.min * 0.85 || totalSec > range.max * 1.15) warn(msg);
   }
   return { errors, warnings, stats: { scenes: data.scenes.length, estimatedSec: Math.round(totalSec) } };
 }
@@ -167,5 +196,6 @@ export function loadContext(beatSheetPath, { root = process.cwd(), ledger } = {}
     registry: readJson(path.join(root, 'config/template-registry.json')),
     channelProfile: readJson(path.join(root, 'config/channel-profile.json')),
     ledgerIds: readLedgerIds(ledgerPath),
+    ledgerRows: readLedgerRows(ledgerPath),
   };
 }

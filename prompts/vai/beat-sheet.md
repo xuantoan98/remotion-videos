@@ -14,10 +14,12 @@ NHIỆM VỤ: Viết beat sheet (lời dẫn theo cảnh) cho video "{{topic}}" 
 ## Quy tắc cấu trúc của định dạng
 {{formatRules}}
 
-## Độ dài
-- Tốc độ đọc khoảng 4,4 âm tiết/giây.
-- Tổng lời dẫn mục tiêu: khoảng {{targetSyllables}} âm tiết ({{targetSeconds}} giây).
-- Mỗi cảnh là MỘT ý.
+## Độ dài (bắt buộc, sẽ bị kiểm tra tự động)
+- Tốc độ đọc khoảng 4,4 âm tiết/giây (mỗi chữ tiếng Việt là một âm tiết).
+- Tổng lời dẫn của TẤT CẢ các cảnh: **tối thiểu {{minSyllables}}, tối đa {{maxSyllables}} âm tiết**; nhắm khoảng {{targetSyllables}} âm tiết ({{targetSeconds}} giây).
+- Lời dẫn quá ngắn là lỗi phổ biến nhất. Trước khi trả lời, đếm tổng số chữ; nếu thiếu, phát triển thêm chi tiết cụ thể ở phần câu chuyện và giải thích, không kéo dài hook.
+- Mỗi cảnh là MỘT ý, thường 2–3 câu.
+{{lengthPlan}}
 
 ## Danh mục được phép (chỉ dùng đúng các id này, hoặc bỏ trống trường gợi ý)
 Content template (`suggestedTemplate`):
@@ -52,3 +54,4 @@ Ràng buộc:
 - Chỉ các trường trên; không thêm trường khác (không x/y, thời gian, layer, audio).
 - {{beatRule}}
 - Phần kết không nêu dữ kiện mới (sourceIds rỗng).
+- {{storyRule}}

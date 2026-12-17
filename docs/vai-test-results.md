@@ -2,7 +2,7 @@
 
 Ngày chạy: 2026-12-17 · Node v24.21.0 · branch `feat/vai-llm-integration` · lệnh `node scripts/test-llm.mjs`
 
-**Kết quả: 36/36 pass với server giả lập, và đã chạy request thật tới VAI-1.3** (mục "Test với API thật" bên dưới).
+**Kết quả: 43/43 pass với server giả lập, và đã chạy request thật tới VAI-1.3** (mục "Test với API thật" bên dưới).
 
 ## Đối chiếu với 7 test được yêu cầu
 
@@ -36,6 +36,33 @@ Nhận xét:
 - Lời dẫn **quá ngắn**: khoảng 33 giây, trong khi Reels cần 45–90 giây (prompt yêu cầu khoảng 264 âm tiết). Hiện validator chỉ cảnh báo nên không kích hoạt vòng sửa. Cần chỉnh prompt hoặc cho thiếu thời lượng kích hoạt một vòng sửa.
 - SC03 (định nghĩa khái niệm, có nguồn) được gắn beat `story`. Theo quy tắc Reels, câu này hợp với `explanation` hơn. Validator không bắt lỗi này vì thứ tự nhịp vẫn hợp lệ.
 - `completionTokens` gồm cả token suy luận (câu trả lời một dòng vẫn tốn 177 token). Cần chừa `maxOutputTokens` đủ rộng.
+
+### Sửa sau lượt test đầu (2026-12-17)
+
+Validator có thêm **chế độ strict cho output của VAI**. Các lỗi sau giờ kích hoạt vòng sửa, thông báo lỗi viết bằng tiếng Việt:
+
+| Thẻ | Kiểm tra | Hết 2 vòng sửa vẫn còn lỗi |
+|---|---|---|
+| `[length]` | tổng lời dẫn nằm ngoài khoảng thời lượng của định dạng | giữ beat sheet, báo trong `softIssues` |
+| `[beat]` | cảnh story Reels có trích nguồn | giữ beat sheet, báo trong `softIssues` |
+| `[tts]` | lời dẫn có ký hiệu `& @ # * _ ~ \|` | giữ beat sheet, báo trong `softIssues` |
+| `[fact]` | con số trong lời dẫn không xuất hiện trong các dòng ledger mà cảnh đó trích | **không bao giờ giữ**: trả mã 2, Claude tự làm |
+
+Vòng sửa dừng sớm khi VAI trả về các lỗi y hệt lượt trước. Beat sheet do Claude viết vẫn chạy chế độ thường: các lỗi trên chỉ là cảnh báo.
+
+Ba lần chạy lại beat sheet với API thật:
+
+| Lần | Kết quả | Thời lượng | Vòng sửa | Token vào / ra |
+|---|---|---|---|---|
+| 1 | còn thiếu 1 âm tiết, VAI lặp lại y hệt 3 lần (lúc đó chưa có cơ chế dừng sớm); **SC05 bịa "10%"**, chưa bị bắt | 45 s | 2 | 13.899 / 3.483 |
+| 2 | đủ độ dài, nhịp đúng, nhưng **bịa "khoảng 25%"** và dùng "Watson & Friend"; ra đời kiểm tra `[fact]`, `[tts]` | 48 s | 0 | 3.351 / 1.251 |
+| 3 (bản cuối) | lượt 1 thiếu độ dài (36 s) → lượt 2 bịa "10%" → lượt 3 hợp lệ: đủ 4 nhịp, chỉ giữ con số "50%" có trong ledger | 46 s | 2 | 14.023 / 3.668 |
+
+**Kết luận:** VAI viết tiếng Việt tốt và gắn mã nguồn đúng. Tuy vậy, trong 3 lần chạy thì 2 lần VAI **tự thêm số liệu không có trong nguồn**. Đây là kiến thức của model chứ không lấy từ ledger. Kiểm tra `[fact]` bắt được loại lỗi này. Các nhận định bằng lời (không có số) vẫn cần Claude đối chiếu, đúng như quy trình trong `vai-routing.md`.
+
+Khi thử kiểm tra `[fact]` ở chế độ thường trên các job Claude đã làm: job Nokia có 3 cảnh báo (1990, 3, 49), các job Reels không có cảnh báo nào.
+
+Sau khi sửa: 43/43 test pass.
 
 ## Chưa làm (Phase 6, cần API hoặc web UI của VAI)
 

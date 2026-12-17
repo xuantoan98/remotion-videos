@@ -227,6 +227,8 @@ export function createVaiProvider({ config = {}, env = process.env, logFile, fet
     let latencyMs = 0;
     const usage = { promptTokens: 0, completionTokens: 0 };
     let lastProblems = [];
+    let lastData;
+    let prevKey = null;
     for (let round = 0; round <= maxJsonCorrections; round++) {
       const res = await chat({ task, messages, temperature, maxOutputTokens, json: true });
       attempts += res.attempts;
@@ -236,11 +238,19 @@ export function createVaiProvider({ config = {}, env = process.env, logFile, fet
       let data;
       try {
         data = extractJson(res.text);
+        lastData = data;
         lastProblems = validate ? (validate(data)?.errors ?? []) : [];
       } catch (err) {
         lastProblems = [`Output is ${err.message}. Return only one JSON object, no prose and no code fences.`];
       }
       if (lastProblems.length === 0) return { data, text: res.text, usage, latencyMs, attempts, corrections: round };
+      // No progress: the model repeated the same problems, so another round would only spend tokens.
+      const key = JSON.stringify(lastProblems);
+      if (round > 0 && key === prevKey) {
+        appendLog(logFile, { ts: new Date().toISOString(), provider: 'vai', model, task, status: 'invalid_output', round, problems: lastProblems.slice(0, 20), stopped: 'no progress' });
+        throw new LlmError(`Structured output unchanged after correction round ${round}; stopped early`, { code: 'invalid_output', details: { problems: lastProblems, lastData, attempts, usage, latencyMs, corrections: round } });
+      }
+      prevKey = key;
       appendLog(logFile, { ts: new Date().toISOString(), provider: 'vai', model, task, status: 'invalid_output', round, problems: lastProblems.slice(0, 20) });
       messages.push({ role: 'assistant', content: res.text });
       messages.push({
@@ -248,7 +258,8 @@ export function createVaiProvider({ config = {}, env = process.env, logFile, fet
         content: `Kết quả chưa hợp lệ. Sửa đúng các lỗi sau và trả lại TOÀN BỘ JSON (chỉ JSON):\n- ${lastProblems.slice(0, 20).join('\n- ')}`,
       });
     }
-    throw new LlmError(`Structured output still invalid after ${maxJsonCorrections} correction(s)`, { code: 'invalid_output', details: lastProblems });
+    // details.lastData: the last parseable reply, so callers can keep it when only soft issues remain.
+    throw new LlmError(`Structured output still invalid after ${maxJsonCorrections} correction(s)`, { code: 'invalid_output', details: { problems: lastProblems, lastData, attempts, usage, latencyMs, corrections: maxJsonCorrections } });
   }
 
   return { name: 'vai', model, healthCheck, generateText, generateStructuredOutput };
