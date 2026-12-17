@@ -8,7 +8,8 @@ Các bước kiểm tra này hỗ trợ cho lần render đầu tiên nhanh chó
 - [ ] Không được bịa đặt sự kiện, trích dẫn hoặc nguồn tham khảo.
 
 ## B. Kịch bản
-- [ ] Phần mở đầu cho người xem một lý do rõ ràng để xem tiếp.
+- [ ] Phần mở đầu cho người xem một lý do rõ ràng để xem tiếp: 5 giây đầu là tương phản/hệ quả/nghịch lý từ sự thật mạnh nhất (có nguồn), hook ≤ 30 giây và có lời hứa (xem `.claude/skills/explainer-video/references/hook-and-ending.md`).
+- [ ] Phần kết trả lời đúng câu hỏi ở hook, có ẩn dụ cuối, câu hỏi cho người xem và lời chào kết kênh; cảnh `outro` cuối dài 5–10 giây.
 - [ ] Lời thuyết minh là tiếng Việt tự nhiên và trả lời câu hỏi trọng tâm.
 - [ ] Chữ trên màn hình ngắn gọn.
 

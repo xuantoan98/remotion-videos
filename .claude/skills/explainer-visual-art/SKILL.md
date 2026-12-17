@@ -22,6 +22,8 @@ Chỉ tạo những hình ảnh cần thiết để giải thích narration. Gi�
 7. Ghi lại những gì đã biết: asset ID, tên file, đường dẫn public, cảnh/layer, loại nguồn, URL nguồn/provider và ghi chú về quyền sử dụng. Không được bịa ra thông tin giấy phép, kích thước hay điểm chất lượng.
 8. Xem xét ảnh bằng mắt ở kích thước dự định. Sửa các lỗi hiển nhiên. Ghi `pending` nếu vẫn cần con người quyết định; điểm ở trạng thái pending không chặn bản preview cục bộ.
 9. Nếu provider ảnh không khả dụng, dùng một SVG/path/shape đã đăng ký nếu nó có thể giải thích được khái niệm. Nếu không, bỏ layer ảnh không có được và báo cho skill video biết những gì không thể tạo ra.
+10. **Hoàn thiện vẽ tay (bắt buộc cho minh họa SVG tự vẽ):** sau khi viết SVG minh họa sạch, chạy `node scripts/roughen-svg.mjs` để tạo bản `-rough.svg` (nét run tay + gạch bóng kiểu marker), xem lại bằng mắt rồi dùng bản `-rough` trong storyboard. Chi tiết ở `references/hand-drawn-toolkit.md`.
+11. **Người không định danh** (quản lý, công nhân, người tiêu dùng, nhân viên…): dùng `node scripts/make-peep.mjs` (Open Peeps, CC0) thay vì tự vẽ hình người bằng SVG. Không dùng cho người thật có tên.
 
 ## Quy tắc hình ảnh bắt buộc
 
@@ -31,6 +33,7 @@ Chỉ tạo những hình ảnh cần thiết để giải thích narration. Gi�
 - Tránh bộ icon chung chung, clip-art trẻ con, style 3D tùy tiện và slide dạng card.
 - Không được tạo asset chỉ để lấp chỗ trống.
 - Không được sửa đổi Remotion, schema storyboard hoặc TTS.
+- Không được tải hoặc dùng dịch vụ tạo ảnh trả phí. Bộ công cụ vẽ tay ở `references/hand-drawn-toolkit.md` là miễn phí và chạy offline.
 
 ## Manifest và kiểm tra hợp lệ
 

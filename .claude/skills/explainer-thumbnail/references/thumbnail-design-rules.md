@@ -38,6 +38,14 @@ Thumbnail là một bố cục ảnh bìa, không phải ảnh chụp màn hình
 - Chỉ dùng viền cutout, đổ bóng tiết chế, mũi tên/vòng tròn/gạch chân vẽ tay khi mỗi yếu tố giúp giải thích ý tưởng.
 - Tuyệt đối không dùng lưới icon chung chung, nhiều card, biểu đồ nhỏ xíu, nhãn dày đặc hoặc trang trí tùy tiện.
 
+## Công cụ vẽ tay miễn phí
+
+- Asset SVG của job đưa vào thumbnail đều qua `scripts/roughen-svg.mjs` (bản `-rough`).
+- Mảng màu nền/hình khối: `roughjs` generator (tô đặc + gạch bóng mờ). Mũi tên, gạch chân, vòng khoanh: `perfect-freehand` (nét có đậm nhạt, đầu nét thon).
+- Người không định danh: `scripts/make-peep.mjs` (Open Peeps, CC0).
+- Ví dụ build hoàn chỉnh: `jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/thumbnail/build/build-thumbnails.mjs`.
+- Chi tiết: `.claude/skills/explainer-visual-art/references/hand-drawn-toolkit.md`.
+
 ## Ba hướng concept
 
 A. **Subject / Stakes (Đối tượng / Hệ lụy):** người hoặc vật thể hero + hệ quả có thể nhìn thấy.

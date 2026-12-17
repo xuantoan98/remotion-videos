@@ -4,6 +4,13 @@
 
 Điền các trường đã biết: asset ID, tên file, đường dẫn public, ID của scene/layer, loại nguồn, nhà cung cấp/URL nguồn và ghi chú bản quyền. Không được đoán bản quyền, kích thước, ghi công (attribution) hay điểm chất lượng. Các trường review để trống hoặc ở trạng thái chờ (pending) đều chấp nhận được cho bản preview cục bộ.
 
+## Giá trị gợi ý cho asset vẽ tay offline
+
+| Loại | `source_type` | `creator_or_provider` | `license_or_usage_status` |
+|---|---|---|---|
+| SVG tự vẽ đã roughen | `original_svg_illustration` | `Claude (SVG viết tay) + roughen-svg.mjs` | `Original; dùng tự do trong dự án` |
+| Nhân vật Open Peeps | `open_peeps_cc0` | `Open Peeps by Pablo Stanley via @dicebear/open-peeps` | `CC0 1.0` |
+
 ## Những gì chặn render preview
 
 - Đường dẫn ảnh không an toàn hoặc là đường dẫn từ xa (remote).

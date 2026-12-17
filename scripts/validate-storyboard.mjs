@@ -254,7 +254,42 @@ for (const [sceneIndex, scene] of (Array.isArray(data.scenes) ? data.scenes : []
   }
 }
 
-const sceneAudioCount = Array.isArray(data.scenes) ? data.scenes.filter((scene) => Boolean(scene?.audioPath && scene?.audioDurationSec)).length : 0;
+// ── Hook and ending structure (see .claude/skills/explainer-video/references/hook-and-ending.md) ──
+// Structural rules apply to real videos (5+ scenes); the 1-scene job template is exempt.
+if (Array.isArray(data.scenes) && data.scenes.length >= 5 && data.scenes.every(isObject)) {
+  const scenes = data.scenes;
+  const sec = (scene) => (Number.isFinite(scene.audioDurationSec) && scene.audioDurationSec > 0 ? scene.audioDurationSec : scene.durationSec) || 0;
+  const templateRange = (id) => (registry.contentTemplates || []).find((t) => t.id === id)?.recommendedSeconds || null;
+  const maxHookBlockSec = 30;
+  const minEndingSec = 15;
+
+  if (scenes[0].template !== 'hook') fail(`scenes[0] must use template 'hook': open with the strongest verified contrast/consequence, not '${scenes[0].template}'.`);
+  let hookEnd = 0;
+  while (hookEnd < scenes.length && scenes[hookEnd].template === 'hook') hookEnd++;
+  const hookSec = scenes.slice(0, hookEnd).reduce((a, s) => a + sec(s), 0);
+  if (hookSec > maxHookBlockSec) warn(`Hook block (${hookEnd} scene(s)) lasts ${hookSec.toFixed(1)}s; keep it ≤ ${maxHookBlockSec}s and move background into chapter 1.`);
+  if (hookEnd > 0 && /^\s*(năm|vào năm)\s+\d{3,4}\b/i.test(scenes[0].narration || '') && !/(nhưng|chỉ|mà|vậy mà|chưa bằng|sụp|mất|biến mất|\?)/i.test(scenes[0].narration || '')) {
+    warn(`${scenes[0].id} opens with a date and no visible tension; the first 5 seconds should be a contrast, consequence or paradox.`);
+  }
+
+  const last = scenes[scenes.length - 1];
+  if (last.template !== 'outro') fail(`The last scene (${last.id}) must use template 'outro' to answer the central question and close the video, not '${last.template}'.`);
+  else {
+    const range = templateRange('outro');
+    if (range && sec(last) < range[0]) warn(`${last.id} (final outro) lasts ${sec(last).toFixed(1)}s; the closing scene should run ${range[0]}–${range[1]}s so the video does not end abruptly.`);
+  }
+  let endStart = scenes.length;
+  while (endStart > 0 && scenes[endStart - 1].template === 'outro') endStart--;
+  const ending = scenes.slice(endStart);
+  const endingSec = ending.reduce((a, s) => a + sec(s), 0);
+  if (ending.length && endingSec < minEndingSec) warn(`Ending (${ending.length} outro scene(s)) lasts ${endingSec.toFixed(1)}s; plan answer → final metaphor → viewer question → channel sign-off (≥ ${minEndingSec}s).`);
+  const endingText = ending.map((s) => s.narration || '').join(' ');
+  if (ending.length && !/\?/.test(endingText)) warn('Ending has no question for the viewer; ask one that applies the lesson to their own life or work.');
+  if (ending.length && !/(theo dõi|đăng ký|hẹn gặp|cảm ơn bạn đã xem)/i.test(endingText)) warn('Ending has no channel sign-off (e.g. invite viewers to follow the channel).');
+  if (ending.some((s) => Array.isArray(s.sourceIds) && s.sourceIds.length)) warn('Ending scenes cite sources; the ending should answer and conclude, not introduce new facts.');
+}
+
+const sceneAudioCount = Array.isArray(data.scenes) ?data.scenes.filter((scene) => Boolean(scene?.audioPath && scene?.audioDurationSec)).length : 0;
 if (sceneAudioCount > 0 && sceneAudioCount !== data.scenes.length) {
   fail('Per-scene audio is partially configured. Every scene must have audioPath and audioDurationSec, or none may have them.');
 }

@@ -9,6 +9,7 @@ import type {
   TextLayer,
   VisualLayer,
 } from './types';
+import { HANDWRITING_FONT_STACK } from './fonts';
 
 const PALETTE: Record<PaletteToken, string> = {
   ink: '#171717',
@@ -27,7 +28,8 @@ const TEXT_STYLES: Record<TextLayer['styleToken'], React.CSSProperties> = {
   subhead: { fontSize: 46, lineHeight: 1.18, fontWeight: 700, letterSpacing: -0.8 },
   body: { fontSize: 32, lineHeight: 1.28, fontWeight: 500 },
   label: { fontSize: 24, lineHeight: 1.18, fontWeight: 800, letterSpacing: 0.4 },
-  handwritten: { fontSize: 55, lineHeight: 1.12, fontWeight: 600, fontFamily: 'Kalam, "Comic Sans MS", "Segoe Print", cursive' },
+  // Sriracha has a single weight; 400 avoids synthetic bold.
+  handwritten: { fontSize: 55, lineHeight: 1.12, fontWeight: 400, fontFamily: HANDWRITING_FONT_STACK },
   number: { fontSize: 158, lineHeight: 0.95, fontWeight: 900, letterSpacing: -5 },
 };
 

@@ -23,7 +23,7 @@ Nếu không chỉ định phong cách, dùng giá trị mặc định từ `con
 Khi người dùng yêu cầu làm video, hãy thực hiện tất cả các bước sau mà không cần prompt riêng:
 
 1. Tạo job bằng `node scripts/create-job.mjs "<topic>" --style "<style>"`.
-2. Nghiên cứu chủ đề và viết lời dẫn (narration) tiếng Việt súc tích kèm ghi chú nguồn.
+2. Nghiên cứu chủ đề và viết lời dẫn (narration) tiếng Việt súc tích kèm ghi chú nguồn. Viết hook và phần kết trước theo `.claude/skills/explainer-video/references/hook-and-ending.md`: 5 giây đầu là cú sốc từ sự thật mạnh nhất, hook ≤ 30 giây có lời hứa; phần kết trả lời câu hỏi ở hook, có câu hỏi cho người xem và lời chào kết kênh, cảnh `outro` cuối dài 5–10 giây.
 3. Tạo storyboard nhiều layer sử dụng các content template, visual recipe và action đã đăng ký.
 4. Chạy skill Visual Art bên trong: quyết định loại hình ảnh, tạo/tìm nguồn asset, lưu các file thực tế và ghi lại metadata khả dụng. Không được tạm dừng sau khi lập kế hoạch.
 5. Kiểm tra (validate) storyboard và asset. Tự động sửa lỗi khi có thể.
@@ -46,6 +46,7 @@ Dùng Reference Board làm định hướng hình ảnh, không phải nguồn a
 - Chỉ thêm đường dẫn ảnh vào storyboard sau khi file thực tế đã tồn tại trong `jobs/<slug>/assets/`.
 - Tuyệt đối không bịa tên file hoặc tuyên bố một ảnh đã được tạo/tải xuống khi thực tế không phải vậy.
 - Nếu không có công cụ tạo ảnh, hãy dùng một recipe SVG/path/shape đã đăng ký khi phù hợp. Không được để lại tham chiếu ảnh bị hỏng.
+- Dự án không tốn phí: không dùng API tạo ảnh trả phí. Minh họa SVG tự vẽ phải hoàn thiện bằng `node scripts/roughen-svg.mjs` (nét vẽ tay + gạch bóng kiểu bút dạ); người không định danh dùng `node scripts/make-peep.mjs` (Open Peeps, CC0). Xem `.claude/skills/explainer-visual-art/references/hand-drawn-toolkit.md`.
 - Giữ asset manifest, nhưng không được tự điền thủ công điểm chất lượng mang tính chủ quan chỉ để thỏa mãn một script. Ghi lại thông tin nguồn/provider và bản quyền khi biết.
 - Kiểm tra preview mặc định chỉ chặn các đường dẫn không an toàn, file bị thiếu, tham chiếu trùng lặp/không hợp lệ và các asset bị đánh dấu rõ ràng là rejected/prohibited. Thiếu điểm review hoặc trạng thái review đang chờ chỉ tạo cảnh báo, không chặn render.
 - Chỉ dùng `--strict`/`--strict-assets` khi người dùng yêu cầu rõ ràng một đợt kiểm tra tuân thủ production.

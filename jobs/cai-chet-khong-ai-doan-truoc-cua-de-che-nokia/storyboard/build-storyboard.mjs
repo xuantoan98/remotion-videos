@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { applyHandDrawn } from './hand-drawn-assets.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const slug = 'cai-chet-khong-ai-doan-truoc-cua-de-che-nokia';
@@ -59,46 +60,57 @@ const scene = (template, visualRecipe, chapter, narration, sourceIds, layersFn, 
 };
 
 // ───────────── MỞ ĐẦU ─────────────
+// Hook (see .claude/skills/explainer-video/references/hook-and-ending.md):
+// shock (strongest verified contrast) → popular belief → concrete clue → promise. ≤ 30 s.
 let C = 'MỞ ĐẦU';
 scene('hook', 'animated-stat', C,
-  'Năm 2007, cứ mười chiếc điện thoại bán ra trên thế giới thì gần bốn chiếc mang thương hiệu Nokia.',
-  ['N06'], () => [
-    img('phone', 'candybar-phone.svg', 1180, 150, 420, 760, 0.02, 'slide-in', { from: 'right' }),
-    txt('year', 'Năm 2007', 'handwritten', 'secondary', 160, 200, 600, 80, 0.08),
-    txt('n', '40%', 'number', 'red', 150, 320, 700, 190, 0.35, 'counter'),
-    txt('lbl', 'điện thoại bán ra là Nokia', 'subhead', 'ink', 160, 540, 820, 70, 0.55, 'slide-in', { from: 'left' }),
-    under('u', 165, 630, 560, 0.75),
-  ]);
-scene('hook', 'collage-build', C,
-  'Chỉ năm năm sau, Nokia mất ngôi vương. Sáu năm sau, mảng điện thoại bị bán lại cho Microsoft với giá 5,44 tỉ euro.',
-  ['N12', 'N14'], () => [
-    img('crown', 'crown.svg', 200, 160, 520, 390, 0.03, 'pop-in'),
-    pth('fall', [[460, 560], [520, 700], [470, 820]], 0.2, 'red', 8, true),
-    txt('y1', '2012: mất ngôi vương', 'handwritten', 'red', 140, 860, 760, 80, 0.3),
-    img('tag', 'price-tag.svg', 1080, 220, 640, 480, 0.5, 'slide-in', { from: 'right' }),
-    txt('price', '5,44 tỉ €', 'headline', 'navy', 1220, 415, 380, 90, 0.62, 'pop-in', { z: 6, align: 'center' }),
-    txt('y2', '2013: bán cho Microsoft', 'handwritten', 'navy', 1100, 760, 760, 80, 0.75),
+  'Năm 2000, Nokia là công ty giá trị nhất châu Âu: hơn 300 tỉ euro. Mười ba năm sau, mảng điện thoại của họ bị bán với giá 5,44 tỉ, chưa bằng hai phần trăm.',
+  ['N04', 'N14'], () => [
+    img('money', 'money-stack.svg', 1200, 110, 520, 390, 0.0, 'pop-in'),
+    txt('y1', 'Năm 2000', 'handwritten', 'secondary', 160, 150, 500, 80, 0.02),
+    txt('n', '300', 'number', 'navy', 150, 240, 420, 190, 0.06, 'counter'),
+    txt('u', 'tỉ €', 'headline', 'navy', 560, 330, 300, 90, 0.12, 'pop-in'),
+    txt('l1', 'công ty giá trị nhất châu Âu', 'subhead', 'ink', 160, 450, 820, 70, 0.2, 'slide-in', { from: 'left' }),
+    arrow('drop', 1460, 520, 1440, 640, 0.48, 'red', 20),
+    img('tag', 'price-tag.svg', 1120, 560, 680, 510, 0.55, 'slide-in', { from: 'right' }),
+    txt('price', '5,44 tỉ €', 'headline', 'navy', 1250, 776, 340, 90, 0.62, 'pop-in', { z: 6, align: 'center' }),
+    txt('y2', '2013: chỉ mảng điện thoại', 'handwritten', 'secondary', 160, 640, 760, 80, 0.6),
+    txt('pct', '< 2%', 'number', 'red', 150, 740, 520, 190, 0.85, 'pop-in'),
   ]);
 scene('hook', 'whiteboard-draw', C,
-  'Nhiều người nghĩ câu trả lời rất đơn giản: iPhone đã giết Nokia. Nhưng câu chuyện thật phức tạp và đáng sợ hơn nhiều.',
+  'Nhiều người nghĩ câu trả lời rất đơn giản: iPhone đã giết Nokia.',
   ['N08'], () => [
     img('nokia', 'candybar-phone.svg', 330, 200, 360, 650, 0.02, 'slide-in', { from: 'left' }),
-    img('touch', 'touch-phone.svg', 1230, 200, 360, 650, 0.12, 'slide-in', { from: 'right' }),
-    arrow('kill', 1180, 520, 760, 520, 0.25, 'red', 30),
-    txt('q', '“iPhone giết Nokia?”', 'headline', 'ink', 560, 80, 820, 90, 0.3, 'handwrite', { align: 'center' }),
-    shp('x', 'circle', 860, 180, 220, 220, 0.6, 'red', { sw: 10 }),
-    txt('no', 'chưa đủ', 'handwritten', 'red', 820, 400, 300, 80, 0.7, 'handwrite', { align: 'center' }),
+    img('touch', 'touch-phone.svg', 1230, 200, 360, 650, 0.1, 'slide-in', { from: 'right' }),
+    arrow('kill', 1180, 520, 760, 520, 0.3, 'red', 30),
+    txt('q', '“iPhone giết Nokia?”', 'headline', 'ink', 560, 80, 820, 90, 0.45, 'handwrite', { align: 'center' }),
+    shp('x', 'circle', 860, 180, 220, 220, 0.7, 'red', { sw: 10 }),
+    txt('no', 'thật sao?', 'handwritten', 'red', 820, 400, 300, 80, 0.8, 'handwrite', { align: 'center' }),
   ]);
-scene('hook', 'collage-build', C,
-  'Vì Nokia không thiếu tiền, không thiếu kỹ sư, cũng không thiếu công nghệ. Vậy điều gì đã xảy ra bên trong đế chế này?',
+scene('hook', 'character-action', C,
+  'Nhưng hai nhà nghiên cứu đã phỏng vấn 76 người trong cuộc, và tìm ra một thủ phạm khác: nỗi sợ khiến tin xấu không lên tới lãnh đạo.',
+  ['N09'], () => [
+    txt('n', '76', 'number', 'red', 150, 150, 320, 190, 0.02, 'counter'),
+    txt('who', 'người trong cuộc', 'handwritten', 'secondary', 160, 350, 600, 80, 0.15),
+    img('mgr', 'manager-fear.svg', 200, 600, 420, 420, 0.35, 'pop-in', { alt: 'quản lý sợ hãi' }),
+    img('boss', 'leader-smile.svg', 1460, 110, 380, 380, 0.45, 'pop-in', { alt: 'lãnh đạo' }),
+    arrow('up', 660, 800, 1430, 360, 0.55, 'navy', 40),
+    txt('bad', 'tin xấu', 'handwritten', 'red', 760, 760, 300, 80, 0.6),
+    shp('cut', 'line', 990, 520, 120, 120, 0.72, 'red', { sw: 12, hand: false, rot: 45 }),
+    txt('k', 'thủ phạm: nỗi sợ', 'headline', 'red', 600, 140, 800, 90, 0.85, 'pop-in'),
+  ]);
+scene('hook', 'process-build', C,
+  'Trong video này, bạn sẽ thấy Nokia đã thắng ra sao, iPhone đổi luật chơi thế nào, và căn bệnh nào khiến đế chế tự sụp đổ.',
   [], () => [
-    img('berg', 'iceberg.svg', 960, 120, 860, 760, 0.02, 'fade-in', { d: 0.8 }),
-    txt('a', '✓ tiền', 'subhead', 'ink', 160, 220, 500, 70, 0.1, 'pop-in'),
-    txt('b', '✓ kỹ sư', 'subhead', 'ink', 160, 320, 500, 70, 0.22, 'pop-in'),
-    txt('c', '✓ công nghệ', 'subhead', 'ink', 160, 420, 500, 70, 0.34, 'pop-in'),
-    arrow('down', 760, 600, 1180, 760, 0.55, 'red', -40),
-    txt('q', 'Bên dưới mặt nước là gì?', 'handwritten', 'red', 140, 620, 640, 140, 0.6),
-  ], 'slow-zoom-in');
+    txt('t', 'Bạn sẽ thấy…', 'handwritten', 'secondary', 160, 120, 700, 80, 0.02),
+    img('crown', 'crown.svg', 170, 300, 440, 330, 0.12, 'pop-in'),
+    txt('a', 'Nokia thắng ra sao', 'subhead', 'ink', 150, 700, 520, 70, 0.22, 'slide-in', { from: 'bottom' }),
+    img('touch', 'touch-phone.svg', 860, 250, 230, 410, 0.38, 'pop-in'),
+    txt('b', 'luật chơi mới', 'subhead', 'ink', 760, 700, 440, 70, 0.48, 'slide-in', { from: 'bottom' }),
+    img('berg', 'iceberg.svg', 1320, 250, 480, 420, 0.62, 'pop-in'),
+    txt('c', 'căn bệnh bên trong', 'subhead', 'red', 1320, 700, 520, 70, 0.74, 'slide-in', { from: 'bottom' }),
+    under('u', 1320, 790, 480, 0.86),
+  ]);
 
 // ───────────── TỪ GIẤY ĐẾN ĐIỆN THOẠI ─────────────
 C = 'TỪ GIẤY ĐẾN ĐIỆN THOẠI';
@@ -236,11 +248,11 @@ C = 'CÚ SỐC NĂM 2007';
 scene('photo-callout', 'cutout-reveal', C,
   'Ngày 9 tháng 1 năm 2007, Apple giới thiệu iPhone: gần như không có phím bấm, chỉ một màn hình cảm ứng lớn.',
   ['N08'], () => [
-    img('touch', 'touch-phone.svg', 1100, 120, 460, 820, 0.03, 'slide-in', { from: 'bottom' }),
+    img('touch', 'touch-phone.svg', 1360, 120, 460, 820, 0.03, 'slide-in', { from: 'bottom' }),
     txt('d', '9/1/2007', 'headline', 'red', 150, 220, 600, 90, 0.12, 'pop-in'),
-    txt('t', 'iPhone ra mắt', 'display', 'ink', 140, 330, 900, 160, 0.3, 'handwrite'),
+    txt('t', 'iPhone ra mắt', 'display', 'ink', 140, 330, 1160, 160, 0.3, 'handwrite'),
     txt('k', 'màn hình cảm ứng thay cho bàn phím', 'handwritten', 'secondary', 150, 540, 900, 80, 0.6),
-    arrow('a', 900, 600, 1120, 520, 0.8, 'red', -30),
+    arrow('a', 1160, 600, 1380, 520, 0.8, 'red', -30),
   ]);
 scene('comparison', 'comparison-build', C,
   'Nhiều hãng điện thoại khi đó nhìn chiếc máy này với sự hoài nghi: đắt, pin yếu, chưa có 3G, gõ chữ khó.',
@@ -427,7 +439,7 @@ scene('photo-callout', 'collage-build', C,
     txt('d', '11/2/2011', 'headline', 'red', 150, 120, 600, 90, 0.15, 'pop-in'),
     txt('a', 'Nokia', 'subhead', 'navy', 300, 820, 400, 70, 0.35, 'slide-in', { from: 'left' }),
     txt('b', 'Microsoft', 'subhead', 'secondary', 1300, 820, 400, 70, 0.45, 'slide-in', { from: 'right' }),
-    txt('k', 'Windows Phone', 'display', 'blue', 760, 100, 1100, 160, 0.62, 'pop-in'),
+    txt('k', 'Windows Phone', 'display', 'blue', 560, 100, 1300, 160, 0.62, 'pop-in'),
   ]);
 scene('cause-effect', 'process-build', C,
   'Quyết định này gây tranh cãi lớn. Symbian bị coi là quá khứ trước khi có sản phẩm thay thế, khiến doanh số rơi nhanh hơn.',
@@ -485,7 +497,7 @@ scene('photo-callout', 'collage-build', C,
   'Ngày 3 tháng 9 năm 2013, Microsoft công bố mua mảng điện thoại của Nokia với tổng giá 5,44 tỉ euro, bao gồm cả bản quyền sáng chế.',
   ['N14'], () => [
     img('tag', 'price-tag.svg', 1000, 200, 760, 570, 0.03, 'slide-in', { from: 'right' }),
-    txt('p', '5,44 tỉ €', 'headline', 'navy', 1170, 440, 450, 90, 0.2, 'pop-in', { z: 6, align: 'center' }),
+    txt('p', '5,44 tỉ €', 'headline', 'navy', 1120, 440, 420, 90, 0.2, 'pop-in', { z: 6, align: 'center' }),
     txt('d', '3/9/2013', 'headline', 'red', 150, 200, 500, 90, 0.3, 'pop-in'),
     txt('a', '3,79 tỉ: mảng thiết bị', 'subhead', 'ink', 150, 360, 800, 70, 0.5, 'slide-in', { from: 'left' }),
     txt('b', '1,65 tỉ: bản quyền sáng chế', 'subhead', 'ink', 150, 460, 820, 70, 0.65, 'slide-in', { from: 'left' }),
@@ -566,29 +578,46 @@ scene('recap', 'process-build', C,
     shp('x', 'line', 1180, 700, 560, 40, 0.65, 'red', { sw: 12, hand: false, rot: -20 }),
     txt('k', 'nếu không, tổ chức sẽ mù dần', 'handwritten', 'red', 360, 520, 760, 140, 0.7),
   ]);
-scene('outro', 'process-build', C,
-  'Nokia từng lột xác từ giấy sang cao su, từ cao su sang điện thoại. Lần này, họ chỉ chậm vài năm.',
-  ['N02', 'N01'], () => [
-    img('roll', 'paper-roll.svg', 120, 300, 400, 300, 0.02, 'pop-in'),
-    arrow('a1', 540, 450, 700, 450, 0.15, 'ink', -20, { d: 0.5 }),
-    img('boot', 'rubber-boot.svg', 720, 300, 400, 300, 0.2, 'pop-in'),
-    arrow('a2', 1140, 450, 1300, 450, 0.35, 'ink', -20, { d: 0.5 }),
-    img('phone', 'candybar-phone.svg', 1380, 180, 300, 540, 0.4, 'pop-in'),
-    txt('k', 'lần này: chậm vài năm', 'headline', 'red', 420, 800, 1100, 90, 0.65, 'handwrite', { align: 'center' }),
-  ]);
+// Ending: answer the hook's question (reuse its layout) → final metaphor → viewer question → channel sign-off.
 scene('outro', 'whiteboard-draw', C,
-  'Và trong thế giới công nghệ, vài năm là đủ để một đế chế sụp đổ.',
+  'Vậy iPhone có giết Nokia không? iPhone chỉ là mồi lửa. Thứ khiến Nokia gục ngã là sự im lặng bên trong.',
   [], () => [
-    img('berg', 'iceberg.svg', 1100, 160, 720, 630, 0.02, 'fade-in', { d: 0.8 }),
-    txt('t', 'Vài năm là đủ', 'display', 'ink', 140, 280, 1000, 160, 0.12),
-    txt('t2', 'để một đế chế sụp đổ', 'headline', 'red', 150, 470, 1000, 90, 0.4),
-    under('u', 155, 590, 860, 0.62),
+    img('nokia', 'candybar-phone.svg', 330, 200, 360, 650, 0.0, 'pop-in'),
+    img('touch', 'touch-phone.svg', 1230, 200, 360, 650, 0.0, 'pop-in'),
+    txt('q', '“iPhone giết Nokia?”', 'headline', 'ink', 560, 80, 820, 90, 0.04, 'handwrite', { align: 'center', d: 0.8 }),
+    shp('strike', 'line', 600, 120, 740, 12, 0.3, 'red', { sw: 10, hand: false }),
+    txt('spark', 'chỉ là mồi lửa', 'handwritten', 'blue', 1230, 870, 520, 80, 0.38),
+    shp('o', 'ellipse', 270, 150, 480, 750, 0.62, 'red', { sw: 8 }),
+    txt('a', 'sự im lặng bên trong', 'headline', 'red', 240, 940, 900, 90, 0.72, 'pop-in'),
+  ]);
+scene('outro', 'process-build', C,
+  'Nokia từng lột xác từ giấy sang cao su, từ cao su sang điện thoại. Lần này, họ chỉ chậm vài năm. Và trong công nghệ, vài năm là đủ để một đế chế sụp đổ.',
+  [], () => [
+    img('roll', 'paper-roll.svg', 120, 260, 400, 300, 0.02, 'pop-in'),
+    arrow('a1', 540, 410, 700, 410, 0.1, 'ink', -20, { d: 0.5 }),
+    img('boot', 'rubber-boot.svg', 720, 260, 400, 300, 0.14, 'pop-in'),
+    arrow('a2', 1140, 410, 1300, 410, 0.24, 'ink', -20, { d: 0.5 }),
+    img('phone', 'candybar-phone.svg', 1380, 140, 300, 540, 0.3, 'pop-in'),
+    txt('k', 'lần này: chậm vài năm', 'handwritten', 'secondary', 420, 700, 1100, 80, 0.45, 'handwrite', { align: 'center' }),
+    txt('t', 'Vài năm là đủ để sụp đổ', 'headline', 'red', 360, 830, 1200, 90, 0.75, 'pop-in', { align: 'center' }),
+    under('u', 600, 940, 720, 0.85),
   ], 'slow-zoom-in');
+scene('outro', 'character-action', C,
+  'Còn ở nơi bạn làm việc, tin xấu có được nói ra không? Hãy chia sẻ ở phần bình luận, và theo dõi kênh để xem thêm những câu chuyện được kể bằng hình vẽ.',
+  [], () => [
+    img('mgr', 'manager-calm.svg', 1320, 330, 480, 480, 0.02, 'pop-in', { alt: 'người xem' }),
+    shp('bubble', 'ellipse', 220, 120, 1000, 380, 0.06, 'blue', { sw: 7 }),
+    txt('q', 'Ở nơi bạn làm việc, tin xấu có được nói ra?', 'handwritten', 'ink', 320, 210, 820, 200, 0.12, 'handwrite', { align: 'center' }),
+    txt('c', 'Chia sẻ ở phần bình luận', 'subhead', 'red', 300, 600, 900, 70, 0.4, 'slide-in', { from: 'left' }),
+    txt('f', 'Theo dõi kênh', 'headline', 'navy', 300, 720, 900, 90, 0.64, 'pop-in'),
+    under('u', 305, 830, 520, 0.76, 'navy'),
+  ]);
 
 // ───────────── output ─────────────
 S.forEach((s, i) => { s.id = `SC${String(i + 1).padStart(2, '0')}`; });
 const scenes = S.map(({ id, template, visualRecipe, durationSec, narration, sourceIds, chapter, cameraPreset, layers }) =>
   ({ id, template, visualRecipe, durationSec, narration, sourceIds, chapter, cameraPreset, layers }));
+applyHandDrawn(scenes); // hand-drawn assets + Open Peeps (see hand-drawn-assets.mjs)
 
 const storyboardPath = path.join(here, 'video.json');
 // Keep measured audio fields if a previous voiceover run recorded them for unchanged narration.

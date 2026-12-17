@@ -6,49 +6,49 @@
     "height": 1080,
     "fps": 30,
     "brandLabel": "GIẢI THÍCH",
-    "targetDurationSec": 413.19
+    "targetDurationSec": 348.16
   },
   "scenes": [
     {
       "id": "SC01",
       "template": "hook",
       "visualRecipe": "animated-stat",
-      "durationSec": 6.46,
-      "narration": "Năm 2007, cứ mười chiếc điện thoại bán ra trên thế giới thì gần bốn chiếc mang thương hiệu Nokia.",
+      "durationSec": 10.62,
+      "narration": "Năm 2000, Nokia là công ty giá trị nhất châu Âu: hơn 300 tỉ euro. Mười ba năm sau, mảng điện thoại của họ bị bán với giá 5,44 tỉ, chưa bằng hai phần trăm.",
       "sourceIds": [
-        "N06"
+        "N04",
+        "N14"
       ],
       "chapter": "MỞ ĐẦU",
       "cameraPreset": "static",
       "layers": [
         {
-          "id": "phone",
+          "id": "money",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
-          "alt": "candybar phone",
-          "x": 1180,
-          "y": 150,
-          "width": 420,
-          "height": 760,
-          "startSec": 0.13,
-          "durationSec": 0.6,
-          "action": "slide-in",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/money-stack-rough.svg",
+          "alt": "money stack",
+          "x": 1200,
+          "y": 110,
+          "width": 520,
+          "height": 390,
+          "startSec": 0,
+          "durationSec": 0.5,
+          "action": "pop-in",
           "fit": "contain",
-          "entryFrom": "right",
           "zIndex": 2
         },
         {
-          "id": "year",
+          "id": "y1",
           "kind": "text",
-          "text": "Năm 2007",
+          "text": "Năm 2000",
           "styleToken": "handwritten",
           "textColor": "secondary",
           "align": "left",
           "x": 160,
-          "y": 200,
-          "width": 600,
+          "y": 150,
+          "width": 500,
           "height": 80,
-          "startSec": 0.52,
+          "startSec": 0.21,
           "durationSec": 0.86,
           "action": "handwrite",
           "zIndex": 5
@@ -56,122 +56,73 @@
         {
           "id": "n",
           "kind": "text",
-          "text": "40%",
+          "text": "300",
           "styleToken": "number",
-          "textColor": "red",
+          "textColor": "navy",
           "align": "left",
           "x": 150,
-          "y": 320,
-          "width": 700,
+          "y": 240,
+          "width": 420,
           "height": 190,
-          "startSec": 2.26,
+          "startSec": 0.64,
           "durationSec": 1.2,
           "action": "counter",
           "zIndex": 5
         },
         {
-          "id": "lbl",
+          "id": "u",
           "kind": "text",
-          "text": "điện thoại bán ra là Nokia",
+          "text": "tỉ €",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 560,
+          "y": 330,
+          "width": 300,
+          "height": 90,
+          "startSec": 1.27,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "l1",
+          "kind": "text",
+          "text": "công ty giá trị nhất châu Âu",
           "styleToken": "subhead",
           "textColor": "ink",
           "align": "left",
           "x": 160,
-          "y": 540,
+          "y": 450,
           "width": 820,
           "height": 70,
-          "startSec": 3.55,
+          "startSec": 2.12,
           "durationSec": 0.5,
           "action": "slide-in",
           "entryFrom": "left",
           "zIndex": 5
         },
         {
-          "id": "u",
+          "id": "drop",
           "kind": "path",
-          "x": 135,
-          "y": 592,
-          "width": 620,
-          "height": 73,
-          "startSec": 4.85,
-          "durationSec": 0.7,
-          "points": [
-            {
-              "x": 30,
-              "y": 38
-            },
-            {
-              "x": 226,
-              "y": 30
-            },
-            {
-              "x": 422,
-              "y": 43
-            },
-            {
-              "x": 590,
-              "y": 32
-            }
-          ],
-          "strokeColor": "red",
-          "strokeWidth": 9,
-          "arrowHead": false,
-          "action": "draw-on",
-          "zIndex": 4
-        }
-      ],
-      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC01.wav",
-      "audioDurationSec": 5.68
-    },
-    {
-      "id": "SC02",
-      "template": "hook",
-      "visualRecipe": "collage-build",
-      "durationSec": 7.57,
-      "narration": "Chỉ năm năm sau, Nokia mất ngôi vương. Sáu năm sau, mảng điện thoại bị bán lại cho Microsoft với giá 5,44 tỉ euro.",
-      "sourceIds": [
-        "N12",
-        "N14"
-      ],
-      "chapter": "MỞ ĐẦU",
-      "cameraPreset": "static",
-      "layers": [
-        {
-          "id": "crown",
-          "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown.svg",
-          "alt": "crown",
-          "x": 200,
-          "y": 160,
-          "width": 520,
-          "height": 390,
-          "startSec": 0.23,
-          "durationSec": 0.5,
-          "action": "pop-in",
-          "fit": "contain",
-          "zIndex": 2
-        },
-        {
-          "id": "fall",
-          "kind": "path",
-          "x": 430,
-          "y": 530,
-          "width": 120,
-          "height": 320,
-          "startSec": 1.51,
+          "x": 1400.272121523357,
+          "y": 490,
+          "width": 89.7278784766429,
+          "height": 180,
+          "startSec": 5.1,
           "durationSec": 0.9,
           "points": [
             {
-              "x": 30,
+              "x": 59.73,
               "y": 30
             },
             {
-              "x": 90,
-              "y": 170
+              "x": 30,
+              "y": 86.71
             },
             {
-              "x": 40,
-              "y": 290
+              "x": 39.73,
+              "y": 150
             }
           ],
           "strokeColor": "red",
@@ -181,31 +132,15 @@
           "zIndex": 4
         },
         {
-          "id": "y1",
-          "kind": "text",
-          "text": "2012: mất ngôi vương",
-          "styleToken": "handwritten",
-          "textColor": "red",
-          "align": "left",
-          "x": 140,
-          "y": 860,
-          "width": 760,
-          "height": 80,
-          "startSec": 2.27,
-          "durationSec": 1.4,
-          "action": "handwrite",
-          "zIndex": 5
-        },
-        {
           "id": "tag",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/price-tag.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/price-tag-rough.svg",
           "alt": "price tag",
-          "x": 1080,
-          "y": 220,
-          "width": 640,
-          "height": 480,
-          "startSec": 3.79,
+          "x": 1120,
+          "y": 560,
+          "width": 680,
+          "height": 510,
+          "startSec": 5.84,
           "durationSec": 0.6,
           "action": "slide-in",
           "fit": "contain",
@@ -219,11 +154,11 @@
           "styleToken": "headline",
           "textColor": "navy",
           "align": "center",
-          "x": 1220,
-          "y": 415,
-          "width": 380,
+          "x": 1250,
+          "y": 776,
+          "width": 340,
           "height": 90,
-          "startSec": 4.69,
+          "startSec": 6.58,
           "durationSec": 0.5,
           "action": "pop-in",
           "zIndex": 6
@@ -231,29 +166,45 @@
         {
           "id": "y2",
           "kind": "text",
-          "text": "2013: bán cho Microsoft",
+          "text": "2013: chỉ mảng điện thoại",
           "styleToken": "handwritten",
-          "textColor": "navy",
+          "textColor": "secondary",
           "align": "left",
-          "x": 1100,
-          "y": 760,
+          "x": 160,
+          "y": 640,
           "width": 760,
           "height": 80,
-          "startSec": 5.68,
-          "durationSec": 1.54,
+          "startSec": 6.37,
+          "durationSec": 1.63,
           "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "pct",
+          "kind": "text",
+          "text": "< 2%",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 150,
+          "y": 740,
+          "width": 520,
+          "height": 190,
+          "startSec": 9.03,
+          "durationSec": 0.5,
+          "action": "pop-in",
           "zIndex": 5
         }
       ],
-      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC02.wav",
-      "audioDurationSec": 6.96
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC01.wav",
+      "audioDurationSec": 8.88
     },
     {
-      "id": "SC03",
+      "id": "SC02",
       "template": "hook",
       "visualRecipe": "whiteboard-draw",
-      "durationSec": 7.57,
-      "narration": "Nhiều người nghĩ câu trả lời rất đơn giản: iPhone đã giết Nokia. Nhưng câu chuyện thật phức tạp và đáng sợ hơn nhiều.",
+      "durationSec": 5,
+      "narration": "Nhiều người nghĩ câu trả lời rất đơn giản: iPhone đã giết Nokia.",
       "sourceIds": [
         "N08"
       ],
@@ -263,13 +214,13 @@
         {
           "id": "nokia",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone-rough.svg",
           "alt": "candybar phone",
           "x": 330,
           "y": 200,
           "width": 360,
           "height": 650,
-          "startSec": 0.15,
+          "startSec": 0.1,
           "durationSec": 0.6,
           "action": "slide-in",
           "fit": "contain",
@@ -279,13 +230,13 @@
         {
           "id": "touch",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
           "alt": "touch phone",
           "x": 1230,
           "y": 200,
           "width": 360,
           "height": 650,
-          "startSec": 0.91,
+          "startSec": 0.5,
           "durationSec": 0.6,
           "action": "slide-in",
           "fit": "contain",
@@ -299,7 +250,7 @@
           "y": 460,
           "width": 480,
           "height": 90,
-          "startSec": 1.89,
+          "startSec": 1.5,
           "durationSec": 0.9,
           "points": [
             {
@@ -332,7 +283,7 @@
           "y": 80,
           "width": 820,
           "height": 90,
-          "startSec": 2.27,
+          "startSec": 2.25,
           "durationSec": 0.5,
           "action": "wipe-reveal",
           "zIndex": 5
@@ -345,7 +296,7 @@
           "y": 180,
           "width": 220,
           "height": 220,
-          "startSec": 4.54,
+          "startSec": 3.5,
           "durationSec": 0.8,
           "strokeColor": "red",
           "strokeWidth": 10,
@@ -355,7 +306,7 @@
         {
           "id": "no",
           "kind": "text",
-          "text": "chưa đủ",
+          "text": "thật sao?",
           "styleToken": "handwritten",
           "textColor": "red",
           "align": "center",
@@ -363,136 +314,329 @@
           "y": 400,
           "width": 300,
           "height": 80,
-          "startSec": 5.3,
-          "durationSec": 0.82,
+          "startSec": 3.99,
+          "durationSec": 0.91,
           "action": "handwrite",
           "zIndex": 5
         }
       ],
-      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC03.wav",
-      "audioDurationSec": 6.16
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC02.wav",
+      "audioDurationSec": 3.04
     },
     {
-      "id": "SC04",
+      "id": "SC03",
       "template": "hook",
-      "visualRecipe": "collage-build",
-      "durationSec": 7.84,
-      "narration": "Vì Nokia không thiếu tiền, không thiếu kỹ sư, cũng không thiếu công nghệ. Vậy điều gì đã xảy ra bên trong đế chế này?",
-      "sourceIds": [],
+      "visualRecipe": "character-action",
+      "durationSec": 8.96,
+      "narration": "Nhưng hai nhà nghiên cứu đã phỏng vấn 76 người trong cuộc, và tìm ra một thủ phạm khác: nỗi sợ khiến tin xấu không lên tới lãnh đạo.",
+      "sourceIds": [
+        "N09"
+      ],
       "chapter": "MỞ ĐẦU",
-      "cameraPreset": "slow-zoom-in",
+      "cameraPreset": "static",
       "layers": [
         {
-          "id": "berg",
+          "id": "n",
+          "kind": "text",
+          "text": "76",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "left",
+          "x": 150,
+          "y": 150,
+          "width": 320,
+          "height": 190,
+          "startSec": 0.18,
+          "durationSec": 1.2,
+          "action": "counter",
+          "zIndex": 5
+        },
+        {
+          "id": "who",
+          "kind": "text",
+          "text": "người trong cuộc",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 160,
+          "y": 350,
+          "width": 600,
+          "height": 80,
+          "startSec": 1.34,
+          "durationSec": 1.22,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "mgr",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/iceberg.svg",
-          "alt": "iceberg",
-          "x": 960,
-          "y": 120,
-          "width": 860,
-          "height": 760,
-          "startSec": 0.16,
-          "durationSec": 0.8,
-          "action": "fade-in",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager-fear.svg",
+          "alt": "quản lý sợ hãi",
+          "x": 200,
+          "y": 600,
+          "width": 420,
+          "height": 420,
+          "startSec": 3.14,
+          "durationSec": 0.5,
+          "action": "pop-in",
           "fit": "contain",
           "zIndex": 2
         },
         {
-          "id": "a",
-          "kind": "text",
-          "text": "✓ tiền",
-          "styleToken": "subhead",
-          "textColor": "ink",
-          "align": "left",
-          "x": 160,
-          "y": 220,
-          "width": 500,
-          "height": 70,
-          "startSec": 0.78,
+          "id": "boss",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/leader-smile.svg",
+          "alt": "lãnh đạo",
+          "x": 1460,
+          "y": 110,
+          "width": 380,
+          "height": 380,
+          "startSec": 4.03,
           "durationSec": 0.5,
           "action": "pop-in",
-          "zIndex": 5
+          "fit": "contain",
+          "zIndex": 2
         },
         {
-          "id": "b",
-          "kind": "text",
-          "text": "✓ kỹ sư",
-          "styleToken": "subhead",
-          "textColor": "ink",
-          "align": "left",
-          "x": 160,
-          "y": 320,
-          "width": 500,
-          "height": 70,
-          "startSec": 1.72,
-          "durationSec": 0.5,
-          "action": "pop-in",
-          "zIndex": 5
-        },
-        {
-          "id": "c",
-          "kind": "text",
-          "text": "✓ công nghệ",
-          "styleToken": "subhead",
-          "textColor": "ink",
-          "align": "left",
-          "x": 160,
-          "y": 420,
-          "width": 500,
-          "height": 70,
-          "startSec": 2.67,
-          "durationSec": 0.5,
-          "action": "pop-in",
-          "zIndex": 5
-        },
-        {
-          "id": "down",
+          "id": "up",
           "kind": "path",
-          "x": 730,
-          "y": 570,
-          "width": 480,
-          "height": 220,
-          "startSec": 4.31,
+          "x": 630,
+          "y": 330,
+          "width": 830,
+          "height": 500,
+          "startSec": 4.93,
           "durationSec": 0.9,
           "points": [
             {
               "x": 30,
+              "y": 470
+            },
+            {
+              "x": 434.85,
+              "y": 284.73
+            },
+            {
+              "x": 800,
               "y": 30
-            },
-            {
-              "x": 254.24,
-              "y": 72.62
-            },
-            {
-              "x": 450,
-              "y": 190
             }
           ],
-          "strokeColor": "red",
+          "strokeColor": "navy",
           "strokeWidth": 8,
           "arrowHead": true,
           "action": "draw-on",
           "zIndex": 4
         },
         {
-          "id": "q",
+          "id": "bad",
           "kind": "text",
-          "text": "Bên dưới mặt nước là gì?",
+          "text": "tin xấu",
           "styleToken": "handwritten",
           "textColor": "red",
           "align": "left",
-          "x": 140,
-          "y": 620,
-          "width": 640,
-          "height": 140,
-          "startSec": 4.7,
-          "durationSec": 1.58,
+          "x": 760,
+          "y": 760,
+          "width": 300,
+          "height": 80,
+          "startSec": 5.38,
+          "durationSec": 0.82,
           "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "cut",
+          "kind": "shape",
+          "shape": "line",
+          "x": 990,
+          "y": 520,
+          "width": 120,
+          "height": 120,
+          "startSec": 6.45,
+          "durationSec": 0.8,
+          "strokeColor": "red",
+          "strokeWidth": 12,
+          "rotation": 45,
+          "action": "draw-on",
+          "showHand": false,
+          "zIndex": 3
+        },
+        {
+          "id": "k",
+          "kind": "text",
+          "text": "thủ phạm: nỗi sợ",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 600,
+          "y": 140,
+          "width": 800,
+          "height": 90,
+          "startSec": 7.62,
+          "durationSec": 0.5,
+          "action": "pop-in",
           "zIndex": 5
         }
       ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC03.wav",
+      "audioDurationSec": 6.96
+    },
+    {
+      "id": "SC04",
+      "template": "hook",
+      "visualRecipe": "process-build",
+      "durationSec": 8.4,
+      "narration": "Trong video này, bạn sẽ thấy Nokia đã thắng ra sao, iPhone đổi luật chơi thế nào, và căn bệnh nào khiến đế chế tự sụp đổ.",
+      "sourceIds": [],
+      "chapter": "MỞ ĐẦU",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "t",
+          "kind": "text",
+          "text": "Bạn sẽ thấy…",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
+          "align": "left",
+          "x": 160,
+          "y": 120,
+          "width": 700,
+          "height": 80,
+          "startSec": 0.17,
+          "durationSec": 1.04,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "crown",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown-rough.svg",
+          "alt": "crown",
+          "x": 170,
+          "y": 300,
+          "width": 440,
+          "height": 330,
+          "startSec": 1.01,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "Nokia thắng ra sao",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 150,
+          "y": 700,
+          "width": 520,
+          "height": 70,
+          "startSec": 1.85,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "bottom",
+          "zIndex": 5
+        },
+        {
+          "id": "touch",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
+          "alt": "touch phone",
+          "x": 860,
+          "y": 250,
+          "width": 230,
+          "height": 410,
+          "startSec": 3.19,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "b",
+          "kind": "text",
+          "text": "luật chơi mới",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "x": 760,
+          "y": 700,
+          "width": 440,
+          "height": 70,
+          "startSec": 4.03,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "bottom",
+          "zIndex": 5
+        },
+        {
+          "id": "berg",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/iceberg-rough.svg",
+          "alt": "iceberg",
+          "x": 1320,
+          "y": 250,
+          "width": 480,
+          "height": 420,
+          "startSec": 5.21,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "c",
+          "kind": "text",
+          "text": "căn bệnh bên trong",
+          "styleToken": "subhead",
+          "textColor": "red",
+          "align": "left",
+          "x": 1320,
+          "y": 700,
+          "width": 520,
+          "height": 70,
+          "startSec": 6.22,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "bottom",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 1290,
+          "y": 752,
+          "width": 540,
+          "height": 73,
+          "startSec": 7.22,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 198,
+              "y": 30
+            },
+            {
+              "x": 366,
+              "y": 43
+            },
+            {
+              "x": 510,
+              "y": 32
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC04.wav",
-      "audioDurationSec": 6.16
+      "audioDurationSec": 6.8
     },
     {
       "id": "SC05",
@@ -572,7 +716,7 @@
         {
           "id": "roll",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-roll.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-roll-rough.svg",
           "alt": "paper roll",
           "x": 1300,
           "y": 560,
@@ -586,7 +730,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC05.wav",
-      "audioDurationSec": 4.96
+      "audioDurationSec": 5.12
     },
     {
       "id": "SC06",
@@ -603,7 +747,7 @@
         {
           "id": "mill",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-mill.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-mill-rough.svg",
           "alt": "Minh họa xưởng bột giấy thế kỷ 19",
           "x": 820,
           "y": 160,
@@ -682,7 +826,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC06.wav",
-      "audioDurationSec": 6.96
+      "audioDurationSec": 6.48
     },
     {
       "id": "SC07",
@@ -740,7 +884,7 @@
         {
           "id": "mill",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-mill.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-mill-rough.svg",
           "alt": "paper mill",
           "x": 620,
           "y": 250,
@@ -815,7 +959,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC07.wav",
-      "audioDurationSec": 6.72
+      "audioDurationSec": 6.48
     },
     {
       "id": "SC08",
@@ -864,7 +1008,7 @@
         {
           "id": "roll",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-roll.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-roll-rough.svg",
           "alt": "paper roll",
           "x": 120,
           "y": 420,
@@ -879,7 +1023,7 @@
         {
           "id": "tire",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/tire.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/tire-rough.svg",
           "alt": "tire",
           "x": 560,
           "y": 400,
@@ -894,7 +1038,7 @@
         {
           "id": "boot",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/rubber-boot.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/rubber-boot-rough.svg",
           "alt": "rubber boot",
           "x": 1000,
           "y": 400,
@@ -909,7 +1053,7 @@
         {
           "id": "cable",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cable-reel.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cable-reel-rough.svg",
           "alt": "cable reel",
           "x": 1440,
           "y": 400,
@@ -956,7 +1100,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC08.wav",
-      "audioDurationSec": 8.48
+      "audioDurationSec": 9.04
     },
     {
       "id": "SC09",
@@ -973,7 +1117,7 @@
         {
           "id": "boot",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/rubber-boot.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/rubber-boot-rough.svg",
           "alt": "rubber boot",
           "x": 140,
           "y": 330,
@@ -1017,7 +1161,7 @@
         {
           "id": "tower",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower-rough.svg",
           "alt": "cell tower",
           "x": 1240,
           "y": 150,
@@ -1048,7 +1192,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC09.wav",
-      "audioDurationSec": 6.48
+      "audioDurationSec": 6.32
     },
     {
       "id": "SC10",
@@ -1065,7 +1209,7 @@
         {
           "id": "gears",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/factory-gears.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/factory-gears-rough.svg",
           "alt": "factory gears",
           "x": 120,
           "y": 380,
@@ -1096,7 +1240,7 @@
         {
           "id": "brick",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/brick-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/brick-phone-rough.svg",
           "alt": "brick phone",
           "x": 860,
           "y": 230,
@@ -1112,7 +1256,7 @@
         {
           "id": "tower",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower-rough.svg",
           "alt": "cell tower",
           "x": 1300,
           "y": 180,
@@ -1158,7 +1302,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC10.wav",
-      "audioDurationSec": 8.88
+      "audioDurationSec": 8.96
     },
     {
       "id": "SC11",
@@ -1175,7 +1319,7 @@
         {
           "id": "crown",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown-rough.svg",
           "alt": "crown",
           "x": 1080,
           "y": 160,
@@ -1287,7 +1431,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC11.wav",
-      "audioDurationSec": 7.2
+      "audioDurationSec": 7.28
     },
     {
       "id": "SC12",
@@ -1304,7 +1448,7 @@
         {
           "id": "phone",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone-rough.svg",
           "alt": "candybar phone",
           "x": 260,
           "y": 160,
@@ -1417,7 +1561,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC12.wav",
-      "audioDurationSec": 6.32
+      "audioDurationSec": 5.92
     },
     {
       "id": "SC13",
@@ -1432,7 +1576,7 @@
         {
           "id": "phone",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone-rough.svg",
           "alt": "candybar phone",
           "x": 760,
           "y": 120,
@@ -1581,7 +1725,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC13.wav",
-      "audioDurationSec": 7.68
+      "audioDurationSec": 7.04
     },
     {
       "id": "SC14",
@@ -1598,7 +1742,7 @@
         {
           "id": "money",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/money-stack.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/money-stack-rough.svg",
           "alt": "money stack",
           "x": 1080,
           "y": 240,
@@ -1710,7 +1854,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC14.wav",
-      "audioDurationSec": 5.92
+      "audioDurationSec": 6.24
     },
     {
       "id": "SC15",
@@ -1822,7 +1966,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC15.wav",
-      "audioDurationSec": 7.68
+      "audioDurationSec": 7.76
     },
     {
       "id": "SC16",
@@ -1839,7 +1983,7 @@
         {
           "id": "sym",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/symbian-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/symbian-phone-rough.svg",
           "alt": "symbian phone",
           "x": 1150,
           "y": 130,
@@ -2045,7 +2189,7 @@
         {
           "id": "crown",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown-rough.svg",
           "alt": "crown",
           "x": 1250,
           "y": 60,
@@ -2059,7 +2203,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC17.wav",
-      "audioDurationSec": 6.8
+      "audioDurationSec": 6.4
     },
     {
       "id": "SC18",
@@ -2076,9 +2220,9 @@
         {
           "id": "touch",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
           "alt": "touch phone",
-          "x": 1100,
+          "x": 1360,
           "y": 120,
           "width": 460,
           "height": 820,
@@ -2114,7 +2258,7 @@
           "align": "left",
           "x": 140,
           "y": 330,
-          "width": 900,
+          "width": 1160,
           "height": 160,
           "startSec": 2.19,
           "durationSec": 0.5,
@@ -2140,7 +2284,7 @@
         {
           "id": "a",
           "kind": "path",
-          "x": 870,
+          "x": 1130,
           "y": 490,
           "width": 280,
           "height": 140,
@@ -2168,7 +2312,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC18.wav",
-      "audioDurationSec": 6.08
+      "audioDurationSec": 6.32
     },
     {
       "id": "SC19",
@@ -2185,7 +2329,7 @@
         {
           "id": "touch",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
           "alt": "touch phone",
           "x": 160,
           "y": 150,
@@ -2296,7 +2440,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC19.wav",
-      "audioDurationSec": 5.12
+      "audioDurationSec": 5.36
     },
     {
       "id": "SC20",
@@ -2313,7 +2457,7 @@
         {
           "id": "crown",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown-rough.svg",
           "alt": "crown",
           "x": 1180,
           "y": 120,
@@ -2328,7 +2472,7 @@
         {
           "id": "phone",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone-rough.svg",
           "alt": "candybar phone",
           "x": 1310,
           "y": 470,
@@ -2392,7 +2536,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC20.wav",
-      "audioDurationSec": 8
+      "audioDurationSec": 7.76
     },
     {
       "id": "SC21",
@@ -2409,7 +2553,7 @@
         {
           "id": "phone",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone-rough.svg",
           "alt": "candybar phone",
           "x": 160,
           "y": 230,
@@ -2469,7 +2613,7 @@
         {
           "id": "touch",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
           "alt": "touch phone",
           "x": 1060,
           "y": 180,
@@ -2550,7 +2694,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC21.wav",
-      "audioDurationSec": 6.64
+      "audioDurationSec": 6.72
     },
     {
       "id": "SC22",
@@ -2583,7 +2727,7 @@
         {
           "id": "p1",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
           "alt": "touch phone",
           "x": 250,
           "y": 330,
@@ -2599,7 +2743,7 @@
         {
           "id": "p2",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
           "alt": "touch phone",
           "x": 650,
           "y": 300,
@@ -2615,7 +2759,7 @@
         {
           "id": "p3",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
           "alt": "touch phone",
           "x": 1050,
           "y": 330,
@@ -2679,7 +2823,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC22.wav",
-      "audioDurationSec": 6.96
+      "audioDurationSec": 6.8
     },
     {
       "id": "SC23",
@@ -2782,7 +2926,7 @@
         {
           "id": "touch",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
           "alt": "touch phone",
           "x": 1450,
           "y": 100,
@@ -2907,7 +3051,7 @@
         {
           "id": "berg",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/iceberg.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/iceberg-rough.svg",
           "alt": "iceberg",
           "x": 1380,
           "y": 520,
@@ -2921,7 +3065,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC24.wav",
-      "audioDurationSec": 5.28
+      "audioDurationSec": 5.52
     },
     {
       "id": "SC25",
@@ -2938,7 +3082,7 @@
         {
           "id": "sym",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/symbian-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/symbian-phone-rough.svg",
           "alt": "symbian phone",
           "x": 200,
           "y": 140,
@@ -3032,7 +3176,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC25.wav",
-      "audioDurationSec": 6.08
+      "audioDurationSec": 6
     },
     {
       "id": "SC26",
@@ -3049,7 +3193,7 @@
         {
           "id": "sym",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/symbian-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/symbian-phone-rough.svg",
           "alt": "symbian phone",
           "x": 200,
           "y": 200,
@@ -3080,7 +3224,7 @@
         {
           "id": "t1",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
           "alt": "touch phone",
           "x": 1250,
           "y": 180,
@@ -3185,7 +3329,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC26.wav",
-      "audioDurationSec": 7.36
+      "audioDurationSec": 7.2
     },
     {
       "id": "SC27",
@@ -3202,7 +3346,7 @@
         {
           "id": "g",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/factory-gears.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/factory-gears-rough.svg",
           "alt": "factory gears",
           "x": 650,
           "y": 220,
@@ -3322,7 +3466,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC27.wav",
-      "audioDurationSec": 6
+      "audioDurationSec": 5.84
     },
     {
       "id": "SC28",
@@ -3339,12 +3483,12 @@
         {
           "id": "e",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/executive.svg",
-          "alt": "executive",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/leader-calm.svg",
+          "alt": "lãnh đạo",
           "x": 1000,
-          "y": 200,
+          "y": 400,
           "width": 380,
-          "height": 580,
+          "height": 380,
           "startSec": 0.48,
           "durationSec": 0.6,
           "action": "slide-in",
@@ -3355,12 +3499,12 @@
         {
           "id": "m",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager.svg",
-          "alt": "manager",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager-calm.svg",
+          "alt": "quản lý",
           "x": 1380,
-          "y": 230,
+          "y": 430,
           "width": 380,
-          "height": 580,
+          "height": 380,
           "startSec": 1.43,
           "durationSec": 0.6,
           "action": "slide-in",
@@ -3419,7 +3563,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC28.wav",
-      "audioDurationSec": 7.44
+      "audioDurationSec": 7.28
     },
     {
       "id": "SC29",
@@ -3436,12 +3580,12 @@
         {
           "id": "e",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/executive.svg",
-          "alt": "executive",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/leader-concerned.svg",
+          "alt": "lãnh đạo lo lắng",
           "x": 220,
-          "y": 180,
+          "y": 420,
           "width": 460,
-          "height": 700,
+          "height": 460,
           "startSec": 0.23,
           "durationSec": 0.5,
           "action": "pop-in",
@@ -3556,7 +3700,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC29.wav",
-      "audioDurationSec": 5.36
+      "audioDurationSec": 5.6
     },
     {
       "id": "SC30",
@@ -3573,12 +3717,12 @@
         {
           "id": "m",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager.svg",
-          "alt": "manager",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager-fear.svg",
+          "alt": "quản lý sợ hãi",
           "x": 1240,
-          "y": 180,
+          "y": 420,
           "width": 460,
-          "height": 700,
+          "height": 460,
           "startSec": 0.19,
           "durationSec": 0.5,
           "action": "pop-in",
@@ -3666,7 +3810,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC30.wav",
-      "audioDurationSec": 4.72
+      "audioDurationSec": 4.4
     },
     {
       "id": "SC31",
@@ -3683,12 +3827,12 @@
         {
           "id": "m",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager.svg",
-          "alt": "manager",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager-fear.svg",
+          "alt": "quản lý sợ hãi",
           "x": 160,
-          "y": 470,
+          "y": 630,
           "width": 300,
-          "height": 460,
+          "height": 300,
           "startSec": 0.17,
           "durationSec": 0.5,
           "action": "pop-in",
@@ -3698,12 +3842,12 @@
         {
           "id": "e",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/executive.svg",
-          "alt": "executive",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/leader-smile.svg",
+          "alt": "lãnh đạo lạc quan",
           "x": 1440,
-          "y": 80,
+          "y": 240,
           "width": 300,
-          "height": 460,
+          "height": 300,
           "startSec": 0.84,
           "durationSec": 0.5,
           "action": "pop-in",
@@ -3811,7 +3955,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC31.wav",
-      "audioDurationSec": 5.44
+      "audioDurationSec": 5.6
     },
     {
       "id": "SC32",
@@ -3828,7 +3972,7 @@
         {
           "id": "g",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/glasses.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/glasses-rough.svg",
           "alt": "glasses",
           "x": 1060,
           "y": 200,
@@ -3891,7 +4035,7 @@
         {
           "id": "h",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/hourglass.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/hourglass-rough.svg",
           "alt": "hourglass",
           "x": 700,
           "y": 560,
@@ -3905,7 +4049,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC32.wav",
-      "audioDurationSec": 6.56
+      "audioDurationSec": 6.48
     },
     {
       "id": "SC33",
@@ -3922,12 +4066,12 @@
         {
           "id": "m",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager.svg",
-          "alt": "manager",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager-fear.svg",
+          "alt": "quản lý sợ hãi",
           "x": 1260,
-          "y": 200,
+          "y": 440,
           "width": 440,
-          "height": 680,
+          "height": 440,
           "startSec": 0.25,
           "durationSec": 0.5,
           "action": "pop-in",
@@ -4001,7 +4145,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC33.wav",
-      "audioDurationSec": 6.56
+      "audioDurationSec": 6.48
     },
     {
       "id": "SC34",
@@ -4018,8 +4162,8 @@
         {
           "id": "e",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/executive.svg",
-          "alt": "Minh họa một lãnh đạo, không phải chân dung thật",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/ceo-chair-rough.svg",
+          "alt": "ghế CEO",
           "x": 1180,
           "y": 170,
           "width": 480,
@@ -4114,7 +4258,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC34.wav",
-      "audioDurationSec": 7.12
+      "audioDurationSec": 6.96
     },
     {
       "id": "SC35",
@@ -4131,7 +4275,7 @@
         {
           "id": "rig",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/oil-platform.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/oil-platform-rough.svg",
           "alt": "oil platform",
           "x": 900,
           "y": 120,
@@ -4193,7 +4337,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC35.wav",
-      "audioDurationSec": 6.88
+      "audioDurationSec": 7.12
     },
     {
       "id": "SC36",
@@ -4210,7 +4354,7 @@
         {
           "id": "rig",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/oil-platform.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/oil-platform-rough.svg",
           "alt": "oil platform",
           "x": 960,
           "y": 140,
@@ -4285,7 +4429,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC36.wav",
-      "audioDurationSec": 4.08
+      "audioDurationSec": 4.64
     },
     {
       "id": "SC37",
@@ -4302,7 +4446,7 @@
         {
           "id": "hs",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/handshake.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/handshake-rough.svg",
           "alt": "handshake",
           "x": 520,
           "y": 300,
@@ -4371,9 +4515,9 @@
           "styleToken": "display",
           "textColor": "blue",
           "align": "left",
-          "x": 760,
+          "x": 560,
           "y": 100,
-          "width": 1100,
+          "width": 1300,
           "height": 160,
           "startSec": 3.83,
           "durationSec": 0.5,
@@ -4400,7 +4544,7 @@
         {
           "id": "sym",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/symbian-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/symbian-phone-rough.svg",
           "alt": "symbian phone",
           "x": 200,
           "y": 180,
@@ -4513,7 +4657,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC38.wav",
-      "audioDurationSec": 6.16
+      "audioDurationSec": 6.24
     },
     {
       "id": "SC39",
@@ -4530,7 +4674,7 @@
         {
           "id": "t1",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
           "alt": "touch phone",
           "x": 160,
           "y": 260,
@@ -4545,7 +4689,7 @@
         {
           "id": "t2",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
           "alt": "touch phone",
           "x": 1440,
           "y": 260,
@@ -4592,7 +4736,7 @@
         {
           "id": "wp",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
           "alt": "touch phone",
           "x": 830,
           "y": 400,
@@ -4623,7 +4767,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC39.wav",
-      "audioDurationSec": 4.8
+      "audioDurationSec": 5.12
     },
     {
       "id": "SC40",
@@ -4689,7 +4833,7 @@
         {
           "id": "crown",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown-rough.svg",
           "alt": "crown",
           "x": 170,
           "y": 230,
@@ -4751,7 +4895,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC40.wav",
-      "audioDurationSec": 6.72
+      "audioDurationSec": 6.56
     },
     {
       "id": "SC41",
@@ -4881,7 +5025,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC41.wav",
-      "audioDurationSec": 8.64
+      "audioDurationSec": 8.72
     },
     {
       "id": "SC42",
@@ -4991,7 +5135,7 @@
         {
           "id": "broken",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/broken-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/broken-phone-rough.svg",
           "alt": "broken phone",
           "x": 1600,
           "y": 620,
@@ -5005,7 +5149,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC42.wav",
-      "audioDurationSec": 6.56
+      "audioDurationSec": 6.16
     },
     {
       "id": "SC43",
@@ -5022,7 +5166,7 @@
         {
           "id": "tag",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/price-tag.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/price-tag-rough.svg",
           "alt": "price tag",
           "x": 1000,
           "y": 200,
@@ -5042,9 +5186,9 @@
           "styleToken": "headline",
           "textColor": "navy",
           "align": "center",
-          "x": 1170,
+          "x": 1120,
           "y": 440,
-          "width": 450,
+          "width": 420,
           "height": 90,
           "startSec": 1.74,
           "durationSec": 0.5,
@@ -5136,7 +5280,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC43.wav",
-      "audioDurationSec": 8.4
+      "audioDurationSec": 9.12
     },
     {
       "id": "SC44",
@@ -5248,7 +5392,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC44.wav",
-      "audioDurationSec": 8.32
+      "audioDurationSec": 7.92
     },
     {
       "id": "SC45",
@@ -5265,7 +5409,7 @@
         {
           "id": "tower",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower-rough.svg",
           "alt": "cell tower",
           "x": 1240,
           "y": 120,
@@ -5345,7 +5489,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC45.wav",
-      "audioDurationSec": 6
+      "audioDurationSec": 6.4
     },
     {
       "id": "SC46",
@@ -5407,7 +5551,7 @@
         {
           "id": "tower",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower-rough.svg",
           "alt": "cell tower",
           "x": 230,
           "y": 600,
@@ -5439,7 +5583,7 @@
         {
           "id": "phone",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone-rough.svg",
           "alt": "candybar phone",
           "x": 1450,
           "y": 600,
@@ -5470,7 +5614,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC46.wav",
-      "audioDurationSec": 7.84
+      "audioDurationSec": 7.44
     },
     {
       "id": "SC47",
@@ -5487,7 +5631,7 @@
         {
           "id": "tower",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/cell-tower-rough.svg",
           "alt": "cell tower",
           "x": 700,
           "y": 100,
@@ -5564,7 +5708,7 @@
         {
           "id": "phone",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone-rough.svg",
           "alt": "candybar phone",
           "x": 1420,
           "y": 220,
@@ -5578,7 +5722,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC47.wav",
-      "audioDurationSec": 6.56
+      "audioDurationSec": 6.4
     },
     {
       "id": "SC48",
@@ -5642,7 +5786,7 @@
         {
           "id": "berg",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/iceberg.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/iceberg-rough.svg",
           "alt": "iceberg",
           "x": 1440,
           "y": 640,
@@ -5656,7 +5800,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC48.wav",
-      "audioDurationSec": 2.4
+      "audioDurationSec": 2.24
     },
     {
       "id": "SC49",
@@ -5722,7 +5866,7 @@
         {
           "id": "crown",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/crown-rough.svg",
           "alt": "crown",
           "x": 1240,
           "y": 300,
@@ -5766,7 +5910,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC49.wav",
-      "audioDurationSec": 5.12
+      "audioDurationSec": 4.96
     },
     {
       "id": "SC50",
@@ -5831,7 +5975,7 @@
         {
           "id": "touch",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
           "alt": "touch phone",
           "x": 1370,
           "y": 260,
@@ -5860,7 +6004,7 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC50.wav",
-      "audioDurationSec": 4.96
+      "audioDurationSec": 4.8
     },
     {
       "id": "SC51",
@@ -5909,7 +6053,7 @@
         {
           "id": "g",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/glasses.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/glasses-rough.svg",
           "alt": "glasses",
           "x": 1150,
           "y": 560,
@@ -5956,31 +6100,151 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC51.wav",
-      "audioDurationSec": 5.76
+      "audioDurationSec": 5.6
     },
     {
       "id": "SC52",
       "template": "outro",
-      "visualRecipe": "process-build",
+      "visualRecipe": "whiteboard-draw",
       "durationSec": 7.01,
-      "narration": "Nokia từng lột xác từ giấy sang cao su, từ cao su sang điện thoại. Lần này, họ chỉ chậm vài năm.",
-      "sourceIds": [
-        "N02",
-        "N01"
-      ],
+      "narration": "Vậy iPhone có giết Nokia không? iPhone chỉ là mồi lửa. Thứ khiến Nokia gục ngã là sự im lặng bên trong.",
+      "sourceIds": [],
       "chapter": "BÀI HỌC",
       "cameraPreset": "static",
       "layers": [
         {
+          "id": "nokia",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone-rough.svg",
+          "alt": "candybar phone",
+          "x": 330,
+          "y": 200,
+          "width": 360,
+          "height": 650,
+          "startSec": 0,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "touch",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/touch-phone-rough.svg",
+          "alt": "touch phone",
+          "x": 1230,
+          "y": 200,
+          "width": 360,
+          "height": 650,
+          "startSec": 0,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "q",
+          "kind": "text",
+          "text": "“iPhone giết Nokia?”",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "center",
+          "x": 560,
+          "y": 80,
+          "width": 820,
+          "height": 90,
+          "startSec": 0.28,
+          "durationSec": 0.8,
+          "action": "wipe-reveal",
+          "zIndex": 5
+        },
+        {
+          "id": "strike",
+          "kind": "shape",
+          "shape": "line",
+          "x": 600,
+          "y": 120,
+          "width": 740,
+          "height": 12,
+          "startSec": 2.1,
+          "durationSec": 0.8,
+          "strokeColor": "red",
+          "strokeWidth": 10,
+          "action": "draw-on",
+          "showHand": false,
+          "zIndex": 3
+        },
+        {
+          "id": "spark",
+          "kind": "text",
+          "text": "chỉ là mồi lửa",
+          "styleToken": "handwritten",
+          "textColor": "blue",
+          "align": "left",
+          "x": 1230,
+          "y": 870,
+          "width": 520,
+          "height": 80,
+          "startSec": 2.66,
+          "durationSec": 1.13,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "o",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 270,
+          "y": 150,
+          "width": 480,
+          "height": 750,
+          "startSec": 4.35,
+          "durationSec": 0.8,
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "action": "draw-on",
+          "zIndex": 3
+        },
+        {
+          "id": "a",
+          "kind": "text",
+          "text": "sự im lặng bên trong",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "left",
+          "x": 240,
+          "y": 940,
+          "width": 900,
+          "height": 90,
+          "startSec": 5.05,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC52.wav",
+      "audioDurationSec": 5.6
+    },
+    {
+      "id": "SC53",
+      "template": "outro",
+      "visualRecipe": "process-build",
+      "durationSec": 10.9,
+      "narration": "Nokia từng lột xác từ giấy sang cao su, từ cao su sang điện thoại. Lần này, họ chỉ chậm vài năm. Và trong công nghệ, vài năm là đủ để một đế chế sụp đổ.",
+      "sourceIds": [],
+      "chapter": "BÀI HỌC",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
           "id": "roll",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-roll.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/paper-roll-rough.svg",
           "alt": "paper roll",
           "x": 120,
-          "y": 300,
+          "y": 260,
           "width": 400,
           "height": 300,
-          "startSec": 0.14,
+          "startSec": 0.22,
           "durationSec": 0.5,
           "action": "pop-in",
           "fit": "contain",
@@ -5990,10 +6254,10 @@
           "id": "a1",
           "kind": "path",
           "x": 510,
-          "y": 400,
+          "y": 360,
           "width": 220,
           "height": 80,
-          "startSec": 1.05,
+          "startSec": 1.09,
           "durationSec": 0.5,
           "points": [
             {
@@ -6018,13 +6282,13 @@
         {
           "id": "boot",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/rubber-boot.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/rubber-boot-rough.svg",
           "alt": "rubber boot",
           "x": 720,
-          "y": 300,
+          "y": 260,
           "width": 400,
           "height": 300,
-          "startSec": 1.4,
+          "startSec": 1.53,
           "durationSec": 0.5,
           "action": "pop-in",
           "fit": "contain",
@@ -6034,10 +6298,10 @@
           "id": "a2",
           "kind": "path",
           "x": 1110,
-          "y": 400,
+          "y": 360,
           "width": 220,
           "height": 80,
-          "startSec": 2.45,
+          "startSec": 2.62,
           "durationSec": 0.5,
           "points": [
             {
@@ -6062,13 +6326,13 @@
         {
           "id": "phone",
           "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone.svg",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/candybar-phone-rough.svg",
           "alt": "candybar phone",
           "x": 1380,
-          "y": 180,
+          "y": 140,
           "width": 300,
           "height": 540,
-          "startSec": 2.8,
+          "startSec": 3.27,
           "durationSec": 0.5,
           "action": "pop-in",
           "fit": "contain",
@@ -6078,87 +6342,42 @@
           "id": "k",
           "kind": "text",
           "text": "lần này: chậm vài năm",
-          "styleToken": "headline",
-          "textColor": "red",
+          "styleToken": "handwritten",
+          "textColor": "secondary",
           "align": "center",
           "x": 420,
-          "y": 800,
+          "y": 700,
           "width": 1100,
-          "height": 90,
-          "startSec": 4.56,
-          "durationSec": 0.5,
-          "action": "wipe-reveal",
+          "height": 80,
+          "startSec": 4.91,
+          "durationSec": 1.44,
+          "action": "handwrite",
           "zIndex": 5
-        }
-      ],
-      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC52.wav",
-      "audioDurationSec": 5.44
-    },
-    {
-      "id": "SC53",
-      "template": "outro",
-      "visualRecipe": "whiteboard-draw",
-      "durationSec": 5.34,
-      "narration": "Và trong thế giới công nghệ, vài năm là đủ để một đế chế sụp đổ.",
-      "sourceIds": [],
-      "chapter": "BÀI HỌC",
-      "cameraPreset": "slow-zoom-in",
-      "layers": [
-        {
-          "id": "berg",
-          "kind": "image",
-          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/iceberg.svg",
-          "alt": "iceberg",
-          "x": 1100,
-          "y": 160,
-          "width": 720,
-          "height": 630,
-          "startSec": 0.11,
-          "durationSec": 0.8,
-          "action": "fade-in",
-          "fit": "contain",
-          "zIndex": 2
         },
         {
           "id": "t",
           "kind": "text",
-          "text": "Vài năm là đủ",
-          "styleToken": "display",
-          "textColor": "ink",
-          "align": "left",
-          "x": 140,
-          "y": 280,
-          "width": 1000,
-          "height": 160,
-          "startSec": 0.64,
-          "durationSec": 0.5,
-          "action": "wipe-reveal",
-          "zIndex": 5
-        },
-        {
-          "id": "t2",
-          "kind": "text",
-          "text": "để một đế chế sụp đổ",
+          "text": "Vài năm là đủ để sụp đổ",
           "styleToken": "headline",
           "textColor": "red",
-          "align": "left",
-          "x": 150,
-          "y": 470,
-          "width": 1000,
+          "align": "center",
+          "x": 360,
+          "y": 830,
+          "width": 1200,
           "height": 90,
-          "startSec": 2.14,
+          "startSec": 8.18,
           "durationSec": 0.5,
-          "action": "wipe-reveal",
+          "action": "pop-in",
           "zIndex": 5
         },
         {
           "id": "u",
           "kind": "path",
-          "x": 125,
-          "y": 552,
-          "width": 920,
+          "x": 570,
+          "y": 902,
+          "width": 780,
           "height": 73,
-          "startSec": 3.31,
+          "startSec": 9.27,
           "durationSec": 0.7,
           "points": [
             {
@@ -6166,15 +6385,15 @@
               "y": 38
             },
             {
-              "x": 331,
+              "x": 282,
               "y": 30
             },
             {
-              "x": 632,
+              "x": 534,
               "y": 43
             },
             {
-              "x": 890,
+              "x": 750,
               "y": 32
             }
           ],
@@ -6186,7 +6405,133 @@
         }
       ],
       "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC53.wav",
-      "audioDurationSec": 3.52
+      "audioDurationSec": 8.32
+    },
+    {
+      "id": "SC54",
+      "template": "outro",
+      "visualRecipe": "character-action",
+      "durationSec": 10.62,
+      "narration": "Còn ở nơi bạn làm việc, tin xấu có được nói ra không? Hãy chia sẻ ở phần bình luận, và theo dõi kênh để xem thêm những câu chuyện được kể bằng hình vẽ.",
+      "sourceIds": [],
+      "chapter": "BÀI HỌC",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "mgr",
+          "kind": "image",
+          "src": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/assets/manager-calm.svg",
+          "alt": "người xem",
+          "x": 1320,
+          "y": 330,
+          "width": 480,
+          "height": 480,
+          "startSec": 0.21,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "fit": "contain",
+          "zIndex": 2
+        },
+        {
+          "id": "bubble",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 220,
+          "y": 120,
+          "width": 1000,
+          "height": 380,
+          "startSec": 0.64,
+          "durationSec": 0.8,
+          "strokeColor": "blue",
+          "strokeWidth": 7,
+          "action": "draw-on",
+          "zIndex": 3
+        },
+        {
+          "id": "q",
+          "kind": "text",
+          "text": "Ở nơi bạn làm việc, tin xấu có được nói ra?",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "center",
+          "x": 320,
+          "y": 210,
+          "width": 820,
+          "height": 200,
+          "startSec": 1.27,
+          "durationSec": 2.2,
+          "action": "handwrite",
+          "zIndex": 5
+        },
+        {
+          "id": "c",
+          "kind": "text",
+          "text": "Chia sẻ ở phần bình luận",
+          "styleToken": "subhead",
+          "textColor": "red",
+          "align": "left",
+          "x": 300,
+          "y": 600,
+          "width": 900,
+          "height": 70,
+          "startSec": 4.25,
+          "durationSec": 0.5,
+          "action": "slide-in",
+          "entryFrom": "left",
+          "zIndex": 5
+        },
+        {
+          "id": "f",
+          "kind": "text",
+          "text": "Theo dõi kênh",
+          "styleToken": "headline",
+          "textColor": "navy",
+          "align": "left",
+          "x": 300,
+          "y": 720,
+          "width": 900,
+          "height": 90,
+          "startSec": 6.8,
+          "durationSec": 0.5,
+          "action": "pop-in",
+          "zIndex": 5
+        },
+        {
+          "id": "u",
+          "kind": "path",
+          "x": 275,
+          "y": 792,
+          "width": 580,
+          "height": 73,
+          "startSec": 8.07,
+          "durationSec": 0.7,
+          "points": [
+            {
+              "x": 30,
+              "y": 38
+            },
+            {
+              "x": 212,
+              "y": 30
+            },
+            {
+              "x": 394,
+              "y": 43
+            },
+            {
+              "x": 550,
+              "y": 32
+            }
+          ],
+          "strokeColor": "navy",
+          "strokeWidth": 9,
+          "arrowHead": false,
+          "action": "draw-on",
+          "zIndex": 4
+        }
+      ],
+      "audioPath": "jobs/cai-chet-khong-ai-doan-truoc-cua-de-che-nokia/audio/scenes/SC54.wav",
+      "audioDurationSec": 7.36
     }
   ]
 }

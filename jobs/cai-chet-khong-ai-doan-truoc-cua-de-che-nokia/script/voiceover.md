@@ -3,13 +3,13 @@
 
 ## MỞ ĐẦU
 
-**SC01** Năm 2007, cứ mười chiếc điện thoại bán ra trên thế giới thì gần bốn chiếc mang thương hiệu Nokia. _[N06]_
+**SC01** Năm 2000, Nokia là công ty giá trị nhất châu Âu: hơn 300 tỉ euro. Mười ba năm sau, mảng điện thoại của họ bị bán với giá 5,44 tỉ, chưa bằng hai phần trăm. _[N04, N14]_
 
-**SC02** Chỉ năm năm sau, Nokia mất ngôi vương. Sáu năm sau, mảng điện thoại bị bán lại cho Microsoft với giá 5,44 tỉ euro. _[N12, N14]_
+**SC02** Nhiều người nghĩ câu trả lời rất đơn giản: iPhone đã giết Nokia. _[N08]_
 
-**SC03** Nhiều người nghĩ câu trả lời rất đơn giản: iPhone đã giết Nokia. Nhưng câu chuyện thật phức tạp và đáng sợ hơn nhiều. _[N08]_
+**SC03** Nhưng hai nhà nghiên cứu đã phỏng vấn 76 người trong cuộc, và tìm ra một thủ phạm khác: nỗi sợ khiến tin xấu không lên tới lãnh đạo. _[N09]_
 
-**SC04** Vì Nokia không thiếu tiền, không thiếu kỹ sư, cũng không thiếu công nghệ. Vậy điều gì đã xảy ra bên trong đế chế này?
+**SC04** Trong video này, bạn sẽ thấy Nokia đã thắng ra sao, iPhone đổi luật chơi thế nào, và căn bệnh nào khiến đế chế tự sụp đổ.
 
 
 ## TỪ GIẤY ĐẾN ĐIỆN THOẠI
@@ -126,7 +126,9 @@
 
 **SC51** Thứ ba, và có lẽ quan trọng nhất: một tổ chức mà tin xấu không đến được tai lãnh đạo thì đang mù dần mà không biết. _[N09]_
 
-**SC52** Nokia từng lột xác từ giấy sang cao su, từ cao su sang điện thoại. Lần này, họ chỉ chậm vài năm. _[N02, N01]_
+**SC52** Vậy iPhone có giết Nokia không? iPhone chỉ là mồi lửa. Thứ khiến Nokia gục ngã là sự im lặng bên trong.
 
-**SC53** Và trong thế giới công nghệ, vài năm là đủ để một đế chế sụp đổ.
+**SC53** Nokia từng lột xác từ giấy sang cao su, từ cao su sang điện thoại. Lần này, họ chỉ chậm vài năm. Và trong công nghệ, vài năm là đủ để một đế chế sụp đổ.
+
+**SC54** Còn ở nơi bạn làm việc, tin xấu có được nói ra không? Hãy chia sẻ ở phần bình luận, và theo dõi kênh để xem thêm những câu chuyện được kể bằng hình vẽ.
 
