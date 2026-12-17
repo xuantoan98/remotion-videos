@@ -59,7 +59,9 @@ Claude map file này sang `storyboard/video.json`: `id`, `beat`, `narration` và
 
 **Hoàn thành khi:** chạy được với mock server và báo đúng fallback khi `enabled: false`.
 
-## Phase 4: Nối vào skill
+## Phase 4: Nối vào skill — ✅ xong
+Đã làm: `.claude/skills/explainer-video/references/vai-routing.md` (chạy, đọc mã thoát, kiểm tra sự thật, map beat sheet → storyboard, báo cáo), một mục con ở bước 3 của `SKILL.md`, một dòng ở bước 2 của `CLAUDE.md`. Chỉ thêm dòng, không xoá. Với `enabled: false`, agent không cần đọc reference và quy trình giữ nguyên. Đã kiểm tra: không file bảo vệ nào thay đổi so với master; validate-storyboard trên 3 job cũ cho kết quả như trước.
+
 - Cập nhật `SKILL.md` của `explainer-video` (và chỉ thêm một dòng vào CLAUDE.md):
   - Nếu `llm-routing.enabled` và `healthCheck` ok, gọi `llm-task.mjs`. Claude kiểm tra lại sự thật dựa trên nguồn rồi map beat sheet sang storyboard.
   - Nếu không, giữ quy trình cũ.

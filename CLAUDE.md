@@ -26,6 +26,7 @@ Khi người dùng yêu cầu làm video, hãy thực hiện tất cả các bư
 
 1. Tạo job bằng `node scripts/create-job.mjs "<topic>" --style "<style>"` (thêm `--format facebook-reels` cho Reels).
 2. Nghiên cứu chủ đề và viết lời dẫn (narration) tiếng Việt súc tích kèm ghi chú nguồn. Viết hook và phần kết trước theo `.claude/skills/explainer-video/references/hook-and-ending.md`: 5 giây đầu là cú sốc từ sự thật mạnh nhất, hook ≤ 30 giây có lời hứa; phần kết trả lời câu hỏi ở hook, có câu hỏi cho người xem và lời chào kết kênh, cảnh `outro` cuối dài 5–10 giây. (Với `facebook-reels`, dùng cấu trúc bốn nhịp trong `facebook-reels.md` thay cho quy tắc này.)
+   - Nếu `config/llm-routing.json` có `"enabled": true`, phần viết nội dung (phân tích nguồn, lời dẫn/beat sheet, visual brief) chạy qua `node scripts/llm-task.mjs` theo `.claude/skills/explainer-video/references/vai-routing.md`; Claude kiểm tra sự thật trước khi dùng. Mặc định `enabled: false`: bỏ qua.
 3. Tạo storyboard nhiều layer sử dụng các content template, visual recipe và action đã đăng ký.
 4. Chạy skill Visual Art bên trong: quyết định loại hình ảnh, tạo/tìm nguồn asset, lưu các file thực tế và ghi lại metadata khả dụng. Không được tạm dừng sau khi lập kế hoạch.
 5. Kiểm tra (validate) storyboard và asset. Tự động sửa lỗi khi có thể.

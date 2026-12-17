@@ -26,6 +26,7 @@ Biến chủ đề thành một file MP4 đã render. Không được dừng l�
 1. Phân tích chủ đề, style và định dạng. Dùng giá trị của định dạng trong `config/channel-profile.json → formats` cho tỉ lệ khung hình, thời lượng và phụ đề.
 2. Tạo job bằng `node scripts/create-job.mjs "<topic>" --style "<style>" [--format facebook-reels]`. Dùng slug mà lệnh in ra.
 3. Chỉ nghiên cứu những nhận định cần thiết cho câu chuyện. Ưu tiên nguồn gốc/nguồn có thẩm quyền. Lưu các nguồn quan trọng vào `research/source-ledger.csv`; không viết bài luận nghiên cứu.
+   - Nếu `config/llm-routing.json` có `"enabled": true`: đọc `references/vai-routing.md` và chạy các tác vụ nội dung qua `node scripts/llm-task.mjs` (VAI-1.3 viết nháp, bạn kiểm tra sự thật rồi dùng cho bước 4–7). Khi `enabled` là `false` (mặc định) hoặc lệnh trả mã 2, làm bước 4–7 như bình thường.
 4. Viết hook và phần kết **trước** các chương giữa, theo `references/hook-and-ending.md`: điền mục "Hook & phần kết" trong `01-brief.md` (câu hỏi trọng tâm, lời giải thích phổ biến, sự thật mạnh nhất, câu trả lời ngắn). Hook ≤ 30 giây: cú sốc trong 5 giây đầu từ sự thật mạnh nhất → lật niềm tin → manh mối cụ thể → lời hứa. Phần kết: trả lời đúng câu hỏi ở hook (lặp lại hình ảnh của hook) → ẩn dụ cuối → câu hỏi cho người xem → chào kết kênh; cảnh `outro` cuối dài 5–10 giây.
 5. Viết voiceover các chương giữa bằng tiếng Việt tự nhiên, 3–5 ý chính.
 6. Tạo storyboard JSON bằng các template, visual recipe và action có sẵn. Giữ các cảnh sinh động về mặt hình ảnh, nhưng tránh dùng quá nhiều layer.
