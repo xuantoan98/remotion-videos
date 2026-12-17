@@ -1,0 +1,1878 @@
+{
+  "project": {
+    "title": "Tại sao càng lớn, chúng ta càng ít bạn thân?",
+    "language": "vi-VN",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "brandLabel": "HIỂU MÌNH MỖI NGÀY",
+    "targetDurationSec": 77,
+    "format": "facebook-reels",
+    "captions": true
+  },
+  "scenes": [
+    {
+      "id": "SC01",
+      "template": "hook",
+      "beat": "hook",
+      "visualRecipe": "collage-build",
+      "durationSec": 7,
+      "narration": "Bạn có từng mở danh bạ, lướt một hồi… rồi nhận ra chẳng biết gọi cho ai để đi cà phê không?",
+      "sourceIds": [],
+      "chapter": "MỞ ĐẦU",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "hook-title",
+          "kind": "text",
+          "x": 70,
+          "y": 110,
+          "width": 940,
+          "height": 260,
+          "startSec": 0.2,
+          "durationSec": 1.8,
+          "zIndex": 5,
+          "text": "Càng lớn,\ncàng ít bạn thân?",
+          "styleToken": "display",
+          "textColor": "ink",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "phone-frame",
+          "kind": "shape",
+          "x": 290,
+          "y": 430,
+          "width": 500,
+          "height": 900,
+          "startSec": 0.7,
+          "durationSec": 1.6,
+          "zIndex": 2,
+          "shape": "rectangle",
+          "strokeColor": "ink",
+          "strokeWidth": 12,
+          "action": "draw-on"
+        },
+        {
+          "id": "phone-screen",
+          "kind": "shape",
+          "x": 345,
+          "y": 500,
+          "width": 390,
+          "height": 720,
+          "startSec": 1.5,
+          "durationSec": 1.0,
+          "zIndex": 3,
+          "shape": "rectangle",
+          "strokeColor": "secondary",
+          "strokeWidth": 6,
+          "action": "draw-on"
+        },
+        {
+          "id": "phone-title",
+          "kind": "text",
+          "x": 390,
+          "y": 535,
+          "width": 300,
+          "height": 90,
+          "startSec": 2.4,
+          "durationSec": 0.7,
+          "zIndex": 4,
+          "text": "DANH BẠ",
+          "styleToken": "label",
+          "textColor": "navy",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "phone-contacts",
+          "kind": "text",
+          "x": 390,
+          "y": 650,
+          "width": 300,
+          "height": 340,
+          "startSec": 2.9,
+          "durationSec": 1.4,
+          "zIndex": 4,
+          "text": "An  •  Minh\nHà  •  Tuấn\nLinh  •  Nam\n...",
+          "styleToken": "body",
+          "textColor": "ink",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "finger-pointer",
+          "kind": "path",
+          "x": 715,
+          "y": 930,
+          "width": 220,
+          "height": 210,
+          "startSec": 4.2,
+          "durationSec": 0.8,
+          "zIndex": 6,
+          "points": [
+            {
+              "x": 10,
+              "y": 10
+            },
+            {
+              "x": 65,
+              "y": 70
+            },
+            {
+              "x": 100,
+              "y": 130
+            },
+            {
+              "x": 165,
+              "y": 175
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 11,
+          "action": "draw-on"
+        },
+        {
+          "id": "hook-question",
+          "kind": "text",
+          "x": 80,
+          "y": 1030,
+          "width": 900,
+          "height": 360,
+          "startSec": 5.0,
+          "durationSec": 1.2,
+          "zIndex": 7,
+          "text": "Muốn rủ ai đi cà phê?",
+          "styleToken": "headline",
+          "textColor": "red",
+          "align": "center",
+          "action": "handwrite"
+        }
+      ]
+    },
+    {
+      "id": "SC02",
+      "template": "photo-callout",
+      "beat": "story",
+      "visualRecipe": "character-action",
+      "durationSec": 8,
+      "narration": "Ngày trước, chỉ cần tan học là có thể rủ cả nhóm đi ăn, đi chơi. Chẳng cần hẹn trước.",
+      "sourceIds": [],
+      "chapter": "KÝ ỨC NGÀY TRƯỚC",
+      "cameraPreset": "slow-pan-right",
+      "layers": [
+        {
+          "id": "memory-title",
+          "kind": "text",
+          "x": 70,
+          "y": 115,
+          "width": 940,
+          "height": 210,
+          "startSec": 0.2,
+          "durationSec": 1.4,
+          "zIndex": 6,
+          "text": "Ngày trước: chỉ cần gọi là có mặt",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "friend1-head",
+          "kind": "shape",
+          "x": 150,
+          "y": 460,
+          "width": 150,
+          "height": 150,
+          "startSec": 1.4,
+          "durationSec": 0.7,
+          "zIndex": 3,
+          "shape": "ellipse",
+          "strokeColor": "ink",
+          "strokeWidth": 9,
+          "action": "draw-on"
+        },
+        {
+          "id": "friend1-body",
+          "kind": "path",
+          "x": 145,
+          "y": 610,
+          "width": 170,
+          "height": 300,
+          "startSec": 2.0,
+          "durationSec": 1.1,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 85,
+              "y": 0
+            },
+            {
+              "x": 60,
+              "y": 110
+            },
+            {
+              "x": 15,
+              "y": 280
+            },
+            {
+              "x": 155,
+              "y": 280
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 11,
+          "action": "draw-on"
+        },
+        {
+          "id": "friend2-head",
+          "kind": "shape",
+          "x": 465,
+          "y": 420,
+          "width": 160,
+          "height": 160,
+          "startSec": 1.9,
+          "durationSec": 0.7,
+          "zIndex": 3,
+          "shape": "ellipse",
+          "strokeColor": "ink",
+          "strokeWidth": 9,
+          "action": "draw-on"
+        },
+        {
+          "id": "friend2-body",
+          "kind": "path",
+          "x": 455,
+          "y": 580,
+          "width": 180,
+          "height": 330,
+          "startSec": 2.5,
+          "durationSec": 1.1,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 90,
+              "y": 0
+            },
+            {
+              "x": 70,
+              "y": 120
+            },
+            {
+              "x": 10,
+              "y": 300
+            },
+            {
+              "x": 165,
+              "y": 300
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 11,
+          "action": "draw-on"
+        },
+        {
+          "id": "friend3-head",
+          "kind": "shape",
+          "x": 785,
+          "y": 465,
+          "width": 145,
+          "height": 145,
+          "startSec": 2.4,
+          "durationSec": 0.7,
+          "zIndex": 3,
+          "shape": "ellipse",
+          "strokeColor": "ink",
+          "strokeWidth": 9,
+          "action": "draw-on"
+        },
+        {
+          "id": "friend3-body",
+          "kind": "path",
+          "x": 775,
+          "y": 610,
+          "width": 170,
+          "height": 300,
+          "startSec": 3.0,
+          "durationSec": 1.1,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 85,
+              "y": 0
+            },
+            {
+              "x": 105,
+              "y": 110
+            },
+            {
+              "x": 160,
+              "y": 280
+            },
+            {
+              "x": 10,
+              "y": 280
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 11,
+          "action": "draw-on"
+        },
+        {
+          "id": "shared-ground",
+          "kind": "path",
+          "x": 95,
+          "y": 900,
+          "width": 900,
+          "height": 90,
+          "startSec": 3.8,
+          "durationSec": 0.9,
+          "zIndex": 1,
+          "points": [
+            {
+              "x": 10,
+              "y": 45
+            },
+            {
+              "x": 300,
+              "y": 35
+            },
+            {
+              "x": 600,
+              "y": 50
+            },
+            {
+              "x": 890,
+              "y": 38
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 6,
+          "action": "draw-on"
+        },
+        {
+          "id": "memory-caption",
+          "kind": "text",
+          "x": 85,
+          "y": 1010,
+          "width": 910,
+          "height": 340,
+          "startSec": 5.2,
+          "durationSec": 1.5,
+          "zIndex": 7,
+          "text": "Tan học  →  đi ăn  →  đi chơi",
+          "styleToken": "subhead",
+          "textColor": "navy",
+          "align": "center",
+          "action": "handwrite"
+        }
+      ]
+    },
+    {
+      "id": "SC03",
+      "template": "comparison",
+      "beat": "story",
+      "visualRecipe": "process-build",
+      "durationSec": 9,
+      "narration": "Còn bây giờ, người bận công việc, người có gia đình, người chuyển đi nơi khác. Một cuộc hẹn cũng khó sắp xếp.",
+      "sourceIds": [],
+      "chapter": "NHỊP SỐNG THAY ĐỔI",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "today-title",
+          "kind": "text",
+          "x": 70,
+          "y": 100,
+          "width": 940,
+          "height": 190,
+          "startSec": 0.2,
+          "durationSec": 1.2,
+          "zIndex": 7,
+          "text": "Bây giờ, mỗi người một lịch trình",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "work-card",
+          "kind": "shape",
+          "x": 80,
+          "y": 340,
+          "width": 920,
+          "height": 210,
+          "startSec": 0.8,
+          "durationSec": 1.0,
+          "zIndex": 1,
+          "shape": "rectangle",
+          "strokeColor": "secondary",
+          "strokeWidth": 6,
+          "action": "draw-on"
+        },
+        {
+          "id": "work-icon",
+          "kind": "shape",
+          "x": 135,
+          "y": 390,
+          "width": 110,
+          "height": 110,
+          "startSec": 1.3,
+          "durationSec": 0.6,
+          "zIndex": 2,
+          "shape": "rectangle",
+          "strokeColor": "navy",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "work-label",
+          "kind": "text",
+          "x": 290,
+          "y": 385,
+          "width": 630,
+          "height": 120,
+          "startSec": 1.7,
+          "durationSec": 0.8,
+          "zIndex": 3,
+          "text": "Công việc và deadline",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "family-card",
+          "kind": "shape",
+          "x": 80,
+          "y": 610,
+          "width": 920,
+          "height": 210,
+          "startSec": 2.7,
+          "durationSec": 1.0,
+          "zIndex": 1,
+          "shape": "rectangle",
+          "strokeColor": "secondary",
+          "strokeWidth": 6,
+          "action": "draw-on"
+        },
+        {
+          "id": "family-icon",
+          "kind": "shape",
+          "x": 135,
+          "y": 660,
+          "width": 110,
+          "height": 110,
+          "startSec": 3.2,
+          "durationSec": 0.6,
+          "zIndex": 2,
+          "shape": "ellipse",
+          "strokeColor": "red",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "family-label",
+          "kind": "text",
+          "x": 290,
+          "y": 655,
+          "width": 630,
+          "height": 120,
+          "startSec": 3.6,
+          "durationSec": 0.8,
+          "zIndex": 3,
+          "text": "Gia đình và trách nhiệm",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "distance-card",
+          "kind": "shape",
+          "x": 80,
+          "y": 880,
+          "width": 920,
+          "height": 210,
+          "startSec": 4.6,
+          "durationSec": 1.0,
+          "zIndex": 1,
+          "shape": "rectangle",
+          "strokeColor": "secondary",
+          "strokeWidth": 6,
+          "action": "draw-on"
+        },
+        {
+          "id": "distance-route",
+          "kind": "path",
+          "x": 135,
+          "y": 925,
+          "width": 115,
+          "height": 100,
+          "startSec": 5.1,
+          "durationSec": 0.7,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 5,
+              "y": 75
+            },
+            {
+              "x": 35,
+              "y": 25
+            },
+            {
+              "x": 75,
+              "y": 70
+            },
+            {
+              "x": 110,
+              "y": 15
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 8,
+          "action": "draw-on"
+        },
+        {
+          "id": "distance-label",
+          "kind": "text",
+          "x": 290,
+          "y": 925,
+          "width": 630,
+          "height": 120,
+          "startSec": 5.5,
+          "durationSec": 0.8,
+          "zIndex": 3,
+          "text": "Khoảng cách và nơi ở khác nhau",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "today-takeaway",
+          "kind": "text",
+          "x": 90,
+          "y": 1000,
+          "width": 900,
+          "height": 280,
+          "startSec": 7.0,
+          "durationSec": 1.2,
+          "zIndex": 5,
+          "text": "Một cuộc hẹn giờ cần nhiều sự sắp xếp hơn",
+          "styleToken": "body",
+          "textColor": "red",
+          "align": "center",
+          "action": "handwrite"
+        }
+      ]
+    },
+    {
+      "id": "SC04",
+      "template": "timeline",
+      "beat": "story",
+      "visualRecipe": "handwrite",
+      "durationSec": 7,
+      "narration": "Tin nhắn vẫn còn đó. Lời hứa “hôm nào gặp nhé” vẫn được nói, nhưng những lần gặp nhau lại thưa dần.",
+      "sourceIds": [],
+      "chapter": "NHỮNG CUỘC HẸN BỊ DỜI",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "chat-title",
+          "kind": "text",
+          "x": 70,
+          "y": 110,
+          "width": 940,
+          "height": 180,
+          "startSec": 0.2,
+          "durationSec": 1.1,
+          "zIndex": 7,
+          "text": "Tin nhắn vẫn còn đó…",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "chat-bubble-1",
+          "kind": "shape",
+          "x": 90,
+          "y": 360,
+          "width": 830,
+          "height": 190,
+          "startSec": 0.7,
+          "durationSec": 0.9,
+          "zIndex": 2,
+          "shape": "rectangle",
+          "strokeColor": "navy",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "chat-text-1",
+          "kind": "text",
+          "x": 135,
+          "y": 400,
+          "width": 740,
+          "height": 110,
+          "startSec": 1.5,
+          "durationSec": 0.8,
+          "zIndex": 3,
+          "text": "“Hôm nào gặp nhé!”",
+          "styleToken": "subhead",
+          "textColor": "navy",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "chat-bubble-2",
+          "kind": "shape",
+          "x": 160,
+          "y": 610,
+          "width": 830,
+          "height": 190,
+          "startSec": 2.3,
+          "durationSec": 0.9,
+          "zIndex": 2,
+          "shape": "rectangle",
+          "strokeColor": "secondary",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "chat-text-2",
+          "kind": "text",
+          "x": 205,
+          "y": 650,
+          "width": 740,
+          "height": 110,
+          "startSec": 3.1,
+          "durationSec": 0.8,
+          "zIndex": 3,
+          "text": "“Tuần này mình bận mất rồi.”",
+          "styleToken": "body",
+          "textColor": "ink",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "calendar-time-line",
+          "kind": "path",
+          "x": 130,
+          "y": 900,
+          "width": 820,
+          "height": 90,
+          "startSec": 4.1,
+          "durationSec": 0.8,
+          "zIndex": 4,
+          "points": [
+            {
+              "x": 10,
+              "y": 45
+            },
+            {
+              "x": 250,
+              "y": 45
+            },
+            {
+              "x": 520,
+              "y": 45
+            },
+            {
+              "x": 800,
+              "y": 45
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "action": "draw-on"
+        },
+        {
+          "id": "calendar-weeks",
+          "kind": "text",
+          "x": 120,
+          "y": 820,
+          "width": 850,
+          "height": 250,
+          "startSec": 5.0,
+          "durationSec": 1.1,
+          "zIndex": 5,
+          "text": "Tuần này  →  tuần sau  →  tháng sau",
+          "styleToken": "body",
+          "textColor": "secondary",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "chat-takeaway",
+          "kind": "text",
+          "x": 100,
+          "y": 1010,
+          "width": 880,
+          "height": 180,
+          "startSec": 6.0,
+          "durationSec": 0.8,
+          "zIndex": 6,
+          "text": "Những lần gặp nhau thưa dần",
+          "styleToken": "subhead",
+          "textColor": "red",
+          "align": "center",
+          "action": "handwrite"
+        }
+      ]
+    },
+    {
+      "id": "SC05",
+      "template": "cause-effect",
+      "beat": "explanation",
+      "visualRecipe": "process-build",
+      "durationSec": 10,
+      "narration": "Không hẳn là chúng ta hết quý nhau. Khi trưởng thành, thời gian và năng lượng phải chia cho nhiều vai trò, trách nhiệm hơn.",
+      "sourceIds": [],
+      "chapter": "VÌ SAO ĐIỀU NÀY XẢY RA?",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "cause-title",
+          "kind": "text",
+          "x": 70,
+          "y": 100,
+          "width": 940,
+          "height": 200,
+          "startSec": 0.2,
+          "durationSec": 1.2,
+          "zIndex": 7,
+          "text": "Không hẳn là hết quý nhau",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "person-head",
+          "kind": "shape",
+          "x": 450,
+          "y": 400,
+          "width": 180,
+          "height": 180,
+          "startSec": 1.2,
+          "durationSec": 0.8,
+          "zIndex": 3,
+          "shape": "ellipse",
+          "strokeColor": "ink",
+          "strokeWidth": 10,
+          "action": "draw-on"
+        },
+        {
+          "id": "person-body",
+          "kind": "path",
+          "x": 410,
+          "y": 580,
+          "width": 260,
+          "height": 340,
+          "startSec": 1.9,
+          "durationSec": 1.1,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 130,
+              "y": 0
+            },
+            {
+              "x": 120,
+              "y": 130
+            },
+            {
+              "x": 30,
+              "y": 320
+            },
+            {
+              "x": 230,
+              "y": 320
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 12,
+          "action": "draw-on"
+        },
+        {
+          "id": "work-link",
+          "kind": "path",
+          "x": 460,
+          "y": 500,
+          "width": 280,
+          "height": 120,
+          "startSec": 3.0,
+          "durationSec": 0.6,
+          "zIndex": 4,
+          "points": [
+            {
+              "x": 10,
+              "y": 60
+            },
+            {
+              "x": 140,
+              "y": 10
+            },
+            {
+              "x": 270,
+              "y": 60
+            }
+          ],
+          "strokeColor": "navy",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "work-tag",
+          "kind": "text",
+          "x": 720,
+          "y": 390,
+          "width": 280,
+          "height": 100,
+          "startSec": 3.5,
+          "durationSec": 0.6,
+          "zIndex": 5,
+          "text": "CÔNG VIỆC",
+          "styleToken": "label",
+          "textColor": "navy",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "family-link",
+          "kind": "path",
+          "x": 280,
+          "y": 680,
+          "width": 200,
+          "height": 120,
+          "startSec": 4.0,
+          "durationSec": 0.6,
+          "zIndex": 4,
+          "points": [
+            {
+              "x": 190,
+              "y": 15
+            },
+            {
+              "x": 100,
+              "y": 60
+            },
+            {
+              "x": 10,
+              "y": 100
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "family-tag",
+          "kind": "text",
+          "x": 70,
+          "y": 760,
+          "width": 270,
+          "height": 100,
+          "startSec": 4.5,
+          "durationSec": 0.6,
+          "zIndex": 5,
+          "text": "GIA ĐÌNH",
+          "styleToken": "label",
+          "textColor": "red",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "health-link",
+          "kind": "path",
+          "x": 600,
+          "y": 760,
+          "width": 240,
+          "height": 120,
+          "startSec": 5.3,
+          "durationSec": 0.6,
+          "zIndex": 4,
+          "points": [
+            {
+              "x": 10,
+              "y": 20
+            },
+            {
+              "x": 120,
+              "y": 70
+            },
+            {
+              "x": 230,
+              "y": 100
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "health-tag",
+          "kind": "text",
+          "x": 790,
+          "y": 870,
+          "width": 220,
+          "height": 100,
+          "startSec": 5.8,
+          "durationSec": 0.6,
+          "zIndex": 5,
+          "text": "SỨC KHỎE",
+          "styleToken": "label",
+          "textColor": "blue",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "time-circle",
+          "kind": "shape",
+          "x": 425,
+          "y": 830,
+          "width": 230,
+          "height": 230,
+          "startSec": 6.5,
+          "durationSec": 1.0,
+          "zIndex": 5,
+          "shape": "ellipse",
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "action": "draw-on"
+        },
+        {
+          "id": "time-label",
+          "kind": "text",
+          "x": 405,
+          "y": 885,
+          "width": 270,
+          "height": 120,
+          "startSec": 7.5,
+          "durationSec": 0.8,
+          "zIndex": 6,
+          "text": "24 GIỜ",
+          "styleToken": "number",
+          "textColor": "red",
+          "align": "center",
+          "action": "counter"
+        },
+        {
+          "id": "cause-takeaway",
+          "kind": "text",
+          "x": 90,
+          "y": 1010,
+          "width": 900,
+          "height": 200,
+          "startSec": 8.6,
+          "durationSec": 1.0,
+          "zIndex": 7,
+          "text": "Thời gian và năng lượng đều có giới hạn",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "center",
+          "action": "handwrite"
+        }
+      ]
+    },
+    {
+      "id": "SC06",
+      "template": "stat",
+      "beat": "explanation",
+      "visualRecipe": "whiteboard-draw",
+      "durationSec": 11,
+      "narration": "Nghiên cứu về các mối quan hệ xã hội ghi nhận mạng lưới bạn bè thường có xu hướng thu hẹp trong quá trình trưởng thành. Những mối quan hệ thân thiết cần thời gian và sự quan tâm để duy trì.",
+      "sourceIds": [
+        "wrzus-2013-meta-analysis",
+        "huxhold-fiori-windsor-2022"
+      ],
+      "chapter": "ĐIỀU NGHIÊN CỨU GHI NHẬN",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "network-title",
+          "kind": "text",
+          "x": 70,
+          "y": 100,
+          "width": 940,
+          "height": 190,
+          "startSec": 0.2,
+          "durationSec": 1.2,
+          "zIndex": 7,
+          "text": "Mạng lưới bạn bè thay đổi theo thời gian",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "network-line-1",
+          "kind": "path",
+          "x": 120,
+          "y": 390,
+          "width": 760,
+          "height": 520,
+          "startSec": 1.1,
+          "durationSec": 1.0,
+          "zIndex": 1,
+          "points": [
+            {
+              "x": 30,
+              "y": 80
+            },
+            {
+              "x": 230,
+              "y": 20
+            },
+            {
+              "x": 420,
+              "y": 180
+            },
+            {
+              "x": 700,
+              "y": 90
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 6,
+          "action": "draw-on"
+        },
+        {
+          "id": "network-line-2",
+          "kind": "path",
+          "x": 120,
+          "y": 390,
+          "width": 760,
+          "height": 520,
+          "startSec": 1.7,
+          "durationSec": 0.9,
+          "zIndex": 1,
+          "points": [
+            {
+              "x": 30,
+              "y": 80
+            },
+            {
+              "x": 160,
+              "y": 300
+            },
+            {
+              "x": 420,
+              "y": 180
+            },
+            {
+              "x": 590,
+              "y": 430
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 6,
+          "action": "draw-on"
+        },
+        {
+          "id": "network-line-3",
+          "kind": "path",
+          "x": 120,
+          "y": 390,
+          "width": 760,
+          "height": 520,
+          "startSec": 2.2,
+          "durationSec": 0.9,
+          "zIndex": 1,
+          "points": [
+            {
+              "x": 230,
+              "y": 20
+            },
+            {
+              "x": 360,
+              "y": 390
+            },
+            {
+              "x": 590,
+              "y": 430
+            },
+            {
+              "x": 700,
+              "y": 90
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 6,
+          "action": "draw-on"
+        },
+        {
+          "id": "node-a",
+          "kind": "shape",
+          "x": 135,
+          "y": 450,
+          "width": 90,
+          "height": 90,
+          "startSec": 2.8,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "shape": "ellipse",
+          "strokeColor": "secondary",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "node-b",
+          "kind": "shape",
+          "x": 335,
+          "y": 390,
+          "width": 90,
+          "height": 90,
+          "startSec": 3.1,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "shape": "ellipse",
+          "strokeColor": "secondary",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "node-c",
+          "kind": "shape",
+          "x": 525,
+          "y": 565,
+          "width": 110,
+          "height": 110,
+          "startSec": 3.4,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "shape": "ellipse",
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "action": "draw-on"
+        },
+        {
+          "id": "node-d",
+          "kind": "shape",
+          "x": 820,
+          "y": 475,
+          "width": 90,
+          "height": 90,
+          "startSec": 3.7,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "shape": "ellipse",
+          "strokeColor": "secondary",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "node-e",
+          "kind": "shape",
+          "x": 720,
+          "y": 820,
+          "width": 90,
+          "height": 90,
+          "startSec": 4.0,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "shape": "ellipse",
+          "strokeColor": "secondary",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "fading-link",
+          "kind": "path",
+          "x": 120,
+          "y": 890,
+          "width": 760,
+          "height": 120,
+          "startSec": 4.8,
+          "durationSec": 0.9,
+          "zIndex": 4,
+          "points": [
+            {
+              "x": 20,
+              "y": 40
+            },
+            {
+              "x": 220,
+              "y": 70
+            },
+            {
+              "x": 440,
+              "y": 30
+            },
+            {
+              "x": 730,
+              "y": 70
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 4,
+          "action": "draw-on"
+        },
+        {
+          "id": "research-insight",
+          "kind": "text",
+          "x": 90,
+          "y": 760,
+          "width": 900,
+          "height": 220,
+          "startSec": 6.0,
+          "durationSec": 1.6,
+          "zIndex": 6,
+          "text": "Mạng lưới có thể thu hẹp\ntrong quá trình trưởng thành",
+          "styleToken": "subhead",
+          "textColor": "navy",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "relationship-note",
+          "kind": "text",
+          "x": 90,
+          "y": 1000,
+          "width": 900,
+          "height": 200,
+          "startSec": 8.2,
+          "durationSec": 1.5,
+          "zIndex": 7,
+          "text": "Quan hệ thân thiết cần thời gian và sự quan tâm",
+          "styleToken": "body",
+          "textColor": "ink",
+          "align": "center",
+          "action": "handwrite"
+        }
+      ]
+    },
+    {
+      "id": "SC07",
+      "template": "comparison",
+      "beat": "takeaway",
+      "visualRecipe": "collage-build",
+      "durationSec": 8,
+      "narration": "Vì thế, có thể điều thay đổi không phải là khả năng làm bạn của bạn, mà là cách bạn lựa chọn dành thời gian cho ai.",
+      "sourceIds": [],
+      "chapter": "ĐỔI GÓC NHÌN",
+      "cameraPreset": "slow-pan-left",
+      "layers": [
+        {
+          "id": "perspective-title",
+          "kind": "text",
+          "x": 70,
+          "y": 110,
+          "width": 940,
+          "height": 200,
+          "startSec": 0.2,
+          "durationSec": 1.2,
+          "zIndex": 7,
+          "text": "Ít kết nối hơn không có nghĩa là ít ý nghĩa hơn",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "wide-network-1",
+          "kind": "path",
+          "x": 100,
+          "y": 410,
+          "width": 870,
+          "height": 500,
+          "startSec": 1.0,
+          "durationSec": 0.9,
+          "zIndex": 1,
+          "points": [
+            {
+              "x": 20,
+              "y": 100
+            },
+            {
+              "x": 210,
+              "y": 20
+            },
+            {
+              "x": 420,
+              "y": 210
+            },
+            {
+              "x": 650,
+              "y": 60
+            },
+            {
+              "x": 840,
+              "y": 300
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 5,
+          "action": "draw-on"
+        },
+        {
+          "id": "wide-network-2",
+          "kind": "path",
+          "x": 100,
+          "y": 410,
+          "width": 870,
+          "height": 500,
+          "startSec": 1.5,
+          "durationSec": 0.9,
+          "zIndex": 1,
+          "points": [
+            {
+              "x": 20,
+              "y": 100
+            },
+            {
+              "x": 160,
+              "y": 390
+            },
+            {
+              "x": 420,
+              "y": 210
+            },
+            {
+              "x": 640,
+              "y": 430
+            },
+            {
+              "x": 840,
+              "y": 300
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 5,
+          "action": "draw-on"
+        },
+        {
+          "id": "close-node-1",
+          "kind": "shape",
+          "x": 255,
+          "y": 430,
+          "width": 120,
+          "height": 120,
+          "startSec": 2.2,
+          "durationSec": 0.6,
+          "zIndex": 4,
+          "shape": "ellipse",
+          "strokeColor": "red",
+          "strokeWidth": 10,
+          "action": "draw-on"
+        },
+        {
+          "id": "close-node-2",
+          "kind": "shape",
+          "x": 505,
+          "y": 620,
+          "width": 120,
+          "height": 120,
+          "startSec": 2.6,
+          "durationSec": 0.6,
+          "zIndex": 4,
+          "shape": "ellipse",
+          "strokeColor": "red",
+          "strokeWidth": 10,
+          "action": "draw-on"
+        },
+        {
+          "id": "close-node-3",
+          "kind": "shape",
+          "x": 745,
+          "y": 470,
+          "width": 120,
+          "height": 120,
+          "startSec": 3.0,
+          "durationSec": 0.6,
+          "zIndex": 4,
+          "shape": "ellipse",
+          "strokeColor": "red",
+          "strokeWidth": 10,
+          "action": "draw-on"
+        },
+        {
+          "id": "close-link-1",
+          "kind": "path",
+          "x": 340,
+          "y": 520,
+          "width": 500,
+          "height": 250,
+          "startSec": 3.7,
+          "durationSec": 0.9,
+          "zIndex": 5,
+          "points": [
+            {
+              "x": 10,
+              "y": 20
+            },
+            {
+              "x": 240,
+              "y": 200
+            },
+            {
+              "x": 480,
+              "y": 30
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 11,
+          "action": "draw-on"
+        },
+        {
+          "id": "choose-label",
+          "kind": "text",
+          "x": 110,
+          "y": 830,
+          "width": 860,
+          "height": 220,
+          "startSec": 5.1,
+          "durationSec": 1.1,
+          "zIndex": 6,
+          "text": "Dành thời gian cho người thật sự quan trọng",
+          "styleToken": "subhead",
+          "textColor": "navy",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "choose-note",
+          "kind": "text",
+          "x": 130,
+          "y": 1030,
+          "width": 820,
+          "height": 180,
+          "startSec": 6.5,
+          "durationSec": 1.0,
+          "zIndex": 7,
+          "text": "Chất lượng kết nối cần được nuôi dưỡng",
+          "styleToken": "body",
+          "textColor": "ink",
+          "align": "center",
+          "action": "handwrite"
+        }
+      ]
+    },
+    {
+      "id": "SC08",
+      "template": "recap",
+      "beat": "takeaway",
+      "visualRecipe": "character-action",
+      "durationSec": 11,
+      "narration": "Bạn không cần có thật nhiều bạn. Nhưng hãy thử nhắn cho một người bạn lâu rồi chưa gặp, và biến câu “hôm nào” thành một ngày cụ thể.",
+      "sourceIds": [],
+      "chapter": "MỘT HÀNH ĐỘNG NHỎ",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "action-title",
+          "kind": "text",
+          "x": 70,
+          "y": 100,
+          "width": 940,
+          "height": 200,
+          "startSec": 0.2,
+          "durationSec": 1.2,
+          "zIndex": 7,
+          "text": "Đừng chỉ nói “hôm nào”",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "left",
+          "action": "handwrite"
+        },
+        {
+          "id": "message-phone",
+          "kind": "shape",
+          "x": 255,
+          "y": 365,
+          "width": 570,
+          "height": 900,
+          "startSec": 1.0,
+          "durationSec": 1.3,
+          "zIndex": 2,
+          "shape": "rectangle",
+          "strokeColor": "ink",
+          "strokeWidth": 11,
+          "action": "draw-on"
+        },
+        {
+          "id": "message-screen",
+          "kind": "shape",
+          "x": 315,
+          "y": 445,
+          "width": 450,
+          "height": 700,
+          "startSec": 2.0,
+          "durationSec": 0.8,
+          "zIndex": 3,
+          "shape": "rectangle",
+          "strokeColor": "secondary",
+          "strokeWidth": 6,
+          "action": "draw-on"
+        },
+        {
+          "id": "message-bubble",
+          "kind": "shape",
+          "x": 355,
+          "y": 560,
+          "width": 370,
+          "height": 250,
+          "startSec": 2.9,
+          "durationSec": 1.0,
+          "zIndex": 4,
+          "shape": "rectangle",
+          "strokeColor": "navy",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "message-text",
+          "kind": "text",
+          "x": 385,
+          "y": 615,
+          "width": 310,
+          "height": 150,
+          "startSec": 3.8,
+          "durationSec": 1.0,
+          "zIndex": 5,
+          "text": "Cuối tuần này\ncà phê nhé?",
+          "styleToken": "subhead",
+          "textColor": "navy",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "reply-bubble",
+          "kind": "shape",
+          "x": 390,
+          "y": 850,
+          "width": 320,
+          "height": 150,
+          "startSec": 5.2,
+          "durationSec": 0.8,
+          "zIndex": 4,
+          "shape": "rectangle",
+          "strokeColor": "red",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "reply-text",
+          "kind": "text",
+          "x": 415,
+          "y": 890,
+          "width": 270,
+          "height": 90,
+          "startSec": 5.9,
+          "durationSec": 0.8,
+          "zIndex": 5,
+          "text": "Được chứ!",
+          "styleToken": "subhead",
+          "textColor": "red",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "coffee-cup-1",
+          "kind": "shape",
+          "x": 120,
+          "y": 980,
+          "width": 220,
+          "height": 170,
+          "startSec": 7.0,
+          "durationSec": 0.8,
+          "zIndex": 2,
+          "shape": "rectangle",
+          "strokeColor": "ink",
+          "strokeWidth": 8,
+          "action": "draw-on"
+        },
+        {
+          "id": "coffee-cup-2",
+          "kind": "shape",
+          "x": 740,
+          "y": 980,
+          "width": 220,
+          "height": 170,
+          "startSec": 7.5,
+          "durationSec": 0.8,
+          "zIndex": 2,
+          "shape": "rectangle",
+          "strokeColor": "ink",
+          "strokeWidth": 8,
+          "action": "draw-on"
+        },
+        {
+          "id": "coffee-steam-1",
+          "kind": "path",
+          "x": 155,
+          "y": 900,
+          "width": 150,
+          "height": 130,
+          "startSec": 8.0,
+          "durationSec": 0.7,
+          "zIndex": 3,
+          "points": [
+            {
+              "x": 20,
+              "y": 110
+            },
+            {
+              "x": 45,
+              "y": 60
+            },
+            {
+              "x": 25,
+              "y": 10
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "coffee-steam-2",
+          "kind": "path",
+          "x": 775,
+          "y": 900,
+          "width": 150,
+          "height": 130,
+          "startSec": 8.3,
+          "durationSec": 0.7,
+          "zIndex": 3,
+          "points": [
+            {
+              "x": 20,
+              "y": 110
+            },
+            {
+              "x": 45,
+              "y": 60
+            },
+            {
+              "x": 25,
+              "y": 10
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "action-takeaway",
+          "kind": "text",
+          "x": 95,
+          "y": 1030,
+          "width": 890,
+          "height": 200,
+          "startSec": 9.4,
+          "durationSec": 1.2,
+          "zIndex": 7,
+          "text": "Biến “hôm nào” thành một ngày cụ thể",
+          "styleToken": "subhead",
+          "textColor": "red",
+          "align": "center",
+          "action": "handwrite"
+        }
+      ]
+    },
+    {
+      "id": "SC09",
+      "template": "outro",
+      "beat": "takeaway",
+      "visualRecipe": "character-action",
+      "durationSec": 6,
+      "narration": "Bạn còn giữ liên lạc với người bạn cũ nào không? Kể một chút ở phần bình luận nhé.",
+      "sourceIds": [],
+      "chapter": "KẾT THÚC",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "cta-title",
+          "kind": "text",
+          "x": 70,
+          "y": 120,
+          "width": 940,
+          "height": 250,
+          "startSec": 0.2,
+          "durationSec": 1.3,
+          "zIndex": 7,
+          "text": "Bạn còn giữ liên lạc với\nngười bạn cũ nào không?",
+          "styleToken": "headline",
+          "textColor": "ink",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "friend-a-head",
+          "kind": "shape",
+          "x": 270,
+          "y": 510,
+          "width": 150,
+          "height": 150,
+          "startSec": 1.3,
+          "durationSec": 0.6,
+          "zIndex": 3,
+          "shape": "ellipse",
+          "strokeColor": "ink",
+          "strokeWidth": 9,
+          "action": "draw-on"
+        },
+        {
+          "id": "friend-a-body",
+          "kind": "path",
+          "x": 235,
+          "y": 660,
+          "width": 220,
+          "height": 290,
+          "startSec": 1.9,
+          "durationSec": 0.9,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 110,
+              "y": 0
+            },
+            {
+              "x": 90,
+              "y": 120
+            },
+            {
+              "x": 15,
+              "y": 270
+            },
+            {
+              "x": 205,
+              "y": 270
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 10,
+          "action": "draw-on"
+        },
+        {
+          "id": "friend-b-head",
+          "kind": "shape",
+          "x": 670,
+          "y": 510,
+          "width": 150,
+          "height": 150,
+          "startSec": 2.0,
+          "durationSec": 0.6,
+          "zIndex": 3,
+          "shape": "ellipse",
+          "strokeColor": "ink",
+          "strokeWidth": 9,
+          "action": "draw-on"
+        },
+        {
+          "id": "friend-b-body",
+          "kind": "path",
+          "x": 635,
+          "y": 660,
+          "width": 220,
+          "height": 290,
+          "startSec": 2.6,
+          "durationSec": 0.9,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 110,
+              "y": 0
+            },
+            {
+              "x": 130,
+              "y": 120
+            },
+            {
+              "x": 205,
+              "y": 270
+            },
+            {
+              "x": 15,
+              "y": 270
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 10,
+          "action": "draw-on"
+        },
+        {
+          "id": "coffee-table",
+          "kind": "shape",
+          "x": 300,
+          "y": 1000,
+          "width": 480,
+          "height": 90,
+          "startSec": 3.4,
+          "durationSec": 0.7,
+          "zIndex": 1,
+          "shape": "rectangle",
+          "strokeColor": "secondary",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "coffee-cup-left",
+          "kind": "shape",
+          "x": 365,
+          "y": 900,
+          "width": 110,
+          "height": 130,
+          "startSec": 3.9,
+          "durationSec": 0.6,
+          "zIndex": 4,
+          "shape": "rectangle",
+          "strokeColor": "red",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "coffee-cup-right",
+          "kind": "shape",
+          "x": 600,
+          "y": 900,
+          "width": 110,
+          "height": 130,
+          "startSec": 4.2,
+          "durationSec": 0.6,
+          "zIndex": 4,
+          "shape": "rectangle",
+          "strokeColor": "navy",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "cta-comment",
+          "kind": "text",
+          "x": 95,
+          "y": 900,
+          "width": 890,
+          "height": 180,
+          "startSec": 4.7,
+          "durationSec": 1.0,
+          "zIndex": 6,
+          "text": "Chia sẻ câu chuyện của bạn ở bình luận nhé",
+          "styleToken": "body",
+          "textColor": "navy",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "brand-outro",
+          "kind": "text",
+          "x": 100,
+          "y": 1030,
+          "width": 880,
+          "height": 120,
+          "startSec": 5.2,
+          "durationSec": 0.7,
+          "zIndex": 7,
+          "text": "HIỂU MÌNH MỖI NGÀY",
+          "styleToken": "label",
+          "textColor": "ink",
+          "align": "center",
+          "action": "fade-in"
+        }
+      ]
+    }
+  ]
+}

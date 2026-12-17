@@ -1,0 +1,1473 @@
+{
+  "project": {
+    "title": "Tại sao chúng ta hay suy nghĩ quá nhiều?",
+    "language": "vi-VN",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "brandLabel": "HIỂU MÌNH MỖI NGÀY",
+    "targetDurationSec": 53,
+    "format": "facebook-reels",
+    "captions": true
+  },
+  "scenes": [
+    {
+      "id": "SC01",
+      "template": "hook",
+      "beat": "hook",
+      "visualRecipe": "whiteboard-draw",
+      "durationSec": 2.5,
+      "narration": "Sao một chuyện nhỏ cứ chạy mãi trong đầu?",
+      "sourceIds": [],
+      "chapter": "MỞ ĐẦU",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "hook-q",
+          "kind": "text",
+          "x": 100,
+          "y": 290,
+          "width": 860,
+          "height": 240,
+          "startSec": 0,
+          "durationSec": 1.3,
+          "zIndex": 10,
+          "text": "Chuyện nhỏ,\nsao nghĩ mãi?",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "hook-me",
+          "kind": "image",
+          "x": 290,
+          "y": 640,
+          "width": 500,
+          "height": 500,
+          "startSec": 0.2,
+          "durationSec": 0.6,
+          "zIndex": 3,
+          "src": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/assets/me-concerned.svg",
+          "alt": "người đang suy nghĩ",
+          "fit": "contain",
+          "action": "pop-in"
+        },
+        {
+          "id": "hook-loop",
+          "kind": "path",
+          "x": 240,
+          "y": 560,
+          "width": 600,
+          "height": 240,
+          "startSec": 0.8,
+          "durationSec": 1,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 60,
+              "y": 200
+            },
+            {
+              "x": 20,
+              "y": 110
+            },
+            {
+              "x": 120,
+              "y": 30
+            },
+            {
+              "x": 300,
+              "y": 10
+            },
+            {
+              "x": 480,
+              "y": 40
+            },
+            {
+              "x": 580,
+              "y": 130
+            },
+            {
+              "x": 540,
+              "y": 210
+            },
+            {
+              "x": 460,
+              "y": 180
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "action": "draw-on",
+          "arrowHead": true
+        }
+      ],
+      "audioPath": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/audio/scenes/SC01.wav",
+      "audioDurationSec": 2.08
+    },
+    {
+      "id": "SC02",
+      "template": "chapter",
+      "beat": "story",
+      "visualRecipe": "character-action",
+      "durationSec": 5,
+      "narration": "Bạn từng nằm xuống ngủ, nhưng đầu óc vẫn tua đi tua lại một câu nói từ sáng?",
+      "sourceIds": [],
+      "chapter": "ĐÊM KHÔNG NGỦ",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "night",
+          "kind": "text",
+          "x": 100,
+          "y": 240,
+          "width": 860,
+          "height": 110,
+          "startSec": 0.1,
+          "durationSec": 0.9,
+          "zIndex": 11,
+          "text": "Nằm xuống ngủ…",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "pillow",
+          "kind": "image",
+          "x": 140,
+          "y": 820,
+          "width": 800,
+          "height": 360,
+          "startSec": 0.4,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "src": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/assets/pillow-rough.svg",
+          "alt": "chiếc gối",
+          "fit": "contain",
+          "action": "slide-in",
+          "entryFrom": "bottom"
+        },
+        {
+          "id": "me-awake",
+          "kind": "image",
+          "x": 300,
+          "y": 480,
+          "width": 480,
+          "height": 480,
+          "startSec": 0.8,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "src": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/assets/me-tired.svg",
+          "alt": "người nằm mãi không ngủ được",
+          "fit": "contain",
+          "action": "pop-in"
+        },
+        {
+          "id": "replay-1",
+          "kind": "path",
+          "x": 90,
+          "y": 400,
+          "width": 300,
+          "height": 140,
+          "startSec": 1.8,
+          "durationSec": 0.6,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 40,
+              "y": 120
+            },
+            {
+              "x": 10,
+              "y": 60
+            },
+            {
+              "x": 80,
+              "y": 10
+            },
+            {
+              "x": 220,
+              "y": 10
+            },
+            {
+              "x": 290,
+              "y": 60
+            },
+            {
+              "x": 260,
+              "y": 120
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 8,
+          "action": "draw-on",
+          "arrowHead": true
+        },
+        {
+          "id": "replay-2",
+          "kind": "path",
+          "x": 690,
+          "y": 400,
+          "width": 300,
+          "height": 140,
+          "startSec": 2.4,
+          "durationSec": 0.6,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 260,
+              "y": 120
+            },
+            {
+              "x": 290,
+              "y": 60
+            },
+            {
+              "x": 220,
+              "y": 10
+            },
+            {
+              "x": 80,
+              "y": 10
+            },
+            {
+              "x": 10,
+              "y": 60
+            },
+            {
+              "x": 40,
+              "y": 120
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 8,
+          "action": "draw-on",
+          "arrowHead": true
+        },
+        {
+          "id": "replay",
+          "kind": "text",
+          "x": 100,
+          "y": 1210,
+          "width": 860,
+          "height": 110,
+          "startSec": 3,
+          "durationSec": 1,
+          "zIndex": 12,
+          "text": "“câu nói lúc sáng…”",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "center",
+          "action": "handwrite"
+        }
+      ],
+      "audioPath": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/audio/scenes/SC02.wav",
+      "audioDurationSec": 3.6
+    },
+    {
+      "id": "SC03",
+      "template": "chapter",
+      "beat": "story",
+      "visualRecipe": "character-action",
+      "durationSec": 5.5,
+      "narration": "Một tin nhắn chưa được trả lời. Một câu nói hơi lạnh. Bạn bắt đầu tự hỏi: mình đã làm gì sai?",
+      "sourceIds": [],
+      "chapter": "TIN NHẮN",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "phone",
+          "kind": "image",
+          "x": 420,
+          "y": 380,
+          "width": 420,
+          "height": 798,
+          "startSec": 0.2,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "src": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/assets/phone-blank-rough.svg",
+          "alt": "điện thoại",
+          "fit": "contain",
+          "action": "pop-in"
+        },
+        {
+          "id": "bubble",
+          "kind": "shape",
+          "shape": "rectangle",
+          "x": 485,
+          "y": 540,
+          "width": 290,
+          "height": 140,
+          "startSec": 0.8,
+          "durationSec": 0.5,
+          "zIndex": 5,
+          "strokeColor": "navy",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "msg",
+          "kind": "text",
+          "x": 495,
+          "y": 565,
+          "width": 270,
+          "height": 90,
+          "startSec": 1.2,
+          "durationSec": 0.4,
+          "zIndex": 13,
+          "text": "Ừ, để mai nhé.",
+          "styleToken": "body",
+          "textColor": "navy",
+          "align": "center",
+          "action": "pop-in"
+        },
+        {
+          "id": "seen",
+          "kind": "text",
+          "x": 485,
+          "y": 710,
+          "width": 290,
+          "height": 50,
+          "startSec": 2,
+          "durationSec": 0.3,
+          "zIndex": 14,
+          "text": "Đã xem",
+          "styleToken": "label",
+          "textColor": "secondary",
+          "align": "center",
+          "action": "pop-in"
+        },
+        {
+          "id": "me-worry",
+          "kind": "image",
+          "x": 20,
+          "y": 860,
+          "width": 420,
+          "height": 420,
+          "startSec": 2.4,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "src": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/assets/me-concernedFear.svg",
+          "alt": "người lo lắng nhìn tin nhắn",
+          "fit": "contain",
+          "action": "slide-in",
+          "entryFrom": "left"
+        },
+        {
+          "id": "wrong",
+          "kind": "text",
+          "x": 100,
+          "y": 240,
+          "width": 860,
+          "height": 110,
+          "startSec": 3.6,
+          "durationSec": 1.2,
+          "zIndex": 15,
+          "text": "Mình đã làm gì sai?",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "center",
+          "action": "handwrite"
+        }
+      ],
+      "audioPath": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/audio/scenes/SC03.wav",
+      "audioDurationSec": 4.8
+    },
+    {
+      "id": "SC04",
+      "template": "photo-callout",
+      "beat": "story",
+      "visualRecipe": "collage-build",
+      "durationSec": 5,
+      "narration": "Rồi những giả thuyết nối nhau: họ giận mình, mình nói gì kỳ, hay mọi người đang nghĩ xấu?",
+      "sourceIds": [],
+      "chapter": "GIẢ THUYẾT",
+      "cameraPreset": "slow-pan-left",
+      "layers": [
+        {
+          "id": "guess-a",
+          "kind": "text",
+          "x": 100,
+          "y": 240,
+          "width": 860,
+          "height": 110,
+          "startSec": 0.2,
+          "durationSec": 0.9,
+          "zIndex": 16,
+          "text": "Họ giận mình?",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "guess-b",
+          "kind": "text",
+          "x": 100,
+          "y": 380,
+          "width": 860,
+          "height": 110,
+          "startSec": 1.3,
+          "durationSec": 0.9,
+          "zIndex": 17,
+          "text": "Mình nói gì kỳ?",
+          "styleToken": "handwritten",
+          "textColor": "navy",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "me-spin",
+          "kind": "image",
+          "x": 290,
+          "y": 540,
+          "width": 500,
+          "height": 500,
+          "startSec": 0.6,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "src": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/assets/me-concerned.svg",
+          "alt": "người đầy giả thuyết",
+          "fit": "contain",
+          "action": "pop-in"
+        },
+        {
+          "id": "spin",
+          "kind": "path",
+          "x": 220,
+          "y": 520,
+          "width": 660,
+          "height": 440,
+          "startSec": 2.2,
+          "durationSec": 1,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 80,
+              "y": 300
+            },
+            {
+              "x": 20,
+              "y": 160
+            },
+            {
+              "x": 140,
+              "y": 30
+            },
+            {
+              "x": 400,
+              "y": 10
+            },
+            {
+              "x": 600,
+              "y": 80
+            },
+            {
+              "x": 640,
+              "y": 260
+            },
+            {
+              "x": 520,
+              "y": 400
+            },
+            {
+              "x": 300,
+              "y": 420
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "action": "draw-on",
+          "arrowHead": true
+        },
+        {
+          "id": "guess-c",
+          "kind": "text",
+          "x": 100,
+          "y": 1070,
+          "width": 860,
+          "height": 220,
+          "startSec": 2.6,
+          "durationSec": 1,
+          "zIndex": 18,
+          "text": "Mọi người\nnghĩ xấu?",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "center",
+          "action": "handwrite"
+        }
+      ],
+      "audioPath": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/audio/scenes/SC04.wav",
+      "audioDurationSec": 4.64
+    },
+    {
+      "id": "SC05",
+      "template": "cause-effect",
+      "beat": "explanation",
+      "visualRecipe": "process-build",
+      "durationSec": 6,
+      "narration": "Khi cùng một chuyện cứ quay lại mà không tạo thêm thông tin hay hướng giải quyết, suy nghĩ đã mắc vào một vòng lặp.",
+      "sourceIds": [
+        "nolen-hoeksema-2008-rethinking-rumination",
+        "watkins-2008-repetitive-thought"
+      ],
+      "chapter": "VÒNG LẶP",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "loop",
+          "kind": "text",
+          "x": 100,
+          "y": 240,
+          "width": 860,
+          "height": 110,
+          "startSec": 0.1,
+          "durationSec": 0.9,
+          "zIndex": 19,
+          "text": "Vòng lặp suy nghĩ",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "n1",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 350,
+          "y": 400,
+          "width": 380,
+          "height": 170,
+          "startSec": 0.8,
+          "durationSec": 0.5,
+          "zIndex": 2,
+          "strokeColor": "navy",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "t1",
+          "kind": "text",
+          "x": 370,
+          "y": 445,
+          "width": 340,
+          "height": 80,
+          "startSec": 1.1,
+          "durationSec": 0.4,
+          "zIndex": 20,
+          "text": "Sự việc",
+          "styleToken": "subhead",
+          "textColor": "navy",
+          "align": "center",
+          "action": "pop-in"
+        },
+        {
+          "id": "a12",
+          "kind": "path",
+          "x": 700,
+          "y": 560,
+          "width": 160,
+          "height": 210,
+          "startSec": 1.6,
+          "durationSec": 0.5,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 10,
+              "y": 10
+            },
+            {
+              "x": 130,
+              "y": 190
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 8,
+          "action": "draw-on",
+          "arrowHead": true
+        },
+        {
+          "id": "n2",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 620,
+          "y": 760,
+          "width": 380,
+          "height": 170,
+          "startSec": 2,
+          "durationSec": 0.5,
+          "zIndex": 2,
+          "strokeColor": "red",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "t2",
+          "kind": "text",
+          "x": 640,
+          "y": 805,
+          "width": 340,
+          "height": 80,
+          "startSec": 2.3,
+          "durationSec": 0.4,
+          "zIndex": 21,
+          "text": "Suy đoán",
+          "styleToken": "subhead",
+          "textColor": "red",
+          "align": "center",
+          "action": "pop-in"
+        },
+        {
+          "id": "a23",
+          "kind": "path",
+          "x": 460,
+          "y": 815,
+          "width": 160,
+          "height": 60,
+          "startSec": 2.8,
+          "durationSec": 0.4,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 150,
+              "y": 30
+            },
+            {
+              "x": 10,
+              "y": 30
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 8,
+          "action": "draw-on",
+          "arrowHead": true
+        },
+        {
+          "id": "n3",
+          "kind": "shape",
+          "shape": "ellipse",
+          "x": 80,
+          "y": 760,
+          "width": 380,
+          "height": 170,
+          "startSec": 3.1,
+          "durationSec": 0.5,
+          "zIndex": 2,
+          "strokeColor": "navy",
+          "strokeWidth": 7,
+          "action": "draw-on"
+        },
+        {
+          "id": "t3",
+          "kind": "text",
+          "x": 100,
+          "y": 805,
+          "width": 340,
+          "height": 80,
+          "startSec": 3.4,
+          "durationSec": 0.4,
+          "zIndex": 22,
+          "text": "Nghĩ lại",
+          "styleToken": "subhead",
+          "textColor": "navy",
+          "align": "center",
+          "action": "pop-in"
+        },
+        {
+          "id": "a31",
+          "kind": "path",
+          "x": 230,
+          "y": 550,
+          "width": 160,
+          "height": 220,
+          "startSec": 3.9,
+          "durationSec": 0.5,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 40,
+              "y": 200
+            },
+            {
+              "x": 130,
+              "y": 10
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 8,
+          "action": "draw-on",
+          "arrowHead": true
+        },
+        {
+          "id": "stuck",
+          "kind": "text",
+          "x": 100,
+          "y": 1000,
+          "width": 860,
+          "height": 230,
+          "startSec": 4.4,
+          "durationSec": 1.2,
+          "zIndex": 23,
+          "text": "Lặp lại, nhưng\nkhông tiến thêm",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "center",
+          "action": "handwrite"
+        }
+      ],
+      "audioPath": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/audio/scenes/SC05.wav",
+      "audioDurationSec": 4.8
+    },
+    {
+      "id": "SC06",
+      "template": "chapter",
+      "beat": "explanation",
+      "visualRecipe": "whiteboard-draw",
+      "durationSec": 5.5,
+      "narration": "Trong tâm lý học, kiểu lặp đi lặp lại việc nghĩ về trải nghiệm khó chịu thường được gọi là suy nghĩ nhai lại.",
+      "sourceIds": [
+        "nolen-hoeksema-2008-rethinking-rumination"
+      ],
+      "chapter": "GỌI TÊN",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "term",
+          "kind": "text",
+          "x": 100,
+          "y": 240,
+          "width": 860,
+          "height": 230,
+          "startSec": 0.2,
+          "durationSec": 1.3,
+          "zIndex": 24,
+          "text": "Suy nghĩ\nnhai lại",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "me-loop",
+          "kind": "image",
+          "x": 340,
+          "y": 560,
+          "width": 400,
+          "height": 400,
+          "startSec": 1.2,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "src": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/assets/me-tired.svg",
+          "alt": "người mắc trong vòng nghĩ",
+          "fit": "contain",
+          "action": "pop-in"
+        },
+        {
+          "id": "cycle",
+          "kind": "path",
+          "x": 240,
+          "y": 520,
+          "width": 600,
+          "height": 480,
+          "startSec": 1.8,
+          "durationSec": 1.4,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 300,
+              "y": 10
+            },
+            {
+              "x": 520,
+              "y": 60
+            },
+            {
+              "x": 590,
+              "y": 240
+            },
+            {
+              "x": 500,
+              "y": 420
+            },
+            {
+              "x": 300,
+              "y": 470
+            },
+            {
+              "x": 100,
+              "y": 420
+            },
+            {
+              "x": 10,
+              "y": 240
+            },
+            {
+              "x": 80,
+              "y": 60
+            },
+            {
+              "x": 300,
+              "y": 10
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 9,
+          "action": "draw-on"
+        },
+        {
+          "id": "desc",
+          "kind": "text",
+          "x": 100,
+          "y": 1040,
+          "width": 860,
+          "height": 150,
+          "startSec": 3.2,
+          "durationSec": 0.6,
+          "zIndex": 25,
+          "text": "Một ý nghĩ khó chịu\nquay lại nhiều lần",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "center",
+          "action": "pop-in"
+        },
+        {
+          "id": "en",
+          "kind": "text",
+          "x": 100,
+          "y": 1220,
+          "width": 860,
+          "height": 50,
+          "startSec": 4.2,
+          "durationSec": 0.4,
+          "zIndex": 26,
+          "text": "(rumination)",
+          "styleToken": "label",
+          "textColor": "secondary",
+          "align": "center",
+          "action": "pop-in"
+        }
+      ],
+      "audioPath": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/audio/scenes/SC06.wav",
+      "audioDurationSec": 4.96
+    },
+    {
+      "id": "SC07",
+      "template": "comparison",
+      "beat": "explanation",
+      "visualRecipe": "comparison-build",
+      "durationSec": 5.5,
+      "narration": "Khác biệt nằm ở kết quả: suy nghĩ hữu ích giúp bạn thấy bước tiếp theo; vòng lặp chỉ tua lại câu hỏi cũ.",
+      "sourceIds": [
+        "watkins-2008-repetitive-thought"
+      ],
+      "chapter": "HỮU ÍCH HAY VÒNG LẶP",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "useful",
+          "kind": "text",
+          "x": 100,
+          "y": 250,
+          "width": 860,
+          "height": 90,
+          "startSec": 0.2,
+          "durationSec": 0.5,
+          "zIndex": 27,
+          "text": "Suy nghĩ hữu ích",
+          "styleToken": "subhead",
+          "textColor": "navy",
+          "align": "center",
+          "action": "pop-in"
+        },
+        {
+          "id": "stairs",
+          "kind": "path",
+          "x": 200,
+          "y": 360,
+          "width": 680,
+          "height": 220,
+          "startSec": 0.8,
+          "durationSec": 1,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 10,
+              "y": 200
+            },
+            {
+              "x": 170,
+              "y": 200
+            },
+            {
+              "x": 170,
+              "y": 140
+            },
+            {
+              "x": 330,
+              "y": 140
+            },
+            {
+              "x": 330,
+              "y": 80
+            },
+            {
+              "x": 490,
+              "y": 80
+            },
+            {
+              "x": 490,
+              "y": 20
+            },
+            {
+              "x": 660,
+              "y": 20
+            }
+          ],
+          "strokeColor": "blue",
+          "strokeWidth": 9,
+          "action": "draw-on",
+          "arrowHead": true
+        },
+        {
+          "id": "next",
+          "kind": "text",
+          "x": 100,
+          "y": 600,
+          "width": 860,
+          "height": 70,
+          "startSec": 1.8,
+          "durationSec": 0.4,
+          "zIndex": 28,
+          "text": "→ thấy bước tiếp theo",
+          "styleToken": "body",
+          "textColor": "ink",
+          "align": "center",
+          "action": "pop-in"
+        },
+        {
+          "id": "divider",
+          "kind": "path",
+          "x": 160,
+          "y": 700,
+          "width": 780,
+          "height": 40,
+          "startSec": 2.4,
+          "durationSec": 0.4,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 10,
+              "y": 20
+            },
+            {
+              "x": 760,
+              "y": 20
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 5,
+          "action": "draw-on"
+        },
+        {
+          "id": "loopy",
+          "kind": "text",
+          "x": 100,
+          "y": 760,
+          "width": 860,
+          "height": 90,
+          "startSec": 2.6,
+          "durationSec": 0.5,
+          "zIndex": 29,
+          "text": "Vòng lặp",
+          "styleToken": "subhead",
+          "textColor": "red",
+          "align": "center",
+          "action": "pop-in"
+        },
+        {
+          "id": "loop-r",
+          "kind": "path",
+          "x": 380,
+          "y": 870,
+          "width": 320,
+          "height": 220,
+          "startSec": 3,
+          "durationSec": 1,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 160,
+              "y": 10
+            },
+            {
+              "x": 300,
+              "y": 80
+            },
+            {
+              "x": 260,
+              "y": 200
+            },
+            {
+              "x": 100,
+              "y": 210
+            },
+            {
+              "x": 20,
+              "y": 100
+            },
+            {
+              "x": 90,
+              "y": 20
+            },
+            {
+              "x": 160,
+              "y": 10
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "action": "draw-on"
+        },
+        {
+          "id": "old",
+          "kind": "text",
+          "x": 100,
+          "y": 1120,
+          "width": 860,
+          "height": 70,
+          "startSec": 4,
+          "durationSec": 0.4,
+          "zIndex": 10,
+          "text": "→ tua lại câu hỏi cũ",
+          "styleToken": "body",
+          "textColor": "ink",
+          "align": "center",
+          "action": "pop-in"
+        }
+      ],
+      "audioPath": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/audio/scenes/SC07.wav",
+      "audioDurationSec": 5.04
+    },
+    {
+      "id": "SC08",
+      "template": "cause-effect",
+      "beat": "takeaway",
+      "visualRecipe": "comparison-build",
+      "durationSec": 6,
+      "narration": "Hãy tách điều mình biết chắc khỏi điều mình đang đoán. Ví dụ: họ chưa trả lời, không đồng nghĩa họ ghét bạn.",
+      "sourceIds": [],
+      "chapter": "TÁCH SỰ THẬT",
+      "cameraPreset": "static",
+      "layers": [
+        {
+          "id": "know",
+          "kind": "text",
+          "x": 100,
+          "y": 250,
+          "width": 860,
+          "height": 50,
+          "startSec": 0.2,
+          "durationSec": 0.4,
+          "zIndex": 11,
+          "text": "ĐIỀU MÌNH BIẾT",
+          "styleToken": "label",
+          "textColor": "navy",
+          "align": "center",
+          "action": "pop-in"
+        },
+        {
+          "id": "know-box",
+          "kind": "shape",
+          "shape": "rectangle",
+          "x": 90,
+          "y": 320,
+          "width": 900,
+          "height": 220,
+          "startSec": 0.5,
+          "durationSec": 0.5,
+          "zIndex": 2,
+          "strokeColor": "navy",
+          "strokeWidth": 8,
+          "action": "draw-on"
+        },
+        {
+          "id": "fact",
+          "kind": "text",
+          "x": 120,
+          "y": 370,
+          "width": 840,
+          "height": 120,
+          "startSec": 1,
+          "durationSec": 0.9,
+          "zIndex": 12,
+          "text": "Họ chưa trả lời.",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "guess",
+          "kind": "text",
+          "x": 100,
+          "y": 600,
+          "width": 860,
+          "height": 50,
+          "startSec": 1.9,
+          "durationSec": 0.4,
+          "zIndex": 13,
+          "text": "ĐIỀU MÌNH ĐOÁN",
+          "styleToken": "label",
+          "textColor": "red",
+          "align": "center",
+          "action": "pop-in"
+        },
+        {
+          "id": "guess-box",
+          "kind": "shape",
+          "shape": "rectangle",
+          "x": 90,
+          "y": 670,
+          "width": 900,
+          "height": 220,
+          "startSec": 2.1,
+          "durationSec": 0.5,
+          "zIndex": 2,
+          "strokeColor": "red",
+          "strokeWidth": 8,
+          "action": "draw-on"
+        },
+        {
+          "id": "guess-t",
+          "kind": "text",
+          "x": 120,
+          "y": 720,
+          "width": 840,
+          "height": 120,
+          "startSec": 2.6,
+          "durationSec": 0.9,
+          "zIndex": 14,
+          "text": "Họ ghét mình rồi.",
+          "styleToken": "handwritten",
+          "textColor": "red",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "strike",
+          "kind": "path",
+          "x": 160,
+          "y": 760,
+          "width": 780,
+          "height": 70,
+          "startSec": 3.8,
+          "durationSec": 0.5,
+          "zIndex": 40,
+          "points": [
+            {
+              "x": 10,
+              "y": 40
+            },
+            {
+              "x": 300,
+              "y": 30
+            },
+            {
+              "x": 620,
+              "y": 45
+            },
+            {
+              "x": 760,
+              "y": 30
+            }
+          ],
+          "strokeColor": "ink",
+          "strokeWidth": 10,
+          "action": "draw-on"
+        },
+        {
+          "id": "not-same",
+          "kind": "text",
+          "x": 100,
+          "y": 960,
+          "width": 860,
+          "height": 150,
+          "startSec": 4.4,
+          "durationSec": 0.6,
+          "zIndex": 15,
+          "text": "Chưa trả lời ≠ ghét bạn",
+          "styleToken": "subhead",
+          "textColor": "ink",
+          "align": "center",
+          "action": "pop-in"
+        }
+      ],
+      "audioPath": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/audio/scenes/SC08.wav",
+      "audioDurationSec": 5.44
+    },
+    {
+      "id": "SC09",
+      "template": "recap",
+      "beat": "takeaway",
+      "visualRecipe": "process-build",
+      "durationSec": 6,
+      "narration": "Viết vấn đề ra, chọn một việc nhỏ có thể làm. Nếu chưa thể giải quyết, thử đổi hoạt động hoặc đi bộ vài phút.",
+      "sourceIds": [],
+      "chapter": "MỘT BƯỚC NHỎ",
+      "cameraPreset": "slow-pan-right",
+      "layers": [
+        {
+          "id": "small",
+          "kind": "text",
+          "x": 100,
+          "y": 240,
+          "width": 860,
+          "height": 110,
+          "startSec": 0.1,
+          "durationSec": 0.9,
+          "zIndex": 16,
+          "text": "Thử một bước nhỏ",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "notebook",
+          "kind": "image",
+          "x": 80,
+          "y": 380,
+          "width": 320,
+          "height": 349,
+          "startSec": 0.5,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "src": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/assets/notebook-rough.svg",
+          "alt": "sổ và bút",
+          "fit": "contain",
+          "action": "pop-in"
+        },
+        {
+          "id": "write",
+          "kind": "text",
+          "x": 430,
+          "y": 440,
+          "width": 540,
+          "height": 80,
+          "startSec": 0.9,
+          "durationSec": 0.4,
+          "zIndex": 17,
+          "text": "1. Viết ra",
+          "styleToken": "subhead",
+          "textColor": "navy",
+          "align": "left",
+          "action": "slide-in",
+          "entryFrom": "right"
+        },
+        {
+          "id": "pick",
+          "kind": "text",
+          "x": 430,
+          "y": 560,
+          "width": 540,
+          "height": 150,
+          "startSec": 1.8,
+          "durationSec": 0.4,
+          "zIndex": 18,
+          "text": "2. Chọn một việc nhỏ",
+          "styleToken": "subhead",
+          "textColor": "navy",
+          "align": "left",
+          "action": "slide-in",
+          "entryFrom": "right"
+        },
+        {
+          "id": "or",
+          "kind": "path",
+          "x": 100,
+          "y": 790,
+          "width": 880,
+          "height": 40,
+          "startSec": 2.8,
+          "durationSec": 0.4,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 10,
+              "y": 20
+            },
+            {
+              "x": 860,
+              "y": 20
+            }
+          ],
+          "strokeColor": "secondary",
+          "strokeWidth": 5,
+          "action": "draw-on"
+        },
+        {
+          "id": "not-yet",
+          "kind": "text",
+          "x": 100,
+          "y": 860,
+          "width": 580,
+          "height": 80,
+          "startSec": 3,
+          "durationSec": 0.4,
+          "zIndex": 19,
+          "text": "Chưa giải được?",
+          "styleToken": "subhead",
+          "textColor": "red",
+          "align": "left",
+          "action": "pop-in"
+        },
+        {
+          "id": "sneaker",
+          "kind": "image",
+          "x": 680,
+          "y": 830,
+          "width": 300,
+          "height": 185,
+          "startSec": 3.8,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "src": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/assets/sneaker-rough.svg",
+          "alt": "giày đi bộ",
+          "fit": "contain",
+          "action": "slide-in",
+          "entryFrom": "right"
+        },
+        {
+          "id": "walk",
+          "kind": "text",
+          "x": 100,
+          "y": 1040,
+          "width": 860,
+          "height": 230,
+          "startSec": 4.2,
+          "durationSec": 1,
+          "zIndex": 20,
+          "text": "Đổi việc,\nđi bộ vài phút",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "center",
+          "action": "handwrite"
+        }
+      ],
+      "audioPath": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/audio/scenes/SC09.wav",
+      "audioDurationSec": 5.36
+    },
+    {
+      "id": "SC10",
+      "template": "outro",
+      "beat": "takeaway",
+      "visualRecipe": "handwrite",
+      "durationSec": 5.5,
+      "narration": "Bạn không cần giải quyết mọi khả năng trong đầu ngay lúc này. Bạn thường mắc kẹt ở suy nghĩ nào?",
+      "sourceIds": [],
+      "chapter": "KẾT",
+      "cameraPreset": "slow-zoom-in",
+      "layers": [
+        {
+          "id": "no-need",
+          "kind": "text",
+          "x": 100,
+          "y": 240,
+          "width": 860,
+          "height": 230,
+          "startSec": 0.2,
+          "durationSec": 1.6,
+          "zIndex": 21,
+          "text": "Không cần giải hết\nmọi khả năng ngay",
+          "styleToken": "handwritten",
+          "textColor": "ink",
+          "align": "center",
+          "action": "handwrite"
+        },
+        {
+          "id": "underline",
+          "kind": "path",
+          "x": 150,
+          "y": 490,
+          "width": 780,
+          "height": 70,
+          "startSec": 1.9,
+          "durationSec": 0.6,
+          "zIndex": 2,
+          "points": [
+            {
+              "x": 10,
+              "y": 35
+            },
+            {
+              "x": 200,
+              "y": 22
+            },
+            {
+              "x": 410,
+              "y": 40
+            },
+            {
+              "x": 760,
+              "y": 28
+            }
+          ],
+          "strokeColor": "red",
+          "strokeWidth": 9,
+          "action": "draw-on"
+        },
+        {
+          "id": "me-end",
+          "kind": "image",
+          "x": 290,
+          "y": 580,
+          "width": 480,
+          "height": 480,
+          "startSec": 2.3,
+          "durationSec": 0.5,
+          "zIndex": 3,
+          "src": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/assets/me-smile.svg",
+          "alt": "người nhẹ nhõm",
+          "fit": "contain",
+          "action": "pop-in"
+        },
+        {
+          "id": "ask",
+          "kind": "text",
+          "x": 100,
+          "y": 1080,
+          "width": 860,
+          "height": 150,
+          "startSec": 3.2,
+          "durationSec": 0.6,
+          "zIndex": 22,
+          "text": "Bạn hay kẹt ở\nsuy nghĩ nào?",
+          "styleToken": "subhead",
+          "textColor": "navy",
+          "align": "center",
+          "action": "pop-in"
+        },
+        {
+          "id": "brand",
+          "kind": "text",
+          "x": 100,
+          "y": 1260,
+          "width": 860,
+          "height": 50,
+          "startSec": 4.4,
+          "durationSec": 0.5,
+          "zIndex": 23,
+          "text": "HIỂU MÌNH MỖI NGÀY",
+          "styleToken": "label",
+          "textColor": "ink",
+          "align": "center",
+          "action": "pop-in"
+        }
+      ],
+      "audioPath": "jobs/tai-sao-chung-ta-hay-suy-nghi-qua-nhieu/audio/scenes/SC10.wav",
+      "audioDurationSec": 4.48
+    }
+  ]
+}
