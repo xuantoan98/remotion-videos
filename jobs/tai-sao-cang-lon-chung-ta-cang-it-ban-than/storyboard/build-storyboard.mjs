@@ -175,6 +175,7 @@ for (const scene of scenes) {
   }
 }
 const estimate = scenes.reduce((sum, s) => sum + s.durationSec, 0);
-const project = { ...src.project, targetDurationSec: Math.round(estimate) };
+// Keep the background music set by scripts/set-music.mjs across rebuilds.
+const project = { ...src.project, targetDurationSec: Math.round(estimate), ...(previous.project?.music ? { music: previous.project.music } : {}) };
 fs.writeFileSync(outFile, JSON.stringify({ project, scenes }, null, 2) + '\n');
 console.log(`Wrote ${path.relative(process.cwd(), outFile)}: ${scenes.length} scenes, ~${estimate.toFixed(1)}s planned`);
