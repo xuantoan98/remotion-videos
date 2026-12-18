@@ -1,0 +1,71 @@
+{
+  "description": "Thư viện nhạc nền của kênh. Chỉ nhận track có giấy phép CC0 / public domain đã kiểm tra tại trang nguồn. Mỗi track phải có file thật trong public/music/. Xem docs/music-library.md.",
+  "allowed_licenses": [
+    "CC0-1.0",
+    "public-domain"
+  ],
+  "tracks": [
+    {
+      "id": "tad-a-cup-of-tea",
+      "file": "tad-a-cup-of-tea.mp3",
+      "title": "A cup of tea",
+      "duration_sec": 168.8,
+      "mood": [
+        "lofi",
+        "ấm",
+        "thư giãn"
+      ],
+      "artist": "TAD",
+      "source_url": "https://opengameart.org/content/lofi-compilation",
+      "license": "CC0-1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "checked_at": "2026-12-18",
+      "attribution": "Không bắt buộc; tác giả đề nghị ghi \"Tad\" nếu được.",
+      "download_url": "https://opengameart.org/sites/default/files/A%20cup%20of%20tea_0.mp3",
+      "notes": "Từ bộ \"lofi Compilation\" (2019). Tác giả cho biết làm bằng GarageBand, dùng Apple Loops."
+    },
+    {
+      "id": "tad-cat-caffe",
+      "file": "tad-cat-caffe.mp3",
+      "title": "Cat caffe",
+      "duration_sec": 133.0,
+      "mood": [
+        "lofi",
+        "vui nhẹ"
+      ],
+      "start_offset_sec": 2,
+      "artist": "TAD",
+      "source_url": "https://opengameart.org/content/lofi-compilation",
+      "license": "CC0-1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "checked_at": "2026-12-18",
+      "attribution": "Không bắt buộc; tác giả đề nghị ghi \"Tad\" nếu được.",
+      "download_url": "https://opengameart.org/sites/default/files/Cat%20caffe_0.mp3",
+      "notes": "Có ~2 s im lặng đầu bài (start_offset_sec=2). File chứa ảnh bìa nhúng, không ảnh hưởng."
+    },
+    {
+      "id": "tad-florist",
+      "file": "tad-florist.mp3",
+      "title": "Florist",
+      "duration_sec": 113.0,
+      "mood": [
+        "lofi",
+        "nhẹ nhàng"
+      ],
+      "artist": "TAD",
+      "source_url": "https://opengameart.org/content/lofi-compilation",
+      "license": "CC0-1.0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/",
+      "checked_at": "2026-12-18",
+      "attribution": "Không bắt buộc; tác giả đề nghị ghi \"Tad\" nếu được.",
+      "download_url": "https://opengameart.org/sites/default/files/Florist_0.mp3",
+      "notes": "Độ to dao động hơn hai track kia."
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Morning rain (TAD, lofi Compilation)",
+      "reason": "Có báo cáo bị hệ thống Content ID gắn cờ nhầm (bình luận trên trang nguồn, 10/2021)."
+    }
+  ]
+}

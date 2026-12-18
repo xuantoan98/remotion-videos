@@ -78,6 +78,47 @@
         "captions": {
           "type": "boolean",
           "description": "Burn in subtitles generated from scene narration (required for facebook-reels)"
+        },
+        "music": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "src"
+          ],
+          "description": "Background music bed from public/music/library.json (CC0/public domain), ducked under narration",
+          "properties": {
+            "src": {
+              "type": "string",
+              "minLength": 1
+            },
+            "trackId": {
+              "type": "string"
+            },
+            "volume": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.4
+            },
+            "duckVolume": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.2
+            },
+            "fadeInSec": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "fadeOutSec": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 8
+            },
+            "startOffsetSec": {
+              "type": "number",
+              "minimum": 0
+            }
+          }
         }
       }
     },

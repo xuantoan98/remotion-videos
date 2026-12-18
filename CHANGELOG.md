@@ -1,5 +1,13 @@
 # Nhật ký thay đổi
 
+## Chưa phát hành — Nhạc nền CC0
+
+- Engine: thêm `project.music` và `Music.tsx`. Nhạc phát lặp suốt video, fade in và fade out, tự hạ dưới giọng đọc theo đúng khung thời gian giọng của từng cảnh rồi lên lại ở khoảng nghỉ. Job cũ không có `music` nên render như trước.
+- Thêm `public/music/library.json`, là sổ đăng ký track kèm nguồn và giấy phép. `validate-storyboard` chỉ chấp nhận track CC0 hoặc public domain đã đăng ký và có ghi đủ nguồn.
+- Thêm `scripts/set-music.mjs` để gắn track vào job. Nhạc nền là tùy chọn, mặc định tắt; chỉ gắn khi người dùng cho phép trong prompt. Track dùng cho Reels là "A cup of tea" của TAD (CC0, OpenGameArt), cấu hình tại `channel-profile → music.default_track_by_format`.
+- Thư viện có 3 track CC0 của TAD: A cup of tea, Cat caffe, Florist.
+- Thêm tài liệu `docs/music-library.md`. Skill `explainer-video`, `facebook-reels.md` và CLAUDE.md cập nhật theo.
+
 ## Chưa phát hành — Định dạng Facebook Reels
 
 - Thêm định dạng `facebook-reels` theo `docs/facebook-reels-content-rule.md`:

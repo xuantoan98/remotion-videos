@@ -83,7 +83,7 @@ const beats = new Set(['hook', 'story', 'explanation', 'takeaway']);
 onlyKeys(data, ['project', 'scenes'], 'root');
 if (!isObject(data.project)) fail('project is required');
 else {
-  onlyKeys(data.project, ['title', 'language', 'width', 'height', 'fps', 'format', 'captions', 'voiceoverPath', 'brandLabel', 'targetDurationSec'], 'project');
+  onlyKeys(data.project, ['title', 'language', 'width', 'height', 'fps', 'format', 'captions', 'music', 'voiceoverPath', 'brandLabel', 'targetDurationSec'], 'project');
   if (!isText(data.project.title)) fail('project.title must be a non-empty string');
   if (data.project.language !== 'vi-VN') fail('project.language must be vi-VN');
   if (channelProfile.formats && !formatSpec) fail(`project.format '${formatId}' is not registered in config/channel-profile.json`);
@@ -91,6 +91,29 @@ else {
   const expectedH = formatSpec?.height ?? 1080;
   if (data.project.width !== expectedW || data.project.height !== expectedH || data.project.fps !== 30) fail(`project output for ${formatId} must be ${expectedW}x${expectedH} at 30 fps`);
   if (data.project.captions !== undefined && typeof data.project.captions !== 'boolean') fail('project.captions must be boolean');
+  if (data.project.music !== undefined) {
+    const m = data.project.music;
+    onlyKeys(m, ['src', 'trackId', 'volume', 'duckVolume', 'fadeInSec', 'fadeOutSec', 'startOffsetSec'], 'project.music');
+    if (isObject(m)) {
+      safePublicFile(m.src, 'project.music.src');
+      const range = (key, max) => { if (m[key] !== undefined && (!Number.isFinite(m[key]) || m[key] < 0 || m[key] > max)) fail(`project.music.${key} must be between 0 and ${max}`); };
+      range('volume', 0.4); range('duckVolume', 0.2); range('fadeInSec', 5); range('fadeOutSec', 8); range('startOffsetSec', 3600);
+      if (Number.isFinite(m.volume) && Number.isFinite(m.duckVolume) && m.duckVolume > m.volume) warn('project.music.duckVolume is louder than volume; the bed should drop under the narration.');
+      // Provenance: every bed must be a registered CC0/public-domain track (docs/music-library.md).
+      let library = null;
+      try { library = JSON.parse(fs.readFileSync(path.join(root, 'public/music/library.json'), 'utf8')); } catch { fail('public/music/library.json is missing or invalid; music needs a registered, licence-checked track'); }
+      if (library) {
+        const track = (library.tracks || []).find((t) => (m.trackId ? t.id === m.trackId : `music/${t.file}` === m.src));
+        const allowed = new Set(library.allowed_licenses || []);
+        if (!track) fail(`project.music.src '${m.src}' is not registered in public/music/library.json`);
+        else {
+          if (`music/${track.file}` !== m.src) fail(`project.music.src does not match the file of track '${track.id}'`);
+          if (!allowed.has(track.license)) fail(`music track '${track.id}' has licence '${track.license}', which is not in allowed_licenses`);
+          if (!track.source_url || !track.license_url || !track.checked_at) fail(`music track '${track.id}' must record source_url, license_url and checked_at`);
+        }
+      }
+    }
+  }
   if (formatSpec?.captions && data.project.captions !== true) fail(`${formatId} requires burned-in subtitles: set project.captions to true`);
   if (data.project.targetDurationSec !== undefined && (!Number.isFinite(data.project.targetDurationSec) || data.project.targetDurationSec <= 0)) fail('project.targetDurationSec must be a positive number');
   if (data.project.voiceoverPath !== undefined) safePublicFile(data.project.voiceoverPath, 'project.voiceoverPath');

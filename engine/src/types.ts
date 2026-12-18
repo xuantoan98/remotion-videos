@@ -121,6 +121,22 @@ export type StoryBeat = 'hook' | 'story' | 'explanation' | 'takeaway';
 /** Registered output formats; see config/channel-profile.json → formats. */
 export type VideoFormat = 'youtube-long' | 'facebook-reels';
 
+/** Background music bed (a registered CC0 track from public/music/library.json). */
+export type MusicBed = {
+  /** Path relative to public/, e.g. music/<file>.mp3 */
+  src: string;
+  /** Track id in public/music/library.json (provenance and licence). */
+  trackId?: string;
+  /** Level between narration (0–1). Default 0.18. */
+  volume?: number;
+  /** Level under narration (0–1). Default 0.06. */
+  duckVolume?: number;
+  fadeInSec?: number;
+  fadeOutSec?: number;
+  /** Skip into the track before it starts (e.g. a quiet intro). */
+  startOffsetSec?: number;
+};
+
 export type VideoProject = {
   title: string;
   language: 'vi-VN';
@@ -132,6 +148,8 @@ export type VideoProject = {
   format?: VideoFormat;
   /** Burn in subtitles generated from each scene's narration. */
   captions?: boolean;
+  /** Optional background music bed, ducked under the narration. */
+  music?: MusicBed;
   voiceoverPath?: string;
   brandLabel?: string;
   targetDurationSec?: number;

@@ -171,5 +171,22 @@
       },
       "structure_reference": ".claude/skills/explainer-video/references/facebook-reels.md"
     }
+  },
+  "music": {
+    "library": "public/music/library.json",
+    "allowed_licenses": [
+      "CC0-1.0",
+      "public-domain"
+    ],
+    "volume": 0.18,
+    "duck_volume": 0.06,
+    "fade_in_sec": 1,
+    "fade_out_sec": 1.5,
+    "default_track_by_format": {
+      "youtube-long": null,
+      "facebook-reels": "tad-a-cup-of-tea"
+    },
+    "note": "Nhạc nền là tùy chọn, mặc định tắt: chỉ gắn khi người dùng cho phép trong prompt. default_track_by_format là track dùng khi nhạc đã được cho phép. Kênh dùng 2–3 track cố định để giữ chất âm đồng nhất. Không dùng nhạc có bản quyền, nhạc AI hay nhạc không rõ giấy phép.",
+    "enabled_by_default": false
   }
 }

@@ -9,6 +9,7 @@ Người dùng chỉ cần cung cấp:
 - Phong cách hình ảnh (tùy chọn; mặc định: `premium-editorial-cutout-handdrawn`).
 
 - Định dạng (tùy chọn; mặc định `youtube-long`). Khi người dùng nhắc tới Facebook, Reels, video dọc/9:16 hoặc kênh tâm lý/hành vi, dùng `facebook-reels` và tuân theo `docs/facebook-reels-content-rule.md` cùng `.claude/skills/explainer-video/references/facebook-reels.md`: 9:16, 45–90 giây, có phụ đề, cấu trúc hook (0–2 giây) → story → explanation → takeaway, chủ đề thuộc ba series của kênh và không trùng video đã làm.
+- Nhạc nền (tùy chọn; mặc định **tắt**). Chỉ thêm nhạc nền khi người dùng cho phép trong prompt (ví dụ "có nhạc nền"); khi đó dùng track CC0 của kênh theo `docs/music-library.md`.
 
 Nếu không chỉ định phong cách, dùng giá trị mặc định từ `config/channel-profile.json`. Chỉ dùng các style/preset đã được định nghĩa sẵn trong dự án; không được tự tạo design system mới cho mỗi video.
 
@@ -59,7 +60,7 @@ Dùng `templates/storyboard.schema.json` và `config/template-registry.json` hi�
 
 ## TTS và đồng bộ audio
 
-Không được cài đặt, khởi động hoặc sửa đổi ứng dụng VieNeu. Tạo giọng đọc là bước mặc định của quy trình làm video, không cần người dùng yêu cầu riêng, miễn là dịch vụ VieNeu cục bộ đã đang chạy. Khi lời dẫn trong storyboard đã chốt, hãy chạy `node scripts/generate-voiceover.mjs <slug>`. Lệnh này tạo một đoạn WAV cho mỗi scene từ `scene.narration`, đo thời lượng thực tế của từng đoạn và lưu `audioPath` / `audioDurationSec` vào storyboard. Sau đó chạy `node scripts/render-video.mjs <slug>`. Không được dùng một file `voiceover.wav` duy nhất cho các job đồng bộ mới; nó chỉ được hỗ trợ như phương án dự phòng cũ (legacy) và có thể bị lệch. Nếu không có audio theo từng scene, hãy render bản preview không tiếng, trừ khi đã có file full-track kiểu cũ.
+Không được cài đặt, khởi động hoặc sửa đổi ứng dụng VieNeu. Tạo giọng đọc là bước mặc định của quy trình làm video, không cần người dùng yêu cầu riêng, miễn là dịch vụ VieNeu cục bộ đã đang chạy. Khi lời dẫn trong storyboard đã chốt, hãy chạy `node scripts/generate-voiceover.mjs <slug>`. Lệnh này tạo một đoạn WAV cho mỗi scene từ `scene.narration`, đo thời lượng thực tế của từng đoạn và lưu `audioPath` / `audioDurationSec` vào storyboard. Nhạc nền là tùy chọn, mặc định tắt: chỉ khi người dùng cho phép nhạc nền trong prompt mới chạy `node scripts/set-music.mjs <slug> [trackId]` để gắn nhạc (chỉ track CC0/public domain đã đăng ký trong `public/music/library.json`, xem `docs/music-library.md`). Sau đó chạy `node scripts/render-video.mjs <slug>`. Không được dùng một file `voiceover.wav` duy nhất cho các job đồng bộ mới; nó chỉ được hỗ trợ như phương án dự phòng cũ (legacy) và có thể bị lệch. Nếu không có audio theo từng scene, hãy render bản preview không tiếng, trừ khi đã có file full-track kiểu cũ.
 
 ## Sản xuất thumbnail
 

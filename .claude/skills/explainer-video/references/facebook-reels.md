@@ -43,7 +43,12 @@ Tốc độ đọc của VieNeu khoảng 260 âm tiết/phút, nên 45–90 giâ
   - Viết narration có dấu phẩy và dấu chấm ở chỗ ngắt tự nhiên để phụ đề tách đúng cụm.
 - Giữ cùng bản sắc với kênh: nền trắng, nét vẽ tay (`roughen-svg`), nhân vật Open Peeps (`make-peep`), palette và font của dự án. Mọi Reel phải trông như cùng một kênh.
 
-## 4. Kiểm tra và phát hành
+## 4. Nhạc nền
+
+- **Tùy chọn, mặc định tắt.** Chỉ thêm khi người dùng cho phép nhạc nền trong prompt. Khi đó dùng track của kênh cho Reels (`config/channel-profile.json → music.default_track_by_format.facebook-reels`) bằng `node scripts/set-music.mjs <slug>` sau khi đã có giọng đọc, hoặc track người dùng chỉ định. Engine tự hạ nhạc dưới giọng đọc.
+- Chỉ dùng track CC0/public domain đã đăng ký trong `public/music/library.json`; không thêm nhạc từ thư viện của Facebook vào file render (nếu muốn dùng nhạc Meta, ghép trong app khi đăng và bỏ `project.music`).
+
+## 5. Kiểm tra và phát hành
 
 `validate-storyboard.mjs` với `project.format = facebook-reels`:
 

@@ -1,12 +1,14 @@
 ---
 name: explainer-video
 description: Tạo và render một video explainer tiếng Việt từ một chủ đề và một visual style tùy chọn. Chạy toàn bộ quy trình trong một lượt.
-argument-hint: "<topic> [style]"
+argument-hint: "<topic> [style] [--format facebook-reels] [có nhạc nền]"
 ---
 
 # Explainer Video — Chế độ một lượt
 
 Đầu vào: `$ARGUMENTS` (chủ đề kèm style tùy chọn). Nếu không có style, dùng `premium-editorial-cutout-handdrawn`.
+
+**Nhạc nền là tùy chọn, mặc định TẮT.** Chỉ gắn nhạc khi prompt của người dùng cho phép rõ ràng (ví dụ "có nhạc nền", "thêm nhạc", `--music`, hoặc chỉ định một track). Không tự thêm nhạc chỉ vì thư viện có track mặc định.
 
 ## Nhiệm vụ của bạn
 
@@ -33,10 +35,10 @@ Biến chủ đề thành một file MP4 đã render. Không được dừng l�
 8. **Tuyệt đối không đưa đường dẫn ảnh vào storyboard cho đến khi file cục bộ tương ứng đã tồn tại.** Nếu việc tạo/tìm nguồn thất bại, dùng một SVG/path/shape đã đăng ký phù hợp, hoặc bỏ layer ảnh đó và thiết kế lại cảnh.
 9. Chạy `node scripts/validate-storyboard.mjs jobs/<slug>/storyboard/video.json` và `node scripts/validate-assets.mjs <slug>`. Sửa lỗi. Có thể báo cáo các cảnh báo nhưng chúng không nên chặn bản preview, **trừ cảnh báo về hook/phần kết (hoặc cấu trúc/thời lượng Reels): phải sửa trước khi tạo giọng đọc** (sửa sau phải tạo lại giọng).
 10. Giọng đọc là mặc định, không cần người dùng yêu cầu riêng. Kiểm tra VieNeu bằng `http://127.0.0.1:8787/api/health` (theo `config/tts.json`):
-   - **Đang chạy:** thực thi `node scripts/generate-voiceover.mjs <slug>` (một đoạn WAV cho mỗi cảnh, ghi `audioPath`/`audioDurationSec` vào storyboard), rồi render bằng `node scripts/render-video.mjs <slug>`.
+   - **Đang chạy:** thực thi `node scripts/generate-voiceover.mjs <slug>` (một đoạn WAV cho mỗi cảnh, ghi `audioPath`/`audioDurationSec` vào storyboard), **chỉ khi người dùng đã cho phép nhạc nền** thì gắn bằng `node scripts/set-music.mjs <slug> [trackId]` (không có trackId thì dùng track CC0 mặc định của định dạng, xem `docs/music-library.md`; nếu không có track phù hợp, render không nhạc và nói rõ trong báo cáo), rồi render bằng `node scripts/render-video.mjs <slug>`.
    - **Không chạy:** render bản không tiếng bằng `node scripts/render-video.mjs <slug>`. Không được cài đặt, khởi động hay sửa app VieNeu.
    - Tuyệt đối không tổng hợp một track dài trọn video cho job đồng bộ mới.
-11. Xác minh rằng file MP4 tồn tại và kiểm tra bằng `npx remotion ffprobe` xem có stream audio hay không. Báo cáo đường dẫn, thời lượng, và cho biết video dùng audio đồng bộ theo từng cảnh hay một track dài trọn video kiểu cũ (legacy). **Nếu video không có tiếng, phải nói rõ điều đó ngay câu đầu của báo cáo**, kèm lệnh để người dùng tự khởi động VieNeu (`providers\vieneu\app\.venv\Scripts\python.exe providers\vieneu\app\server.py --host 127.0.0.1 --port 8787`) và hai lệnh chạy lại: `node scripts/generate-voiceover.mjs <slug>` rồi `node scripts/render-video.mjs <slug>`.
+11. Xác minh rằng file MP4 tồn tại và kiểm tra bằng `npx remotion ffprobe` xem có stream audio hay không. Báo cáo đường dẫn, thời lượng, cho biết video dùng audio đồng bộ theo từng cảnh hay một track dài trọn video kiểu cũ (legacy), và video có nhạc nền hay không (track nào). **Nếu video không có tiếng, phải nói rõ điều đó ngay câu đầu của báo cáo**, kèm lệnh để người dùng tự khởi động VieNeu (`providers\vieneu\app\.venv\Scripts\python.exe providers\vieneu\app\server.py --host 127.0.0.1 --port 8787`) và hai lệnh chạy lại: `node scripts/generate-voiceover.mjs <slug>` rồi `node scripts/render-video.mjs <slug>`.
 
 ## Định hướng hình ảnh
 
