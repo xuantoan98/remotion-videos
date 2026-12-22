@@ -1,0 +1,6 @@
+asset_id,filename,source,license,notes
+A1,remotion/*.tsx,"Tự vẽ bằng SVG và WebGL2",Của dự án,"Cầu thủ là hình khối, không mô phỏng gương mặt ai"
+A2,public/jobs/.../audio/sfx/*.wav,Tự tổng hợp bằng remotion/make-sfx.mjs,Của dự án,
+A3,public/jobs/.../audio/music.wav,Tự sáng tác và tổng hợp bằng remotion/make-music.mjs,Của dự án,
+A4,public/jobs/.../audio/voice/*.wav,"VieNeu TTS cục bộ, giọng Thiện Minh",Theo giấy phép của VieNeu,Cần tự kiểm tra điều khoản thương mại
+A5,public/fonts/NotoSans-Variable.ttf,Google Fonts,SIL OFL 1.1,Có sẵn trong dự án
