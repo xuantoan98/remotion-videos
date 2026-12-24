@@ -1,0 +1,40 @@
+{
+  "job": "tai-sao-chung-ta-hay-so-sanh-ban-than-voi-nguoi-khac",
+  "platform": "facebook-reels (profile: shorts)",
+  "width": 2160,
+  "height": 3840,
+  "safe_area": "centre square y 840–3000",
+  "selected_concept": "A",
+  "overlay_text": "Sao mình chậm hơn?",
+  "fonts": [
+    "Noto Sans (OFL)"
+  ],
+  "libraries": [
+    "roughjs (MIT)",
+    "perfect-freehand (MIT)"
+  ],
+  "third_party_assets": [
+    {
+      "asset": "Open Peeps characters",
+      "creator": "Pablo Stanley via @dicebear/open-peeps",
+      "license": "CC0 1.0"
+    }
+  ],
+  "job_assets": [
+    "messy-desk-rough.svg (B)",
+    "beach-photo-rough.svg (B)",
+    "ruler-rough.svg (C)"
+  ],
+  "outputs": {
+    "final_png": "thumbnail/thumbnail-final.png",
+    "final_jpg": "thumbnail/thumbnail-final.jpg",
+    "preview_small": "thumbnail/thumbnail-preview-small.jpg",
+    "variants": [
+      "thumbnail/thumbnail-a.png",
+      "thumbnail/thumbnail-b.png",
+      "thumbnail/thumbnail-c.png"
+    ],
+    "build": "thumbnail/build/build-thumbnails.mjs"
+  },
+  "image_generation_provider": "none (SVG + Rough.js)"
+}
